@@ -1,2 +1,3 @@
-Does anyone have project name ideas:
+Does anyone have project name ideas, here are mine so far:
 
+HealthBook (or "Health Book")
