@@ -31,7 +31,7 @@ All items marked "<b>DEPENDENT : ITEM </b>" are waiting for that element to be c
 |Basic Flow| <b>DEPENDENT : UI DESIGN</b> |
 |Alternative Flow|N/A |
 |Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Related Artifacts| [Use case 1: US 01.01.01](#1.01.01)|
+|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -45,7 +45,7 @@ All items marked "<b>DEPENDENT : ITEM </b>" are waiting for that element to be c
 |Basic Flow| <b>DEPENDENT : UI DESIGN</b> |
 |Alternative Flow|N/A |
 |Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Related Artifacts| [Use case 1: US 01.01.01](#1.01.01)|
+|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
