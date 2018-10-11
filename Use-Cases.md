@@ -1,9 +1,9 @@
 All items marked "<b>DEPENDENT : ITEM </b>" are waiting for that element to be completed.
 
-* [Use case 1: Related User Story: US 01.01.01](#1.01.01) Record Problem
-* [Use case 2: Related User Story: US 01.01.02](#1.01.02) Problem Max Title Length
-* [Use case 2: Related User Story: US 01.01.03](#1.01.03) Problem Max Description Length
-* [Use case 2: Related User Story: US 01.01.04](#1.01.04) Delete Problem
+* [Use case 1: Related User Story: US 01.01.01](#01.01.01) Record Problem
+* [Use case 2: Related User Story: US 01.01.02](#01.01.02) Problem Max Title Length
+* [Use case 2: Related User Story: US 01.01.03](#01.01.03) Problem Max Description Length
+* [Use case 2: Related User Story: US 01.01.04](#01.01.04) Delete Problem
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
