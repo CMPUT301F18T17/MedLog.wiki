@@ -2,8 +2,8 @@ All items marked "<b>DEPENDENT : ITEM </b>" are waiting for that element to be c
 
 * [Use case 1: Related User Story: US 01.01.01](#01.01.01) Record Problem
 * [Use case 2: Related User Story: US 01.01.02](#01.01.02) Problem Max Title Length
-* [Use case 2: Related User Story: US 01.01.03](#01.01.03) Problem Max Description Length
-* [Use case 2: Related User Story: US 01.01.04](#01.01.04) Delete Problem
+* [Use case 3: Related User Story: US 01.01.03](#01.01.03) Problem Max Description Length
+* [Use case 4: Related User Story: US 01.01.04](#01.01.04) Delete Problem
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
