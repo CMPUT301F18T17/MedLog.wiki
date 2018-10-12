@@ -1,6 +1,6 @@
 ***
 
-# **Basic UI Interface Creation Rules: *My Idea so Far***
+# **Basic UI Interface Creation Rules: (My Idea so Far)**
 
 [This is used for creating the mockup with an outer phone present](https://mockuphone.com/googlepixelverysilver)
 
