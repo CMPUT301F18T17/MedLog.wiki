@@ -13,3 +13,9 @@ We use a common stroke length for most things in our mockups to maintain consist
 And a consistent font for all text: Arial
 
 ***
+
+# Default UI Mockup style:
+
+
+
+TEXT DESCRIBING THE UI SCREEN
