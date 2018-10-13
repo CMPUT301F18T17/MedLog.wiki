@@ -21,3 +21,5 @@ And a consistent font for all text: Arial
 TEXT DESCRIBING THE UI SCREEN
 
 # Mockups:
+
+<img src="MedLog/doc/mockupImages/initialLoginScreen.png " height="500" width="500">
