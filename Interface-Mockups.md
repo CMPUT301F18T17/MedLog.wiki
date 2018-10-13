@@ -2,9 +2,8 @@
 
 # Basic UI Interface Creation Rules: 
 
-(My Idea so Far)
-
-[This is used for creating the mockup with an outer phone present](https://mockuphone.com/googlepixelverysilver)
+To start download the default mockup from below, then create the UI mockup in an image editor with the
+default as the base.
 
 Within this program we make all inner UI to be the recommended size suggested: 1440px * 2560px
 
