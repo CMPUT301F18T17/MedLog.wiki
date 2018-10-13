@@ -22,6 +22,32 @@ TEXT DESCRIBING THE UI SCREEN
 
 # Mockups:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/initialLoginScreen.png" height="500" width="500">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/initialScreen.png" height="500" width="500">
 
-The main app login screen
+The initial app screen, leads to logins
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/patientLogin.png" height="500" width="500">
+
+Patient login screen
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/patientSignup.png" height="500" width="500">
+
+Patient signup screen
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerLogin.png" height="500" width="500">
+
+Care Provider login screen
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerRegistration.png" height="500" width="500">
+
+Care Provider registration screen
+
+***
