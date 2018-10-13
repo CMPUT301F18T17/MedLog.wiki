@@ -16,6 +16,6 @@ And a consistent font for all text: Arial
 
 # Default UI Mockup style:
 
-![](doc/mockupImages/mockupBaseExample.png)
+![](https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/mockupBaseExample.png)
 
 TEXT DESCRIBING THE UI SCREEN
