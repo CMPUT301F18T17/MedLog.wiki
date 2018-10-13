@@ -22,4 +22,6 @@ TEXT DESCRIBING THE UI SCREEN
 
 # Mockups:
 
-<img src="MedLog/doc/mockupImages/initialLoginScreen.png " height="500" width="500">
+<img src="https://github.com/CMPUT301F18T17/MedLog/doc/mockupImages/initialLoginScreen.png " height="500" width="500">
+
+The main app login screen
