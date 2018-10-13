@@ -5,11 +5,9 @@
 To start download the default mockup from below, then create the UI mockup in an image editor with the
 default as the base.
 
-Within this program we make all inner UI to be the recommended size suggested: 1440px * 2560px
+Default font: Arial
 
-We use a common stroke length for most things in our mockups to maintain consistent looks: 15px
-
-And a consistent font for all text: Arial
+Default Stroke Size: 5mm
 
 ***
 
