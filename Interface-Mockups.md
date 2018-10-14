@@ -7,8 +7,6 @@ default as the base.
 
 Default font: Arial
 
-Default Stroke Size: 5mm
-
 ***
 
 # Default UI Mockup style:
