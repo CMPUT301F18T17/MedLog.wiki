@@ -127,3 +127,17 @@ Add any optional record photos
 Add a comment to finish off the record.
 
 ***
+
+## Slideshow
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/slideshow.png" height="500" width="500">
+
+Displays a list of images and a main image window. Selecting an image in the list displays that image in the main image window.
+
+***
+
+## User Profile
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/user_profile.png" height="540" width="770">
+
+Displays the user's profile (username, user id, contact information) and an option to edit the user's contact information. Patients can view their own user profile, and care providers can view any user profile by tapping on a username within the application.
