@@ -1,4 +1,11 @@
+Arrows indicate the path the user can take, so for example a user can choose to login as a patient and then later reverse
+that decision.
+
+***
+
 Login Screen Flow:
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/LoginFlow.png" height="600" width="500">
+
+***
 
