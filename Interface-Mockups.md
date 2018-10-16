@@ -17,6 +17,8 @@ TEXT DESCRIBING THE UI SCREEN
 
 # Mockups:
 
+## LOGIN
+
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/initialScreen.png" height="500" width="500">
 
 The initial app screen, leads to logins
@@ -44,6 +46,11 @@ Care Provider login screen
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerRegistration.png" height="500" width="500">
 
 Care Provider registration screen
+
+***
+
+
+## PROBLEM VIEWING AND CREATION
 
 ***
 
@@ -87,6 +94,10 @@ Setting/Changing problem descriptions
 Dialog for setting a date, used for: 
 
 Setting/Changing the date of a problem
+
+***
+
+## RECORD VIEWING AND CREATION
 
 ***
 
