@@ -1,5 +1,6 @@
 To be completed
 
+[Note: Check whether we can have multiple photos/descriptions/locations/etc. associated with a problem or record.]
 
 **Terms:**
 * User -
