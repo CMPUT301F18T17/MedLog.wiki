@@ -52,8 +52,6 @@ Care Provider registration screen
 
 ## PROBLEM VIEWING AND CREATION
 
-***
-
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewProblemDialog.png" height="500" width="500">
 
 Dialog for creating a new patient problem
@@ -98,8 +96,6 @@ Setting/Changing the date of a problem
 ***
 
 ## RECORD VIEWING AND CREATION
-
-***
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Title.png" height="500" width="500">
 
