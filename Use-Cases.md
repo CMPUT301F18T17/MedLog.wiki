@@ -4,6 +4,7 @@ All items marked "<b>DEPENDENT : ITEM </b>" are waiting for that element to be c
 * [Use case 2: Related User Story: US 01.01.02](#01.01.02) Problem Max Title Length
 * [Use case 3: Related User Story: US 01.01.03](#01.01.03) Problem Max Description Length
 * [Use case 4: Related User Story: US 01.01.04](#01.01.04) Delete Problem
+* [Use case 5: Related User Story: US 01.01.05](#01.01.05) Add Records to Problems
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
@@ -60,3 +61,17 @@ All items marked "<b>DEPENDENT : ITEM </b>" are waiting for that element to be c
 |Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
 |Related Artifacts| N/A|
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="01.01.05">**01.01.05**</a>  |
+| Name | Add Records to Problems |
+| Participating Actors|Problem Recorder|
+|Goal | Allow the patient to provide photos, a location, and a comment to their problem. |
+|Trigger | <b>DEPENDENT : UI DESIGN</b>|
+| Precondition |Patient has account and has picked a Problem to have information added to it.|
+| Postcondition|An "update data" task is created with status "awaiting".   |
+|Basic Flow| <b>DEPENDENT : UI DESIGN</b> |
+|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
+|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
