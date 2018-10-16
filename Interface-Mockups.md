@@ -47,6 +47,12 @@ Care Provider registration screen
 
 ***
 
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewProblem.png" height="500" width="500">
+
+Dialog for creating a new patient problem
+
+***
+
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/ProblemView.png" height="500" width="500">
 
 Screen to view a problem, its start date, description and its records.
