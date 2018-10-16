@@ -89,3 +89,34 @@ Dialog for setting a date, used for:
 Setting/Changing the date of a problem
 
 ***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Title.png" height="500" width="500">
+
+Beginning of Record Creation, shown the problem to be added to (if create from main menu can change),
+and allows the setting of a record title.
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_GeoLocation.png" height="500" width="500">
+
+Setting GeoLocation of the Record
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_BodyLocation.png" height="500" width="500">
+
+Register Body Locations, on click add a photo with an exact location within.
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Photos.png" height="500" width="500">
+
+Add any optional record photos
+
+***
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Comment.png" height="500" width="500">
+
+Add a comment to finish off the record.
+
+***
