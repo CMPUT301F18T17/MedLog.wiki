@@ -13,11 +13,11 @@ Default font: Arial
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="500" width="500">
 
-TEXT DESCRIBING THE UI SCREEN
+TEXT DESCRIBING THE UI SCREEN(s)
 
 # Mockups:
 
-## LOGIN
+## Login
 
 Start Screen               |       Patient Login       |   Care Provider Login
 :-------------------------:|:-------------------------:|:-------------------------:
