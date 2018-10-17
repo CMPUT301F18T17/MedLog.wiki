@@ -11,7 +11,7 @@ that decision.
 
 ## Patient Screen Flow:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/PatientFlow.png" height="700" width="700">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/PatientFlow.png" height="650" width="700">
 
 ***
 
