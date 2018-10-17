@@ -5,7 +5,7 @@ that decision.
 
 ## Login Screen Flow:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/doc/blob/masterflowImages/LoginFlow.png " height="550" width="500">
+<img src="https://github.com/CMPUT301F18T17/MedLog/doc/blob/master/flowImages/LoginFlow.png " height="550" width="500">
 
 ***
 
