@@ -36,21 +36,12 @@ Username Input             | Email Input               | Phone Number Input
 The signup screens for creating a Patient account, includes entering a username and adding required contact information.
 
 ***
+
+## Care Provider Signup
+
 Username Input             |
 :-------------------------:|
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerLogin.png" height="500" width="500">
-
-Care Provider login screen
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerRegistration.png" height="500" width="500">
-
-Care Provider registration screen
 
 ***
 
