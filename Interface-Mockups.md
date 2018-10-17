@@ -21,7 +21,7 @@ TEXT DESCRIBING THE UI SCREEN
 
 Start Screen               |       Patient Login       |   Care Provider Login
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-startScreen.png" height="300" width="300">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientLoginScreen.png" height="300" width="300"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerLoginScreen.png" height="300" width="300">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-startScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientLoginScreen.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerLoginScreen.png" height="200" width="200">
 
 The Initial start screen and logins for Patients and Care Providers.
 
