@@ -18,7 +18,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 | Name | Record Problem |
 | Participating Actors|Problem Recorder, Patient|
 |Goal | Record a problem with a title, the date the problem started, and a brief description. |
-|Trigger | <b>DEPENDENT : UI DESIGN</b> |
+|Trigger | User clicks the "Record Problem" button. |
 | Precondition |Patient has account, is on the home screen, and wants to record a problem.|
 | Postcondition|A submission task is created with status "awaiting".   |
 |Basic Flow| 1. User taps "New Problem" </br> 2. User enters date, title and description </br> 3. User clicks save problem. |
