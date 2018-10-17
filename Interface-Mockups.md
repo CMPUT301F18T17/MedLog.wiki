@@ -16,7 +16,7 @@ Default font: Arial
 
 Screen Name                |
 :-------------------------:|
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="200" width="200">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="200" width="200"> |
 
 SCREEN SET DESCRIPTION
 
