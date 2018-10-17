@@ -9,43 +9,46 @@ Default font: Arial
 
 ***
 
-# Default UI Mockup style:
+# Mockup Style Guide
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="500" width="500">
+## SCREEN SET TITLE
 
-TEXT DESCRIBING THE UI SCREEN
 
-# Mockups:
+Screen Name                |
+:-------------------------:|
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="200" width="200"> |
 
-## LOGIN
+SCREEN SET DESCRIPTION
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/initialScreen.png" height="500" width="500">
+# Mockups
 
-The initial app screen, leads to logins
+## Login
 
-***
+Start Screen               |       Patient Login       |   Care Provider Login
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-startScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientLoginScreen.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerLoginScreen.png" height="200" width="200">
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/patientLogin.png" height="500" width="500">
-
-Patient login screen
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/patientSignup.png" height="500" width="500">
-
-Patient signup screen
+The Initial start screen and logins for Patients and Care Providers.
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerLogin.png" height="500" width="500">
+## Patient Signup
 
-Care Provider login screen
+Username Input             | Email Input               | Phone Number Input
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-Username.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-Email.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-PhoneNumber.png" height="200" width="200">
+
+The signup screens for creating a Patient account, includes entering a username and adding required contact information.
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/providerRegistration.png" height="500" width="500">
+## Care Provider Signup
 
-Care Provider registration screen
+Username Input             |
+:-------------------------:|
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
+
+The screen for registering a new Care Provider account, handles entering of their username.
 
 ***
 
