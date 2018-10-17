@@ -48,6 +48,8 @@ Username Input             |
 :-------------------------:|
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
 
+The screen for registering a new Care Provider account, handles entering of their username.
+
 ***
 
 
