@@ -62,6 +62,17 @@ view their profile and logout from a menu
 
 ***
 
+## Patient Profile View
+
+Main Profile View          | Edit Contact Information  |
+:-------------------------:|:-------------------------:|
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProfileScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProfileScreen-Edit.png" height="200" width="200">
+
+Screen for patients to edit and view their contact information, as well as related account functionality such as changing
+their body pictures and viewing a map of all their geo-location records.
+
+***
+
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/ProblemView.png" height="500" width="500">
 
 Screen to view a problem, its start date, description and its records.
