@@ -9,5 +9,8 @@ that decision.
 
 ***
 
-
 ## Care Provider Screen Flow:
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/ProviderFlow.png" height="600" width="500">
+
+***
