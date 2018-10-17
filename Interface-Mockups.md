@@ -27,9 +27,13 @@ The Initial start screen and logins for Patients and Care Providers.
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/patientLogin.png" height="500" width="500">
+## Patient Signup
 
-Patient login screen
+Username Input             | Email Input               | Phone Number Input
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-Username.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-Email.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-PhoneNumber.png" height="200" width="200">
+
+The signup screens for creating a Patient account, includes entering a username and adding required contact information.
 
 ***
 
