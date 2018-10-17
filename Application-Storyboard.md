@@ -17,6 +17,6 @@ that decision.
 
 ## Care Provider Screen Flow:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/ProviderFlow.png" height="700" width="550">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/ProviderFlow.png" height="500" width="330">
 
 ***
