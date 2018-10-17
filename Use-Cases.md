@@ -148,7 +148,7 @@ Record Details
 |Basic Flow| <b>DEPENDENT : UI</b> |
 |Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01), [Use case 5: US 01.01.05](#01.01.05) |
+|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01) |
 | Note| <b>DEPENDENT : REDUNDANT USE CASE</b>|
 
 | TYPE | DESCRIPTION|
