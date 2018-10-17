@@ -9,13 +9,18 @@ Default font: Arial
 
 ***
 
-# Default UI Mockup style:
+# Mockup Style Guide
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="500" width="500">
+## SCREEN SET TITLE
 
-TEXT DESCRIBING THE UI SCREEN(s)
 
-# Mockups:
+Screen Name                |
+:-------------------------:|
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="200" width="200">
+
+SCREEN SET DESCRIPTION
+
+# Mockups
 
 ## Login
 
