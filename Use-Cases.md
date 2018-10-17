@@ -9,8 +9,17 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 1: Related User Story: US 01.01.01](#01.01.01) Record Problem
 * [Use case 2: Related User Story: US 01.01.02](#01.01.02) Problem Min Title Length
 * [Use case 3: Related User Story: US 01.01.03](#01.01.03) Problem Min Description Length
-* [Use case 4: Related User Story: US 01.01.04](#01.01.04) Delete Problem
-* [Use case 5: Related User Story: US 01.01.05](#01.01.05) Add Records to Problems
+* [Use case 4: Related User Story: US 01.02.01](#01.02.01) List Problems
+* [Use case 5: Related User Story: US 01.03.01](#01.03.01) Edit Problem
+* [Use case 6: Related User Story: US 01.04.01](#01.04.01) Delete Problem
+* [Use case 7: Related User Story: US 01.05.01](#01.05.01) Add Records to Problems
+* [Use case 8: Related User Story: US 02.01.01](#02.01.01) View Records for Problem
+* [Use case 9: Related User Story: US 02.02.01](#02.02.01) Add Records to Problems
+* [Use case 10: Related User Story: US 02.03.01](#02.03.01) Record Geo-location
+* [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Geo-location
+
+Task Basics
+==============
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
@@ -56,7 +65,35 @@ Before submission, check for all instances of "user" and replace with "patient".
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
-| ID |   <a name="01.01.04">**01.01.04**</a>  |
+| ID |   <a name="01.02.01">**01.02.01**</a>  |
+| Name | List Problem |
+| Participating Actors|Problem Viewer|
+|Goal | View all recorded problems with their titles, dates and number of records. |
+|Trigger | Patient signs onto account and is on the home screen. |
+| Precondition |Patient is signed into their account.|
+| Postcondition|The Patients recorded problems with titles, <br>dates and number of records is shown to them.|
+|Basic Flow| 1. User signs into account </br> 2. System displays problems recorded.  |
+|Alternative Flow|2. The user has no Problems. </br>2.1 The system displays "Nothing Recorded" |
+|Exception Flow| N/A |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="01.03.01">**01.03.01**</a>  |
+| Name | Edit Problem |
+| Participating Actors|Problem Recorder|
+|Goal | Update a problems information with the new information provided. |
+|Trigger | Patient signs onto their account and taps a Problem. |
+| Precondition |Patient is signed into their account.|
+| Postcondition|An "update problem" task is sent with status "awaiting" |
+|Basic Flow| 1. Patient selects problem. </br> 2. Patient selects item to be modified. </br> 3. Patient enters new information. </br> 4. Patient clicks submit.  |
+|Alternative Flow|3. The data does not change. </br> 3.1 Say the data was updated but do not send a signal to </br> update the server. |
+|Exception Flow| N/A |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="01.04.01">**01.04.01**</a>  |
 | Name | Delete Problem|
 | Participating Actors|Problem Recorder|
 |Goal | Delete a Problem the user wants us to remove |
@@ -70,7 +107,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
-| ID |   <a name="01.01.05">**01.01.05**</a>  |
+| ID |   <a name="01.05.01">**01.05.01**</a>  |
 | Name | Add Records to Problems |
 | Participating Actors|Problem Recorder|
 |Goal | Allow the patient to provide photos, a location, and a comment to their problem. |
@@ -81,3 +118,63 @@ Before submission, check for all instances of "user" and replace with "patient".
 |Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
+
+Record Details
+==================
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.01.01">**02.01.01**</a>  |
+| Name | View Records for Problem |
+| Participating Actors|Problem Viewer|
+|Goal | Allow the patient to view all records they submitted for a given problem. |
+|Trigger | Patient clicks "Records" button after opening a Problem. |
+| Precondition |Patient has account and has picked a Problem to view information on.|
+| Postcondition| The Patient is able to view all records they have submitted. |
+|Basic Flow| <b>DEPENDENT : UI</b> |
+|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
+|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.02.01">**02.02.01**</a>  |
+| Name |Add Records to Problems |
+| Participating Actors|Record Recorder, Problem Recorder|
+|Goal | Allow the patient to add records of their condition to the problem. |
+|Trigger | Patient clicks "Add Record" after opening a Problem. |
+| Precondition |Patient has account and has picked a Problem to to add a record to.|
+| Postcondition|An update task with status "awaiting" is sent to notify the server of the new record. |
+|Basic Flow| <b>DEPENDENT : UI</b> |
+|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
+|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01), [Use case 5: US 01.01.05](#01.01.05) |
+| Note| <b>DEPENDENT : REDUNDANT USE CASE</b>|
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.03.01">**02.03.01**</a>  |
+| Name | Record Geo-location |
+| Participating Actors|Record Recorder|
+|Goal | Allows the patient to provide a location of where the record was taken. |
+|Trigger | <b>DEPENDENT : UI</b> |
+| Precondition |Patient has account and has a record currently being modified.|
+| Postcondition| The record contains a location the Patient provided. |
+|Basic Flow| <b>DEPENDENT : UI</b> |
+|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
+|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.04.01">**02.04.01**</a>  |
+| Name | Record Geo-location |
+| Participating Actors|Record Recorder|
+|Goal | Allows the patient to provide a location of where the record was taken. |
+|Trigger | <b>DEPENDENT : UI</b> |
+| Precondition |Patient has account and has a record currently being modified.|
+| Postcondition| The record contains a location the Patient provided. |
+|Basic Flow| <b>DEPENDENT : UI</b> |
+|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
+|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+|Related Artifacts| N/A |
