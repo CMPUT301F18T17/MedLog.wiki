@@ -30,7 +30,7 @@ Task Basics
 |Trigger | User clicks the "Record Problem" button. |
 | Precondition |Patient has account, is on the home screen, and wants to record a problem.|
 | Postcondition|A submission task is created with status "awaiting".   |
-|Basic Flow| 1. User taps "New Problem" </br> 2. User enters date, title and description </br> 3. User clicks save problem. |
+|Basic Flow| 1. User taps "Add Problem" </br> 2. User enters date, title and description </br> 3. User clicks save problem. |
 |Alternative Flow|3. User clicks cancel and cancels the recording.|
 |Exception Flow| 2. User enters invalid information </br> 2.1 System displays message stating the error and discards the invalid input.</br>|
 |Related Artifacts|  [Use case 2: US 01.01.02](#01.01.02),  [Use case 1: US 01.01.03](#01.01.03) |
@@ -178,3 +178,4 @@ Record Details
 |Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
 |Related Artifacts| N/A |
+
