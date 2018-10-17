@@ -5,13 +5,13 @@ that decision.
 
 ## Login Screen Flow:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/LoginFlow.png" height="600" width="500">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/LoginFlow.png" height="550" width="500">
 
 ***
 
 ## Patient Screen Flow:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/PatientFlow.png" height="700" width="550">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/PatientFlow.png" height="700" width="700">
 
 ***
 
