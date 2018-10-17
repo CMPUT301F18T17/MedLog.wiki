@@ -13,7 +13,6 @@ Default font: Arial
 
 ## SCREEN SET TITLE
 
-
 Screen Name                |
 :-------------------------:|
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="200" width="200"> |
@@ -52,12 +51,14 @@ The screen for registering a new Care Provider account, handles entering of thei
 
 ***
 
+## Patient Main Menu
 
-## PROBLEM VIEWING AND CREATION
+Base Main Menu             | Menu On First Login       | Main Menu on Pressing Menu Button
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200">
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewProblemDialog.png" height="500" width="500">
-
-Dialog for creating a new patient problem
+A Patient accounts main menu, where they can proceed to add records, view records, search for records as well as
+view their profile and logout from a menu
 
 ***
 
