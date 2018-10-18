@@ -112,14 +112,6 @@ Setting/Changing problem descriptions
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/DateDialog.png" height="500" width="500">
-
-Dialog for setting a date, used for: 
-
-Setting/Changing the date of a problem
-
-***
-
 ## RECORD VIEWING AND CREATION
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Title.png" height="500" width="500">
