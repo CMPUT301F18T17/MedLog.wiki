@@ -106,7 +106,7 @@ From here the patient can easily add a record by the corresponding button, view 
 
 ***
 
-## Patient Record Creation
+## Patient Add Record
 
 Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
 :-------------------------:|:-------------------------:|:-------------------------:
