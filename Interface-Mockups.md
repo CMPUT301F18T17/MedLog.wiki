@@ -73,6 +73,16 @@ their body pictures and viewing a map of all their geo-location records.
 
 ***
 
+## Patient Add Problem
+
+Add Problem Screen         | Set Date Dialog           | Post Addition Navigation
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddProblemScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddProblemScreen-Calendar.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddProblemScreen-Navigation.png" height="200" width="200"> 
+
+Screen for handling the creation of a new problem, has a specific dialog for setting a date that is initially set to the current one. After creating a new problem, the patient can either proceed to create another, view the created problem or return to the main menu
+
+***
+
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/ProblemView.png" height="500" width="500">
 
 Screen to view a problem, its start date, description and its records.
