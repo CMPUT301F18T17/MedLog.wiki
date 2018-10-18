@@ -106,12 +106,16 @@ From here the patient can easily add a record by the corresponding button, view 
 
 ***
 
-## RECORD VIEWING AND CREATION
+## Patient Record Creation
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Title.png" height="500" width="500">
+Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen-TitleComment.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200"> |
+Body Location when Selected | 
+ <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200">
 
-Beginning of Record Creation, shown the problem to be added to (if create from main menu can change),
-and allows the setting of a record title.
+Screens for when a user wants to create a new Record for a Problem, buttons are present to add all four elements of a
+record, being a title and comment, body location, geographic location, and additional photos. The patient can save the record once at least one has been added.
 
 ***
 
@@ -121,21 +125,9 @@ Setting GeoLocation of the Record
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_BodyLocation.png" height="500" width="500">
-
-Register Body Locations, on click add a photo with an exact location within.
-
-***
-
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Photos.png" height="500" width="500">
 
 Add any optional record photos
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Comment.png" height="500" width="500">
-
-Add a comment to finish off the record.
 
 ***
 
