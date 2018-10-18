@@ -106,35 +106,6 @@ From here the patient can easily add a record by the corresponding button, view 
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/ProblemView.png" height="500" width="500">
-
-Screen to view a problem, its start date, description and its records.
-Changing the problem details is done through its menu.
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/ProblemViewMenu.png" height="500" width="500">
-
-Menu when viewing a problem, allows editing its attributes as well as deleting the problem.
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/ShortTextDialog.png" height="500" width="500">
-
-Dialog for entering a short amount of text, used for: 
-
-Setting/Changing problem names
-
-***
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/LongTextDialog.png" height="500" width="500">
-
-Dialog for entering a longer amount of text, used for:
-
-Setting/Changing problem descriptions
-
-***
-
 ## RECORD VIEWING AND CREATION
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Title.png" height="500" width="500">
