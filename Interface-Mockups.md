@@ -53,7 +53,7 @@ The screen for registering a new Care Provider account, handles entering of thei
 
 ## Patient Main Menu
 
-Base Main Menu             | Menu On First Login       | Main Menu on Pressing Menu Button
+Base Main Menu             | Menu On First Login       | Menu on Pressing Dots
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200">
 
@@ -83,13 +83,24 @@ Screen for handling the creation of a new problem, has a specific dialog for set
 
 ***
 
-## Care Provider Signup
+## Patient Problems List
 
 Patient Problems List        |
 :---------------------------:|
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemsListScreen.png" height="200" width="200"> |
 
 The screen that holds a list of all problems that the patient has, with their title, date and number of records shown
+
+***
+
+## Patient Problem View
+
+Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         | Edit Date Dialog          | Edit Description Dialog |
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:----------------------------:
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> 
+
+Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
+From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
 
 ***
 
