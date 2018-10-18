@@ -96,7 +96,7 @@ The screen that holds a list of all problems that the patient has, with their ti
 ## Patient Problem View
 
 Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         |
-:-------------------------:|:-------------------------:|:-------------------------:|
+:-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> |
  Edit Date Dialog          | Edit Description Dialog     |
 :-------------------------:|:----------------------------:
