@@ -99,7 +99,6 @@ Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog      
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> |
  Edit Date Dialog          | Edit Description Dialog     |
-:-------------------------:|:----------------------------:
  <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> 
 
 Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
