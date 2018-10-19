@@ -154,3 +154,19 @@ Main search menu   | Search records menu  | Search body location menu |
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-searchGeolocationMenu.png" height="200" width="200"> |
 
 Allows users to search for recorded instances via record, body location, or geolocation. Patients will be able to search through their own records while care providers will be able to search through records of their patients.
+
+***
+
+## Care Provider's Patients
+
+View patient list | On tapping a patient | Viewing selected patient's problems |
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-viewPatients.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-viewPatientsPopup.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-viewPatientsProblems.png" height="200" width="200">
+On tapping a patient's problem | On tapping the add button in "View patient list" |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-viewPatientsComment.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-viewPatientsAdd.png" height="200" width="200">
+
+Screen for viewing and interacting with patients as a care provider.
+
+After tapping on a patient, you can either go to their [profile](https://github.com/CMPUT301F18T17/MedLog/wiki/Interface-Mockups#patient-profile-view) or view a list of their problems. You can also tap the add button in the bottom-right corner to search for a patient to add to your patient list.
+
+When viewing a patient's list of problems, you can add a comment to their problem.
