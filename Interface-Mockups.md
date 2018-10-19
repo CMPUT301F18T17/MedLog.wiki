@@ -142,3 +142,13 @@ Slideshow view        |
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-imageSlideshow.png" height="200" width="200"> |
 
 Displays an image window and allows users to swipe or tap on the arrows at either end to view new images, with a box at the bottom that displays thumbnails of the images in that record that the user can tap on to view as well.
+
+***
+
+## Search for records
+
+Main search menu   | Search records menu  | Search body location menu | Search geolocation menu |
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-searchMainMenu.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-searchRecordMenu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-searchBodyLocationMenu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-searchGeolocationMenu.png" height="200" width="200"> |
+
+Allows users to search for recorded instances via record, body location, or geolocation. Patients will be able to search through their own records while care providers will be able to search through records of their patients.
