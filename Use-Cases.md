@@ -17,6 +17,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 9: Related User Story: US 02.02.01](#02.02.01) Add Records to Problems
 * [Use case 10: Related User Story: US 02.03.01](#02.03.01) Record Geo-location
 * [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Body Location
+* [Use case 12: Create Account : US 03.01.01](#03.01.01) Create Account
 
 Task Basics
 ==============
