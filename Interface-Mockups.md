@@ -119,9 +119,11 @@ record, being a title and comment, body location, geographic location, and addit
 
 ***
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/NewRecordDialog_GeoLocation.png" height="500" width="500">
+Setting geolocation        |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/NewRecordDialog_GeoLocation.png" height="200" width="200"> |
 
-Setting GeoLocation of the Record
+Setting the geolocation of a record
 
 ***
 
@@ -133,7 +135,9 @@ Add any optional record photos
 
 ## Slideshow
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/slideshow.png" height="500" width="500">
+Slideshow view        |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/slideshow.png" height="200" width="200"> |
 
 Displays a list of images and a main image window. Selecting an image in the list displays that image in the main image window.
 
@@ -141,6 +145,8 @@ Displays a list of images and a main image window. Selecting an image in the lis
 
 ## User Profile
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/user_profile.png" height="540" width="770">
+View and edit profile        |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/user_profile.png" height="200" width="300"> |
 
 Displays the user's profile (username, user id, contact information) and an option to edit the user's contact information. Patients can view their own user profile, and care providers can view any user profile by tapping on a username within the application.
