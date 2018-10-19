@@ -121,13 +121,15 @@ record, being a title and comment, body location, geographic location, and addit
 
 Setting geolocation        |
 :---------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/NewRecordDialog_GeoLocation.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-NewRecordDialog_GeoLocation.png" height="200" width="200"> |
 
 Setting the geolocation of a record
 
 ***
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/NewRecordDialog_Photos.png" height="500" width="500">
+Adding extra photos        |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-NewRecordDialog_Photos.png" height="200" width="200"> |
 
 Add any optional record photos
 
@@ -137,16 +139,6 @@ Add any optional record photos
 
 Slideshow view        |
 :---------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/slideshow.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-imageSlideshow.png" height="200" width="200"> |
 
-Displays a list of images and a main image window. Selecting an image in the list displays that image in the main image window.
-
-***
-
-## User Profile
-
-View and edit profile        |
-:---------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/user_profile.png" height="200" width="300"> |
-
-Displays the user's profile (username, user id, contact information) and an option to edit the user's contact information. Patients can view their own user profile, and care providers can view any user profile by tapping on a username within the application.
+Displays an image window and allows users to swipe or tap on the arrows at either end to view new images, with a box at the bottom that displays thumbnails of the images in that record that the user can tap on to view as well.
