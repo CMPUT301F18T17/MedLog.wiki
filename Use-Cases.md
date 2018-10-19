@@ -16,7 +16,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 8: Related User Story: US 02.01.01](#02.01.01) View Records for Problem
 * [Use case 9: Related User Story: US 02.02.01](#02.02.01) Add Records to Problems
 * [Use case 10: Related User Story: US 02.03.01](#02.03.01) Record Geo-location
-* [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Geo-location
+* [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Body Location
 
 Task Basics
 ==============
@@ -168,14 +168,13 @@ Record Details
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.04.01">**02.04.01**</a>  |
-| Name | Record Geo-location |
+| Name | Record Body Location |
 | Participating Actors|Record Recorder|
-|Goal | Allows the patient to provide a location of where the record was taken. |
-|Trigger | <b>DEPENDENT : UI</b> |
+|Goal | Allows the patient to provide a location on their body of where the Problem is. |
+|Trigger | User is on the add record screen and clicks ot set body location. |
 | Precondition |Patient has account and has a record currently being modified.|
-| Postcondition| The record contains a location the Patient provided. |
-|Basic Flow| <b>DEPENDENT : UI</b> |
-|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+| Postcondition| The record contains a body location the Patient provided. |
+|Basic Flow| 1. Patient clicks set body location. </br> 2. Patient taps on the body location where they have the problem. </br> 3. Patient clicks "Ok" to save or "Cancel" to cancel. |
+|Alternative Flow| N/A |
+|Exception Flow| 2. Patient clicks on a location not on the body. </br> 2.1. A prompt telling the patient to select a proper location is displayed. |
 |Related Artifacts| N/A |
-
