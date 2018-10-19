@@ -178,3 +178,17 @@ Record Details
 |Alternative Flow| N/A |
 |Exception Flow| 2. Patient clicks on a location not on the body. </br> 2.1. A prompt telling the patient to select a proper location is displayed. |
 |Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="03.01.01">**03.01.01**</a>  |
+| Name | Create User Profile |
+| Participating Actors|User(s)|
+|Goal | Allows the patient to create a user profile with their email address of choice and phone numbers (home, mobile etc) |
+|Trigger | Patient clicks the 'create account' button. |
+| Precondition |Patient must provide their name, a username, password, and thier contact info.|
+| Postcondition| An account with the patient's unique username and contact info is maedd. |
+|Basic Flow| 1. Patient clicks the 'sign up' button, and are brought to the 'sign up' menu. </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields. </br>  2.1. An optional field prompts the patient to select a profile picture. </br>  2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo. </br>  2.3 Patient is brought back to the 'sign up' menu where the selected photo has been added to the field. </br> 3. Patient clicks the 'create account' button. </br> 4. System sends a message to the patient notifying them that their account has been created. </br> 5. Patient is brought back to the main menu, where they are logged in to their newly created acount. |
+|Alternative Flow| USER DOES NOT SELECT A PHOTO </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields, but no photo is selected for the optional field. </br> 3. Patient clicks the 'create account' button. </br> 4. System sends a message to the patient notifying them that their account has been created. </br> 5. Patient is brought back to the main menu, where they are logged in to their newly created acount. </br> USER CANCELS </br> 2. At some point while filling in the required fields, the patient decides not to create a new profile. </br> 3. User clicks the 'cancel' button. </br> 4. Patient is brought back to the 'login' menu. |
+|Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY </br> 3. User selects 'create account button' </br>   3.1 Patient is notified about required fields that are not filled in or in the wrong format </br>  3.2 Patient fills out required fields again and returns to step 3. </br> USERNAME IS ALREADY TAKEN </br> 3. User selects 'create account button' </br>   3.1 Patient is notified that their chosen username already exists, and must enter a different one. </br>  3.2 Patient enters a different username and returns to step 3. </br>   PHOTO IS TOO LARGE </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields. </br>     2.1. An optional field prompts the patient to select a profile picture. </br>     2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo that is larger than 65536 bytes. </br>   2.3 Patient is brought back to the 'sign up' menu where a message is given stating that their chosen photo was too large and must try again. </br>     2.4 User is given the option to choose another photo, and is returned to step 2.  |
+|Related Artifacts| N/A |
