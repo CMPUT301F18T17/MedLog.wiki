@@ -15,7 +15,7 @@ Default font: Arial
 
 Screen Name                |
 :-------------------------:|
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/defaultMockup.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/defaultMockup.png" height="200" width="200"> |
 
 SCREEN SET DESCRIPTION
 
@@ -25,7 +25,7 @@ SCREEN SET DESCRIPTION
 
 Start Screen               |       Patient Login       |   Care Provider Login
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-startScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientLoginScreen.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerLoginScreen.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-startScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientLoginScreen.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerLoginScreen.png" height="200" width="200">
 
 The Initial start screen and logins for Patients and Care Providers.
 
@@ -35,7 +35,7 @@ The Initial start screen and logins for Patients and Care Providers.
 
 Username Input             | Email Input               | Phone Number Input
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-Username.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-Email.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientSignupScreen-PhoneNumber.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSignupScreen-Username.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSignupScreen-Email.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSignupScreen-PhoneNumber.png" height="200" width="200">
 
 The signup screens for creating a Patient account, includes entering a username and adding required contact information.
 
@@ -45,7 +45,7 @@ The signup screens for creating a Patient account, includes entering a username 
 
 Username Input             |
 :-------------------------:|
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
 
 The screen for registering a new Care Provider account, handles entering of their username.
 
@@ -55,7 +55,7 @@ The screen for registering a new Care Provider account, handles entering of thei
 
 Base Main Menu             | Menu On First Login       | Menu on Pressing Dots
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200">
 
 A Patient accounts main menu, where they can proceed to add records, view records, search for records as well as
 view their profile and logout from a menu
@@ -66,7 +66,7 @@ view their profile and logout from a menu
 
 Main Profile View          | Edit Contact Information  |
 :-------------------------:|:-------------------------:|
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProfileScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProfileScreen-Edit.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Edit.png" height="200" width="200">
 
 Screen for patients to edit and view their contact information, as well as related account functionality such as changing
 their body pictures and viewing a map of all their geo-location records.
@@ -77,7 +77,7 @@ their body pictures and viewing a map of all their geo-location records.
 
 Add Problem                | Set Date Dialog           | Post Addition Navigation
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddProblemScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddProblemScreen-Calendar.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddProblemScreen-Navigation.png" height="200" width="200"> 
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddProblemScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddProblemScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddProblemScreen-Navigation.png" height="200" width="200"> 
 
 Screen for handling the creation of a new problem, has a specific dialog for setting a date that is initially set to the current one. After creating a new problem, the patient can either proceed to create another, view the created problem or return to the main menu
 
@@ -87,7 +87,7 @@ Screen for handling the creation of a new problem, has a specific dialog for set
 
 Patient Problems List        |
 :---------------------------:|
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemsListScreen.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemsListScreen.png" height="200" width="200"> |
 
 The screen that holds a list of all problems that the patient has, with their title, date and number of records shown
 
@@ -97,9 +97,9 @@ The screen that holds a list of all problems that the patient has, with their ti
 
 Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         |
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> |
  Edit Date Dialog          | Edit Description Dialog     |
- <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> 
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> 
 
 Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
 From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
@@ -110,22 +110,22 @@ From here the patient can easily add a record by the corresponding button, view 
 
 Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen.png" height="200" width="200">  | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen-TitleComment.png" height="200" width="200"> | <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200"> |
 Body Location when Selected | 
- <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/medLog-patientAddRecordScreen-BodySelected.png" height="200" width="200"> |
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-BodySelected.png" height="200" width="200"> |
 
 Screens for when a user wants to create a new Record for a Problem, buttons are present to add all four elements of a
 record, being a title and comment, body location, geographic location, and additional photos. The patient can save the record once at least one has been added.
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_GeoLocation.png" height="500" width="500">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/NewRecordDialog_GeoLocation.png" height="500" width="500">
 
 Setting GeoLocation of the Record
 
 ***
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/mockupImages/NewRecordDialog_Photos.png" height="500" width="500">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/NewRecordDialog_Photos.png" height="500" width="500">
 
 Add any optional record photos
 
