@@ -67,9 +67,11 @@ the user.
 
 ## Patient Profile View
 
-Main Profile View          | Edit Contact Information  |
-:-------------------------:|:-------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Edit.png" height="200" width="200">
+Main Profile View          | Edit Contact Information  | Body Picture Selection Dialog |
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Edit.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Body.png" height="200" width="200">
+When Adding a photo  | Map of All Location Based Records Dialog
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-BodySelect.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Map.png" height="200" width="200">
 
 Screen for patients to edit and view their contact information, as well as related account functionality such as changing
 their body pictures and viewing a map of all their geo-location records.
