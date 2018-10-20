@@ -123,6 +123,16 @@ From here the patient can easily add a record by the corresponding button, view 
 
 ***
 
+## Patient Problem Records List
+
+Patient Problem Records List |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordsListScreen.png" height="200" width="200"> |
+
+The screen that presents a list of all the records that are attached to a given problem of the patients.
+
+***
+
 ## Patient Add Record
 
 Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
