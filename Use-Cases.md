@@ -24,7 +24,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 16: Related User Story: US 02.09.01](#02.09.01) Consistent Photo Helper
 * [Use case 17: Related User Story: US 02.10.01](#02.10.01) Slideshow Mode
 * [Use case 18: Related User Story: US 03.01.01](#03.01.01) Create Account
-* [Use case 19: Related User Story: US 3.02.01](#03.02.01) Edit Account Details
+* [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 
 Task Basics
 ==============
@@ -253,7 +253,7 @@ Record Details
 |Trigger | Patient is taking photos of the same Problem location. |
 | Precondition | Patient has taken a photo of the location before. |
 | Postcondition| The Patient will have consistent photos of the same location. |
-|Basic Flow| <b>DEPENDENT : DISCUSSION</b> | 
+|Basic Flow| <b>DEPENDENT : DISCUSSION</b> |
 |Alternative Flow| <b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow | <b>DEPENDENT : BASIC FLOW</b> |
 |Related Artifacts| N/A |
@@ -267,7 +267,7 @@ Record Details
 |Trigger | User clicks on view attacked photos on a problem. |
 | Precondition | Problem has photos associated with it and the User has permission to view Problem. |
 | Postcondition| The Problems photos will be displayed in a slideshow to demonstrate to the Care Provider the changes. |
-|Basic Flow| <b>DEPENDENT : DISCUSSION</b> | 
+|Basic Flow| <b>DEPENDENT : DISCUSSION</b> |
 |Alternative Flow| <b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow | <b>DEPENDENT : BASIC FLOW</b> |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
