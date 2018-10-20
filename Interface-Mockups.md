@@ -3,9 +3,9 @@
 TODO GENERAL INTRO
 
 ***
-# Mockups
+# Login
 
-## Login
+## Login Screens
 
 Start Screen               |       Patient Login       |   Care Provider Login
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -15,7 +15,9 @@ The Initial start screen and logins for Patients and Care Providers.
 
 ***
 
-## Patient Signup
+# Patient Related Mockups
+
+## Patient - Signup
 
 Username Input             | Email Input               | Phone Number Input
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -25,17 +27,7 @@ The signup screens for creating a Patient account, includes entering a username 
 
 ***
 
-## Care Provider Signup
-
-Username Input             |
-:-------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
-
-The screen for registering a new Care Provider account, handles entering of their username.
-
-***
-
-## Patient Main Menu
+## Patient - Main Menu
 
 Base Main Menu             | Menu on Pressing Dots     | Menu On First Login      |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -49,7 +41,7 @@ the user.
 
 ***
 
-## Patient Profile View
+## Patient - Profile View
 
 Main Profile View          | Edit Contact Information  | Body Picture Selection Dialog |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -62,7 +54,7 @@ their body pictures and viewing a map of all their geo-location records.
 
 ***
 
-## Patient Add Problem
+## Patient - Create Problem
 
 Add Problem                | Set Date Dialog           | Post Addition Navigation
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -72,7 +64,7 @@ Screen for handling the creation of a new problem, has a specific dialog for set
 
 ***
 
-## Patient Problems List
+## Patient - Problems List
 
 Patient Problems List        |
 :---------------------------:|
@@ -82,7 +74,7 @@ The screen that holds a list of all problems that the patient has, with their ti
 
 ***
 
-## Patient Search Problems and Records
+## Patient - Search Problems and Records
 
 Main Search Menu   | Set Search Map Location Dialog  | Map Location Set |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -94,7 +86,7 @@ Allows the patient to search their problems and records by specific keywords, bo
 
 ***
 
-## Patient Problem View
+## Patient - View Problem
 
 Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -107,7 +99,7 @@ From here the patient can easily add a record by the corresponding button, view 
 
 ***
 
-## Patient Problem Records List
+## Patient - Problem Records List
 
 Patient Problem Records List |
 :---------------------------:|
@@ -117,7 +109,7 @@ The screen that presents a list of all the records that are attached to a given 
 
 ***
 
-## Patient Add Record
+## Patient - Add Record
 
 Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -134,7 +126,7 @@ record, being a title and comment, body location, geographic location, and addit
 ***
 
 
-## Patient Record View
+## Patient - View Record
 
 Base Record View           | Record Title and Comment Dialog | Record Body Location Dialog |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -147,7 +139,19 @@ From here the patient can easily add a record by the corresponding button, view 
 
 ***
 
-## Care Provider Main Menu
+# Care Provider Related Mockups
+
+### Care Provider - Signup
+
+Username Input             |
+:-------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerSignupScreen.png" height="200" width="200"> |
+
+The screen for registering a new Care Provider account, handles entering of their username.
+
+***
+
+## Care Provider - Main Menu
 
 Base Main Menu             | Menu on Pressing Dots     |
 :-------------------------:|:-------------------------:
@@ -158,7 +162,7 @@ or perform a search of problems or records that their patients have.
 
 ***
 
-## Care Provider Add Patient
+## Care Provider - Add Assigned Patient
 
 Add Patient                | Post Addition Navigation
 :-------------------------:|:-------------------------:
@@ -169,7 +173,7 @@ proceed to add another, view the patients profile or return to the main menu
 
 ***
 
-## Care Provider Assigned Patient List
+## Care Provider - Assigned Patient List
 
 Assigned Patient List      |
 :-------------------------:|
@@ -179,7 +183,7 @@ Screen for Care Providers to view a list of all of their assigned patients.
 
 ***
 
-## Care Provider Patient Information View
+## Care Provider - Patient Information View
 
 Patient Information View   |  Map of All Location Based Records Dialog |
 :-------------------------:|:-------------------------:
@@ -190,7 +194,7 @@ Screen for Care Providers to view a list of all of their assigned patients.
 
 ***
 
-## Care Provider Patient Problems List
+## Care Provider - Patient Problems List
 
 Patient Problems List        |
 :---------------------------:|
@@ -201,7 +205,7 @@ of records shown
 
 ***
 
-## Care Provider Problem View
+## Care Provider - View Patient Problem
 
 Base Problem View          | Slideshow View Dialog     | Add Comment Record Dialog
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -215,7 +219,7 @@ records attached to the problem, or add a new comment record to the problem.
 
 ***
 
-## Care Provider Patient Problem Records List
+## Care Provider - Patient Problem Records List
 
 Patient Problem Records List |
 :---------------------------:|
@@ -226,7 +230,7 @@ The screen from which a Care Provider can see all of the records that are attach
 ***
 
 
-## Patient Record View
+## Care Provider - View Patient Problem Record
 
 Base Record View           | Record Title and Comment Dialog | Record Body Location Dialog |
 :-------------------------:|:-------------------------:|:-------------------------:
@@ -240,7 +244,7 @@ a title and comment, a map location, a body location or photos.
 ***
 
 
-## Patient Search Problems and Records
+## Care Provider - Search Patient Problems and Records
 
 Main Search Menu   | Set Search Map Location Dialog  | Map Location Set |
 :-------------------------:|:-------------------------:|:-------------------------:
