@@ -1,11 +1,11 @@
 **Terms:**
-* User - An account on our system that is associated with a person. A user is either a patient or a care provider. https://www.computerhope.com/jargon/u/user.htm
+* [User](https://www.computerhope.com/jargon/u/user.htm) - An account on our system that is associated with a person. A user is either a patient or a care provider.
 	* Patient - A person who is looked after by one or more care providers.
 	* Care Provider - A person who looks after one or more patients.
 
 * Patient List - A list of patients that a care provider is assigned to.
 
-* Body Photo - A picture of a patient's body. May be called a body picture, body location picture, or body location photo. https://www.computerhope.com/jargon/p/picture.htm
+* Body Photo - A [picture](https://www.computerhope.com/jargon/p/picture.htm) of a patient's body. May be called a body picture, body location picture, or body location photo.
 	* Front body location photo - A body photo that shows the front of the patient's body. (Same side as his/her face.)
 	* Back body location photo - A body photo that shows the back of the patient's body. (Opposite of the side with his/her face.)
 	* Point location - A position on a body photo that is associated with a body location.
@@ -16,18 +16,18 @@
 
 * Record - A document associated with a problem. It may contain a body location, a geo location, up to 10 photos, a record title, and/or a record comment. It must contain a timestamp.
 	* Body Location - A position on the user's body that can be tracked.
-	* Geo Location - A location on Earth provided by a GPS. https://techterms.com/definition/gps
-	* Photo - A picture of a part of the user's body. May be called a photograph. https://www.computerhope.com/jargon/p/picture.htm
+	* Geo Location - A location on Earth provided by a [GPS](https://techterms.com/definition/gps).
+	* Photo - A [picture](https://www.computerhope.com/jargon/p/picture.htm) of a part of the user's body. May be called a photograph.
 	* Record Title - A very short line of text used to identify a record.
 	* Record Comment - A longer text description of a record or things related to a record. May be called a description.
 	* Timestamp - An indicator of a time associated with a record.
 
 * Slideshow - A mode in which photos associated with a problem can be viewed in quick succession.
 
-* Search - A function used to quickly find specific problems or records. It may be initiated using a keyword, geo location, or body location. https://www.computerhope.com/jargon/k/keyword.htm
+* [Search](https://www.computerhope.com/jargon/s/search.htm) - A function used to quickly find specific problems or records. It may be initiated using a [keyword](https://www.computerhope.com/jargon/k/keyword.htm), geo location, or body location.
 
 * User Profile - A set of information specific to a single user. It includes a user ID. If the user is a patient, it also includes contact information.
 	* User ID - A unique line of text that identifies a user. May be called a username. (8 characters minimum)
 	* Contact Information - Information that can be used to contact the user. Includes an email address and phone number.
-		* Email Address - An identifier that can be used to send an email to the user. https://www.dictionary.com/browse/e-mail
-		* Phone Number - A series of digits that can be used to contact the user by telephone. https://www.dictionary.com/browse/telephone
+		* Email Address - An identifier that can be used to send an [email](https://www.dictionary.com/browse/e-mail) to the user.
+		* Phone Number - A series of digits that can be used to contact the user by [telephone](https://www.dictionary.com/browse/telephone).
