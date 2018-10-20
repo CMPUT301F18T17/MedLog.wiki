@@ -190,6 +190,67 @@ Screen for Care Providers to view a list of all of their assigned patients.
 
 ***
 
+## Care Provider Patient Problems List
+
+Patient Problems List        |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemsListScreen.png" height="200" width="200"> |
+
+The screen that holds a list of all problems that a Care Providers patient has, with their title, date and number 
+of records shown
+
+***
+
+## Care Provider Problem View
+
+Base Problem View          | Slideshow View Dialog     | Add Comment Record Dialog
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerProblemViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerProblemViewScreen-Slideshow.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerProblemViewScreen-TitleComment.png" height="200" width="200"> |
+
+Screen for a Care Provider to view one of their patients problems, showing its title, date it started and a
+description that the patient wrote. Furthermore the username of the patient who created it is shown.
+
+From here the Care Provider can view all the records attached to the problem, view a slideshow of all the photo
+records attached to the problem, or add a new comment record to the problem.
+
+***
+
+## Care Provider Patient Problem Records List
+
+Patient Problem Records List |
+:---------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordsListScreen.png" height="200" width="200"> |
+
+The screen from which a Care Provider can see all of the records that are attached to a given problem.
+
+***
+
+
+## Patient Record View
+
+Base Record View           | Record Title and Comment Dialog | Record Body Location Dialog |
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Body.png" height="200" width="200"> |
+Record Map Location Dialog      | Record Photos Dialog
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Photos.png" height="200" width="200">
+
+Screen for a Care Provider to view a record within a problem. It shows the related problem and the timestamp it was recorded at. From here the Care Provider can view any attached record data, such as
+a title and comment, a map location, a body location or photos.
+
+***
+
+
+## Patient Search Problems and Records
+
+Main Search Menu   | Set Search Map Location Dialog  | Map Location Set |
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-MapSelected.png" height="200" width="200">
+| Set Search Body Location Dialog  | Body Location Set | With Search Results Printed
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-BodySelected.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerSearchScreen-Results.png" height="200" width="200">
+
+Allows the Care Provider to search their problems and records by specific keywords, body locations and geographic locations.
+
+***
 
 <!---
 
