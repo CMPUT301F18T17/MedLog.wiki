@@ -17,8 +17,8 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 9: Related User Story: US 02.02.01](#02.02.01) Add Records to Problems
 * [Use case 10: Related User Story: US 02.03.01](#02.03.01) Record Geo-location
 * [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Body Location
-* [Use case 12: Related User Story: US 02.05.01](#02.05.01) Record Title and Comment
-
+* [Use case 12: Related User Story: US 02.05.01](#02.05.01) Add Title and Comment to Record
+* [Use case 13: Related User Story: US 02.06.01](#02.06.01) Add Photo to Record
 
 * [Use case 18: Related User Story : US 03.01.01](#03.01.01) Create Account
 * [Use case 19: Related User Story : US 3.02.01](#03.02.01) Edit Account Details
@@ -163,11 +163,11 @@ Record Details
 | Participating Actors|Record Recorder, Patient|
 |Goal | Allows the patient to provide a location of where the record was taken. |
 |Trigger | Patient selects geo-location from the list of record types they can choose.  |
-| Precondition |Patient has account and has a record currently being modified. Patient has allowed location permissions.|
+| Precondition |Patient has account and has a record currently being modified.|
 | Postcondition| The record contains a location the Patient provided. An update task is created, and the user is return to the add record subtype menu. |
 |Basic Flow| 1. Patient selects geo-location. </br> 2. System displays a map. </br> 3. Patient selects the location they would like to record</br> 4. System drops pin on location to show selected location. </br> 5. User clicks ok. </br> 6. System updates location on record and adds it to the Problem.  |
 |Alternative Flow| 5. Patient clicks cancel. </br> 5.1 System returns Patient back to the record subtype menu with nothing recorded. |
-|Exception Flow| 3. Patient does not select a location. </br> 3.1 System prompts user to input a valid location. |
+|Exception Flow| 3. Patient does not select a location. </br> 3.1 System prompts user to input a valid location.|
 |Related Artifacts| [Use case 1: US 01.05.01](#01.05.01) |
 
 | TYPE | DESCRIPTION|
@@ -176,7 +176,7 @@ Record Details
 | Name | Record Body Location |
 | Participating Actors|Record Recorder, Patient|
 |Goal | Allows the patient to provide a location on their body of where the Problem is. |
-|Trigger | Patient is on the add record screen and clicks ot set body location. |
+|Trigger | Patient is on the add record screen and clicks to set body location. |
 | Precondition |Patient has account and has a record currently being modified.|
 | Postcondition| The record contains a body location the Patient provided. |
 |Basic Flow| 1. Patient clicks set body location. </br> 2. System displays a cut out of a person. </br> 3. Patient taps on the body location where they have the problem. </br> 4. System circles the choice to show Patient. </br> 5. Patient clicks ok to save. |
@@ -187,15 +187,29 @@ Record Details
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.05.01">**02.05.01**</a>  |
-| Name | Record Title and Comment |
+| Name  Add Title and Comment to Record|
 | Participating Actors| Record Recorder, Patient|
 |Goal | Allows the patient to provide a title and a comment to one of their records. |
-|Trigger | Patient clicks on "Title and Comment" in the "Add Record" window. |
+|Trigger | Patient clicks on title and comment image in the "Add Record" window. |
 | Precondition | Patient is currently in the process of adding a record.|
 | Postcondition| The record contains a title and comment. |
-|Basic Flow| 1. Patient clicks add title and comment. </br> 2. System displays an edit dialogue. </br> 4. Patient enters a title and description. </br> 5. System displays the text they entered. </br> 6. Patient clicks ok. </br> 7. System submits the title and comment for the current record. |
+|Basic Flow| 1. Patient clicks add title and comment. </br> 2. System displays an edit dialogue. </br> 4. Patient enters a title and description. </br> 5. System displays the text they entered. </br> 6. Patient clicks ok. </br> 7. System submits the title and comment for the current record and returns the Patient to the previous menu. |
 |Alternative Flow| 6. Patient clicks on cancel. </br> 6.1 the information entered is discarded and the Patient is returned to the previous menu. |
-|Exception Flow | 4. Patient leaves a boxe empty or it consists of spaces. </br> 4.1 System prompts Patient to enter a valid title and description, disables ok button until its valid.|
+|Exception Flow | 4. Patient leaves a box empty or it consists of spaces. </br> 4.1 System prompts Patient to enter a valid title and description, disables ok button until its valid.|
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.06.01">**02.06.01**</a>  |
+| Name | Add Photo to Record |
+| Participating Actors| Record Recorder, Patient|
+|Goal | Allows the patient to provide a photo to one of their records. |
+|Trigger | Patient clicks on Photo image in the "Add Record" window. |
+| Precondition | Patient is currently in the process of adding a record and Patient provided camera permissions.|
+| Postcondition| The record contains a photo. |
+|Basic Flow| 1. Patient clicks add photo. </br> 2. System displays a multi-image upload view. </br> 4. Patient clicks "+" to add a photo. </br> 5. System opens camera. <br> 6. Patient takes a photo. </br> 7. System adds photo to the multi-viewer. </br> 8. Patient clicks on ok. </br> 9. System submits the photos for the current record and returns the Patient to the preivous menu. |
+|Alternative Flow| 8. Patient clicks on cancel. </br> 8.1 the photos are removed Patient is returned to the previous menu. |
+|Exception Flow | 5. Patient did not provide camera permissions. </br> 5.1 System displays that it cannot take photos without the permission and requests the Patient for it. </br> 5.2 if the Patient ignores it, return to the previous menu. </br>8. Patient did not take any photos. </br> 8.1 System returns to the previous menu and ignores photo.|
 |Related Artifacts| N/A |
 
 
