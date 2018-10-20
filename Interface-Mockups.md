@@ -1,24 +1,8 @@
 ***
 
-# Basic UI Interface Creation Rules: 
-
-To start download the default mockup from below, then create the UI mockup in an image editor with the
-default as the base.
-
-Default font: Arial
+TODO GENERAL INTRO
 
 ***
-
-# Mockup Style Guide
-
-## SCREEN SET TITLE
-
-Screen Name                |
-:-------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/defaultMockup.png" height="200" width="200"> |
-
-SCREEN SET DESCRIPTION
-
 # Mockups
 
 ## Login
@@ -160,6 +144,51 @@ Record Map Location Dialog      | Record Photos Dialog
 
 Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
 From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
+
+***
+
+## Care Provider Main Menu
+
+Base Main Menu             | Menu on Pressing Dots     |
+:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerMainMenuScreen.png" height="200" width="200">
+
+A Care Provider accounts main menu, where they can proceed to add assigned patients, view their assigned patients
+or perform a search of problems or records that their patients have.
+
+***
+
+## Care Provider Add Patient
+
+Add Patient                | Post Addition Navigation
+:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerAddPatientScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerAddPatientScreen-Navigation.png" height="200" width="200">
+
+Screen for Care Providers to add patients that they are assigned to. After adding a patient, the provider can either
+proceed to add another, view the patients profile or return to the main menu
+
+***
+
+## Care Provider Assigned Patient List
+
+Assigned Patient List      |
+:-------------------------:|
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerPatientsListScreen.png" height="200" width="200"> |
+
+Screen for Care Providers to view a list of all of their assigned patients.
+
+***
+
+## Care Provider Patient Information View
+
+Patient Information View   |  Map of All Location Based Records Dialog |
+:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerPatientInfoScreen.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Map.png" height="200" width="200">
+
+Screen for Care Providers to view their patients contact information, they can also view a map of all geographically located records from the patient as well as all of their problems.
+Screen for Care Providers to view a list of all of their assigned patients.
+
+***
 
 
 ## Slideshow
