@@ -103,8 +103,8 @@ The screen that holds a list of all problems that the patient has, with their ti
 Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> |
- Edit Date Dialog          | Edit Description Dialog     |
- <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> 
+ Edit Date Dialog          | Edit Description Dialog     | Slideshow View Dialog
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Slideshow.png" height="200" width="200"> 
 
 Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
 From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
