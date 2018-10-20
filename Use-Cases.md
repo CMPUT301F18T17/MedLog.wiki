@@ -187,7 +187,7 @@ Record Details
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.05.01">**02.05.01**</a>  |
-| Name  Add Title and Comment to Record|
+| Name | Add Title and Comment to Record|
 | Participating Actors| Record Recorder, Patient|
 |Goal | Allows the patient to provide a title and a comment to one of their records. |
 |Trigger | Patient clicks on title and comment image in the "Add Record" window. |
