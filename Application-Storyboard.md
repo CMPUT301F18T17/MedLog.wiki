@@ -42,3 +42,7 @@ Storyboard images are done in regards to more self contained logical actions of 
 ## Care Provider Signup Storyboard
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-providerSignupStoryBoard.png" height="150" width="600">
+
+## Care Provider Main Menu Storyboards
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-providerMenuStoryBoard.png" height="450" width="600">
