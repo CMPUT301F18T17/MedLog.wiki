@@ -98,6 +98,18 @@ The screen that holds a list of all problems that the patient has, with their ti
 
 ***
 
+## Patient Search Problems and Records
+
+Main Search Menu   | Set Search Map Location Dialog  | Map Location Set |
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-MapSelected.png" height="200" width="200">
+| Set Search Body Location Dialog  | Body Location Set | With Search Results Printed
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-BodySelected.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Results.png" height="200" width="200">
+
+Allows the patient to search their problems and records by specific keywords, body locations and geographic locations.
+
+***
+
 ## Patient Problem View
 
 Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         |
