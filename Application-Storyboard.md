@@ -5,7 +5,7 @@ that decision.
 
 ***
 
-## Login Screen Flow: ***FINISHED***
+## Login Screen Flow: ***FINISHED*** - HAS STORYBOARDS NOW
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/LoginFlow.png" height="550" width="500">
 
