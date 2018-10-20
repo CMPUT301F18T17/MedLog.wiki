@@ -1,17 +1,14 @@
-***
-
-TODO GENERAL INTRO
-
-***
-# Login
+# Login Related Mockups
 
 ## Login Screens
 
-Start Screen               |       Patient Login       |   Care Provider Login
+Initial Start Screen       |       Patient Login       |   Care Provider Login
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-startScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientLoginScreen.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerLoginScreen.png" height="200" width="200">
 
-The Initial start screen and logins for Patients and Care Providers.
+The initial start screen and related login screens for patients and care provider users.
+
+Both patients and care providers must provide a unique username to login to their account, if they do not have one then they can proceed to signup screens to create an account.
 
 ***
 
@@ -23,21 +20,23 @@ Username Input             | Email Input               | Phone Number Input
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSignupScreen-Username.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSignupScreen-Email.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSignupScreen-PhoneNumber.png" height="200" width="200">
 
-The signup screens for creating a Patient account, includes entering a username and adding required contact information.
+The signup screens for creating a patient account. They include the entering of a unique username, as well as the addition of an email and phone number for required patient contact information.
 
 ***
 
 ## Patient - Main Menu
 
-Base Main Menu             | Menu on Pressing Dots     | Menu On First Login      |
-:-------------------------:|:-------------------------:|:-------------------------:
+Base Main Menu             | Menu Options Dropdown     | First Login Body Photo Prompt |
+:-------------------------:|:-------------------------:|:------------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200">
-Body Photo Selection Dialog | When Adding a photo  |  After photo is added
+Body Photo Selection Dialog | Body Photo Location Prompt  | Body Photo Dialog With Added Photo
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodySelect.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodyAdded.png" height="200" width="200">
 
-A Patient accounts main menu, where they can proceed to add records, view records, search for records as well as view their profile and logout from a menu
-Furthermore on the first login an option and resulting dialog for adding body photos is presented to
-the user.
+The main menu screens for a patient account. From here the patient can proceed to screens that allow them to add a problem, view their existing problems or search through all of their problems and records with certain keywords.
+
+A menu dropdown in the upper right corner allows a patient to travel to a screen to view their profile and its related information, as well as to logout from the system back to the initial login start screen.
+
+During the first patient login they are given an additional option for adding body photos to their account, if not existing cut-out-doll front and back ones are provided. Otherwise if they choose to dialogs are presented to take new or add existing body photos to their account.
 
 ***
 
