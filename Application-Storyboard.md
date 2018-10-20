@@ -1,3 +1,5 @@
+# Flow Diagrams
+
 Arrows indicate the path the user can take, so for example a user can choose to login as a patient and then later reverse
 that decision.
 
@@ -20,3 +22,11 @@ that decision.
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/ProviderFlow.png" height="500" width="330">
 
 ***
+
+# Actual Storyboards
+
+Storyboard images are done in regards to more self contained logical actions of the program, these resources are used to create them:
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-keyboard.png" height="250" width="250">
+
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-userClick.png" height="250" width="250">
