@@ -27,6 +27,6 @@ that decision.
 
 Storyboard images are done in regards to more self contained logical actions of the program, these resources are used to create them:
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-keyboard.png" height="250" width="250">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-keyboard.png" height="250" width="400">
 
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-userClick.png" height="250" width="250">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-userClick.png" height="250" width="300">
