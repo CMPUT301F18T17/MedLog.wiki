@@ -111,27 +111,12 @@ From here the patient can easily add a record by the corresponding button, view 
 Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200"> |
-Body Location when Selected | 
- <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-BodySelected.png" height="200" width="200"> |
+Body Location when Selected | Map Location Dialog | Map Location when Selected
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-BodySelected.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Map.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-MapSelected.png" height="200" width="200"> |
+
 
 Screens for when a user wants to create a new Record for a Problem, buttons are present to add all four elements of a
 record, being a title and comment, body location, geographic location, and additional photos. The patient can save the record once at least one has been added.
-
-***
-
-Setting geolocation        |
-:---------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-NewRecordDialog_GeoLocation.png" height="200" width="200"> |
-
-Setting the geolocation of a record
-
-***
-
-Adding extra photos        |
-:---------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-NewRecordDialog_Photos.png" height="200" width="200"> |
-
-Add any optional record photos
 
 ***
 
