@@ -27,9 +27,10 @@ The signup screens for creating a patient account. They include the entering of 
 ## Patient - Main Menu
 
 Base Main Menu             | Menu Options Dropdown     | First Login Body Photo Prompt |
-:-------------------------:|:-------------------------:|:------------------------------:
+:-------------------------:|:-------------------------:|:-----------------------------:|
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200">
 Body Photo Selection Dialog | Body Photo Location Prompt  | Body Photo Dialog With Added Photo
+:--------------------------:|:---------------------------:|:---------------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodySelect.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodyAdded.png" height="200" width="200">
 
 The main menu screens for a patient account. From here the patient can proceed to screens that allow them to add a problem, view their existing problems or search through all of their problems and records with certain keywords.
