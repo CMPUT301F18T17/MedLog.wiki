@@ -128,30 +128,29 @@ Record Details
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.01.01">**02.01.01**</a>  |
 | Name | View Records for Problem |
-| Participating Actors|Problem Viewer|
-|Goal | Allow the patient to view all records they submitted for a given problem. |
-|Trigger | Patient clicks "Records" button after opening a Problem. |
-| Precondition |Patient has account and has picked a Problem to view information on.|
-| Postcondition| The Patient is able to view all records they have submitted. |
-|Basic Flow| <b>DEPENDENT : UI</b> |
-|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+| Participating Actors|Problem Viewer, Patient, Care Provider|
+|Goal | Allow the patient or care provider to view all records they submitted for a given problem. |
+|Trigger | User clicks "View Records" button after opening a Problem. |
+| Precondition | User has picked one a Problem to view information on and has permission to access the information. |
+| Postcondition| The User is able to view all records for the selected Problem. |
+|Basic Flow| 1. User clicks "View Records". </br> 2. System displays a list of the records with their respective identifyer. |
+|Alternative Flow| N/A |
+|Exception Flow| 2. There are no records to show the Patient. </br> 2.1 In the space provided display "No Records for this Problem". |
 |Related Artifacts| N/A |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.02.01">**02.02.01**</a>  |
 | Name |Add Records to Problems |
-| Participating Actors|Record Recorder, Problem Recorder|
+| Participating Actors|Record Recorder, Problem Updater, Patient|
 |Goal | Allow the patient to add records of their condition to the problem. |
 |Trigger | Patient clicks "Add Record" after opening a Problem. |
-| Precondition |Patient has account and has picked a Problem to to add a record to.|
+| Extends | [Use case 1: US 01.05.01](#01.05.01) |
+| Precondition |Patient has picked a Problem to to add a record to and is on the detailed view of the Problem.|
 | Postcondition|An update task with status "awaiting" is sent to notify the server of the new record. |
-|Basic Flow| <b>DEPENDENT : UI</b> |
-|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01) |
-| Note| <b>DEPENDENT : REDUNDANT USE CASE</b>|
+|Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
+|Alternative Flow| N/A |
+|Exception Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -159,13 +158,13 @@ Record Details
 | Name | Record Geo-location |
 | Participating Actors|Record Recorder|
 |Goal | Allows the patient to provide a location of where the record was taken. |
-|Trigger | <b>DEPENDENT : UI</b> |
-| Precondition |Patient has account and has a record currently being modified.|
-| Postcondition| The record contains a location the Patient provided. |
-|Basic Flow| <b>DEPENDENT : UI</b> |
-|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Related Artifacts| N/A |
+|Trigger | Patient selects geo-location from the list of record types they can choose.  |
+| Precondition |Patient has account and has a record currently being modified. Patient has allowed location permissions.|
+| Postcondition| The record contains a location the Patient provided. An update task is created, and the user is return to the add record subtype menu. |
+|Basic Flow| 1. Patient selects geo-location. </br> 2. System displays a map. </br> 3. Patient selects the location they would like to record</br> 4. System drops pin on location to show selected location. </br> 5. User clicks ok. </br> 6. System updates location on record and adds it to the Problem.  |
+|Alternative Flow| N/A |
+|Exception Flow| 3. Patient does not select a location. </br> 3.1 System prompts user to input a valid location. </br> 5. Patient clicks cancel. </br> 5.1 System returns Patient back to the record subtype menu with nothing recorded.|
+|Related Artifacts| [Use case 1: US 01.05.01](#01.05.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
