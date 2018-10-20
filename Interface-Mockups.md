@@ -111,8 +111,10 @@ From here the patient can easily add a record by the corresponding button, view 
 Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200"> |
-Body Location when Selected | Map Location Dialog | Map Location when Selected
+Body Location when Selected | Map Location Dialog | Map Location when Selected |
  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-BodySelected.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Map.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-MapSelected.png" height="200" width="200"> |
+Photo Dialog | When Adding a photo | After photo is added |
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Photo.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-PhotoType.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-PhotoAdded.png" height="200" width="200"> |
 
 
 Screens for when a user wants to create a new Record for a Problem, buttons are present to add all four elements of a
