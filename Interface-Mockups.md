@@ -53,12 +53,15 @@ The screen for registering a new Care Provider account, handles entering of thei
 
 ## Patient Main Menu
 
-Base Main Menu             | Menu On First Login       | Menu on Pressing Dots
+Base Main Menu             | Menu on Pressing Dots     | Menu On First Login      |
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200">
+Body Photo Selection Dialog | When Adding a photo  |  After photo is added
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodySelect.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodyAdded.png" height="200" width="200">
 
-A Patient accounts main menu, where they can proceed to add records, view records, search for records as well as
-view their profile and logout from a menu
+A Patient accounts main menu, where they can proceed to add records, view records, search for records as well as view their profile and logout from a menu
+Furthermore on the first login an option and resulting dialog for adding body photos is presented to
+the user.
 
 ***
 
