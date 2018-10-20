@@ -9,7 +9,7 @@ that decision.
 
 ***
 
-## Patient Screen Flow:
+## Patient Screen Flow: ***FINISHED***
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/PatientFlow.png" height="500" width="750">
 
