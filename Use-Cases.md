@@ -180,6 +180,10 @@ Record Details
 |Exception Flow| 2. Patient clicks on a location not on the body. </br> 2.1. A prompt telling the patient to select a proper location is displayed. |
 |Related Artifacts| N/A |
 
+
+User Profile
+==================
+
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="03.01.01">**03.01.01**</a>  |
