@@ -154,9 +154,9 @@ record, being a title and comment, body location, geographic location, and addit
 
 Base Record View           | Record Title and Comment Dialog | Record Body Location Dialog |
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordViewScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordViewScreen-Body.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Body.png" height="200" width="200"> |
 Record Map Location Dialog      | Record Photos Dialog
- <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordViewScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordViewScreen-Photos.png" height="200" width="200">
+ <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Photos.png" height="200" width="200">
 
 Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
 From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
