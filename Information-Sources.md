@@ -1,6 +1,7 @@
 **Reference list:**
 
 * TheProfessionals Wiki - https://github.com/CMPUT301W18T17/TheProfessionals/wiki
+Accessed Oct. 10, 2018
 
 
 **License:**
