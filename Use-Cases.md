@@ -18,7 +18,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 10: Related User Story: US 02.03.01](#02.03.01) Record Geo-location
 * [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Body Location
 * [Use case 12: Create Account : US 03.01.01](#03.01.01) Create Account
-* [Use case 13: Edit account Details: 3.02.01](#03.02.01) Edit Account Details
+* [Use case 13: Edit account Details: US 3.02.01](#03.02.01) Edit Account Details
 
 Task Basics
 ==============
@@ -29,53 +29,53 @@ Task Basics
 | Name | Record Problem |
 | Participating Actors|Problem Recorder, Patient|
 |Goal | Record a problem with a title, the date the problem started, and a brief description. |
-|Trigger | User clicks the "Record Problem" button. |
-| Precondition |Patient has account, is on the home screen, and wants to record a problem.|
-| Postcondition|A submission task is created with status "awaiting".   |
-|Basic Flow| 1. User taps "Add Problem" </br> 2. User enters date, title and description </br> 3. User clicks save problem. |
+|Trigger | Patient clicks the "Add Problem" button. |
+| Precondition |Patient has an account, is logged into the home screen, and wants to record a problem.|
+| Postcondition|A submission task is created with status "awaiting" in preparation to send the new data.   |
+|Basic Flow| 1. User taps "Add Problem" </br> 2. System displays Add Problem menu. </br>  3. User enters date, title and description. </br> 3. User clicks save problem. </br> 4. System prompts the user to either view the new problem, add another, or return to the main menu. |
 |Alternative Flow|3. User clicks cancel and cancels the recording.|
-|Exception Flow| 2. User enters invalid information </br> 2.1 System displays message stating the error and discards the invalid input.</br>|
+|Exception Flow| 2. User enters invalid information </br> 2.1 System displays message stating the invalid information and discards the invalid input.</br>|
 |Related Artifacts|  [Use case 2: US 01.01.02](#01.01.02),  [Use case 1: US 01.01.03](#01.01.03) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="01.01.02">**01.01.02**</a>  |
 | Name | Problem Min Title Length|
-| Participating Actors|Problem Recorder|
+| Participating Actors|Problem Recorder, Patient|
 |Goal | The Problem title should be at least 30 characters long. |
-|Trigger | Patient enters at least 30 characters when adding or editing a Problem. |
-| Precondition |Patient has account and is editing or creating a new Problem.|
-| Postcondition|The Problems title is at least 30 characters long.   |
-|Basic Flow| 1. User enters text into title. </br> 2. System sets problem title to input. |
+|Trigger | Patient submits title text. |
+| Precondition |Patient has account and is editing or creating a Problem.|
+| Postcondition| The Problems title is at least 30 characters long.   |
+|Basic Flow| 1. User enters text into title. </br> 2. System sets problem title to input if greater than or equal to 30 characters. |
 |Alternative Flow| N/A |
-|Exception Flow| 2. The title provided is less than 30 characters. </br> 2.1 System displays that the title is not long enough and discards input.|
+|Exception Flow| 2. The title provided is less than 30 characters. </br> 2.1 System displays that the title is not long enough and allows the user to modify their input.|
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="01.01.03">**01.01.03**</a>  |
 | Name | Problem Min Description Length|
-| Participating Actors|Problem Recorder|
+| Participating Actors|Problem Recorder, Patient|
 |Goal | The Problem description should be at least 300 characters long. |
-|Trigger | Patient enters at least 300 characters when adding or editing a Problem. |
-| Precondition |Patient has account and is editing or creating a new Problem.|
+|Trigger | Patient submits description text. |
+| Precondition |Patient has account and is editing or creating a Problem.|
 | Postcondition|The Problems description is at least 300 characters long.   |
 |Basic Flow| 1. User enters text into description </br> 2. System sets problem description to input. |
 |Alternative Flow|N/A |
-|Exception Flow| 2. The description is less than 300 characters. </br> 2.1 System displays that the description is not long enough and discards input. |
+|Exception Flow| 2. The description is less than 300 characters. </br> 2.1 System displays that the description is not long enough and allows the user to modify their input. |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="01.02.01">**01.02.01**</a>  |
 | Name | List Problem |
-| Participating Actors|Problem Viewer|
+| Participating Actors|Problem Viewer, Patient|
 |Goal | View all recorded problems with their titles, dates and number of records. |
 |Trigger | Patient signs onto account and is on the home screen. |
-| Precondition |Patient is signed into their account.|
+| Precondition |Patient is signed into their account and is on the Main Menu.|
 | Postcondition|The Patients recorded problems with titles, <br>dates and number of records is shown to them.|
-|Basic Flow| 1. User signs into account </br> 2. System displays problems recorded.  |
-|Alternative Flow|2. The user has no Problems. </br>2.1 The system displays "Nothing Recorded" |
+|Basic Flow| 1. Patient taps "View Problems"  </br> 2. System displays problems recorded.  |
+|Alternative Flow|2. The user has no Problems. </br>2.1 The system displays "Nothing Recorded" in the same field the Problems would have been shown in. |
 |Exception Flow| N/A |
 |Related Artifacts| N/A |
 
@@ -83,42 +83,42 @@ Task Basics
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="01.03.01">**01.03.01**</a>  |
 | Name | Edit Problem |
-| Participating Actors|Problem Recorder|
+| Participating Actors|Problem Updater, Patient|
 |Goal | Update a problems information with the new information provided. |
-|Trigger | Patient signs onto their account and taps a Problem. |
-| Precondition |Patient is signed into their account.|
-| Postcondition|An "update problem" task is sent with status "awaiting" |
-|Basic Flow| 1. Patient selects problem. </br> 2. Patient selects item to be modified. </br> 3. Patient enters new information. </br> 4. Patient clicks submit.  |
-|Alternative Flow|3. The data does not change. </br> 3.1 Say the data was updated but do not send a signal to </br> update the server. |
+|Trigger | Patient clicks on edit (title/date/description) in the top right menu of a Problem when viewing in detail. |
+| Precondition |Patient is currently viewing a list of their problems. |
+| Postcondition|An "update problem" task is sent with status "awaiting". |
+|Basic Flow| 1. Patient selects problem. </br> 2. System displays problem in a more descriptive view. </br> 3. Patient opens menu and clciks on the information they want to edit. </br> 5. System displays window to edit information. </br> 6. Patient enters new information and clicks submit. </br> 7. System saves new information.|
+|Alternative Flow|6. The data does not change. </br> 6.1 Say the data was updated but do not send a signal to </br> update the server.|
 |Exception Flow| N/A |
-|Related Artifacts| N/A |
+|Related Artifacts| [Use case 1: US 01.02.01](#01.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="01.04.01">**01.04.01**</a>  |
 | Name | Delete Problem|
-| Participating Actors|Problem Recorder|
-|Goal | Delete a Problem the user wants us to remove |
-|Trigger | Patient clicks delete in the top right menu of a Problem. |
-| Precondition |Patient has account and has picked a Problem to be deleted.|
-| Postcondition|A delete task is created with status "awaiting".   |
-|Basic Flow| 1. User clicks the delete button. </br> 2. The system prompts the Patient to confirm their choice. </br> 3. The user confirms. </br> 4. The system moves them back a window and removes the Problem.  |
-|Alternative Flow|3. The user does not confirm </br> 3.1 The system closes the prompt and lets the user continue. |
+| Participating Actors|Problem Updater, Patient|
+|Goal | Delete a Problem the user wants us to remove. |
+|Trigger | Patient clicks delete in the top right menu of a Problem when viewing in detail. |
+| Precondition |Patient is currently viewing a list of their problems.|
+| Postcondition|A delete task is created with status "awaiting" and the Patient is moved back to a list of their Problems.  |
+|Basic Flow| 1. Patient selects a Problem they wish to delete. </br> 2. System displays the Problem in greater detail. </br> 3. Patient clicks the delete button. </br> 4. The system prompts the Patient to confirm their choice. </br> 5. The user confirms. </br> 6. The system moves them back a window and removes the Problem.  |
+|Alternative Flow|5. The user does not confirm. </br> 5.1 The system closes the prompt and leaves the Patient on the current window. |
 |Exception Flow| N/A |
-|Related Artifacts| N/A |
+|Related Artifacts| [Use case 1: US 01.02.01](#01.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="01.05.01">**01.05.01**</a>  |
 | Name | Add Records to Problems |
-| Participating Actors|Problem Recorder|
+| Participating Actors|Problem Updater, Patient|
 |Goal | Allow the patient to provide photos, a location, and a comment to their problem. |
 |Trigger | Patient clicks "Add Record" button after opening a Problem. |
-| Precondition |Patient has account and has picked a Problem to have information added to it.|
-| Postcondition|An "update data" task is created with status "awaiting".   |
-|Basic Flow| <b>DEPENDENT : UI DESIGN</b> |
-|Alternative Flow|<b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow| <b>DEPENDENT : BASIC FLOW</b> |
+| Precondition |Patient has picked a Problem to have information added to it.|
+| Postcondition|An "update data" task is created with status "awaiting". |
+|Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
+|Alternative Flow| N/A |
+|Exception Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
 Record Details
