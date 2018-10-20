@@ -4,11 +4,15 @@ Plan the major use cases and user stories that need to be done for project part 
 
 Project Part 4
 =================
-* Database containing user login information
-* Problem and record saving on the server
-* Ability to modify, view and edit user records.
+* Login system implementation
+* Problem and Record system (create, delete, update, modify)
+* Photos
+* Save data online
+* Care Providers assigned to Patients
 
 
 Deferred to Part 5
 ====================
-* idk
+* User Profile Customization
+* Searching
+* Wow Factor
