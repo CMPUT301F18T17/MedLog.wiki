@@ -17,8 +17,11 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 9: Related User Story: US 02.02.01](#02.02.01) Add Records to Problems
 * [Use case 10: Related User Story: US 02.03.01](#02.03.01) Record Geo-location
 * [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Body Location
-* [Use case 12: Create Account : US 03.01.01](#03.01.01) Create Account
-* [Use case 13: Edit account Details: US 3.02.01](#03.02.01) Edit Account Details
+* [Use case 12: Related User Story: US 02.05.01](#02.05.01) Record Title and Comment
+
+
+* [Use case 18: Related User Story : US 03.01.01](#03.01.01) Create Account
+* [Use case 19: Related User Story : US 3.02.01](#03.02.01) Edit Account Details
 
 Task Basics
 ==============
@@ -117,8 +120,8 @@ Task Basics
 | Precondition |Patient has picked a Problem to have information added to it.|
 | Postcondition|An "update data" task is created with status "awaiting". |
 |Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
-|Alternative Flow| N/A |
-|Exception Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
+|Alternative Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
+|Exception Flow| N/A |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
 Record Details
@@ -149,35 +152,50 @@ Record Details
 | Precondition |Patient has picked a Problem to to add a record to and is on the detailed view of the Problem.|
 | Postcondition|An update task with status "awaiting" is sent to notify the server of the new record. |
 |Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
-|Alternative Flow| N/A |
-|Exception Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
+|Alternative Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
+|Exception Flow| N/A |
+|Related Artifacts| N/A |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.03.01">**02.03.01**</a>  |
 | Name | Record Geo-location |
-| Participating Actors|Record Recorder|
+| Participating Actors|Record Recorder, Patient|
 |Goal | Allows the patient to provide a location of where the record was taken. |
 |Trigger | Patient selects geo-location from the list of record types they can choose.  |
 | Precondition |Patient has account and has a record currently being modified. Patient has allowed location permissions.|
 | Postcondition| The record contains a location the Patient provided. An update task is created, and the user is return to the add record subtype menu. |
 |Basic Flow| 1. Patient selects geo-location. </br> 2. System displays a map. </br> 3. Patient selects the location they would like to record</br> 4. System drops pin on location to show selected location. </br> 5. User clicks ok. </br> 6. System updates location on record and adds it to the Problem.  |
-|Alternative Flow| N/A |
-|Exception Flow| 3. Patient does not select a location. </br> 3.1 System prompts user to input a valid location. </br> 5. Patient clicks cancel. </br> 5.1 System returns Patient back to the record subtype menu with nothing recorded.|
+|Alternative Flow| 5. Patient clicks cancel. </br> 5.1 System returns Patient back to the record subtype menu with nothing recorded. |
+|Exception Flow| 3. Patient does not select a location. </br> 3.1 System prompts user to input a valid location. |
 |Related Artifacts| [Use case 1: US 01.05.01](#01.05.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.04.01">**02.04.01**</a>  |
 | Name | Record Body Location |
-| Participating Actors|Record Recorder|
+| Participating Actors|Record Recorder, Patient|
 |Goal | Allows the patient to provide a location on their body of where the Problem is. |
-|Trigger | User is on the add record screen and clicks ot set body location. |
+|Trigger | Patient is on the add record screen and clicks ot set body location. |
 | Precondition |Patient has account and has a record currently being modified.|
 | Postcondition| The record contains a body location the Patient provided. |
-|Basic Flow| 1. Patient clicks set body location. </br> 2. Patient taps on the body location where they have the problem. </br> 3. Patient clicks "Ok" to save or "Cancel" to cancel. |
-|Alternative Flow| N/A |
-|Exception Flow| 2. Patient clicks on a location not on the body. </br> 2.1. A prompt telling the patient to select a proper location is displayed. |
+|Basic Flow| 1. Patient clicks set body location. </br> 2. System displays a cut out of a person. </br> 3. Patient taps on the body location where they have the problem. </br> 4. System circles the choice to show Patient. </br> 5. Patient clicks ok to save. |
+|Alternative Flow|  5. Patient clicks cancel. </br> 5.1 System does not record the location and returns user to previous menu. |
+|Exception Flow| 3. Patient clicks on a location not on the body. </br> 3.1 A prompt telling the patient to select a proper location is displayed. |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.05.01">**02.05.01**</a>  |
+| Name | Record Title and Comment |
+| Participating Actors| Record Recorder, Patient|
+|Goal | Allows the patient to provide a title and a comment to one of their records. |
+|Trigger | Patient clicks on "Title and Comment" in the "Add Record" window. |
+| Precondition | Patient is currently in the process of adding a record.|
+| Postcondition| The record contains a title and comment. |
+|Basic Flow| 1. Patient clicks add title and comment. </br> 2. System displays an edit dialogue. </br> 4. Patient enters a title and description. </br> 5. System displays the text they entered. </br> 6. Patient clicks ok. </br> 7. System submits the title and comment for the current record. |
+|Alternative Flow| 6. Patient clicks on cancel. </br> 6.1 the information entered is discarded and the Patient is returned to the previous menu. |
+|Exception Flow | 4. Patient leaves a boxe empty or it consists of spaces. </br> 4.1 System prompts Patient to enter a valid title and description, disables ok button until its valid.|
 |Related Artifacts| N/A |
 
 
