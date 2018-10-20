@@ -17,7 +17,7 @@ that decision.
 
 ***
 
-## Care Provider Screen Flow:
+## Care Provider Screen Flow: ***FINISHED
 
 <img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/flowImages/ProviderFlow.png" height="500" width="330">
 
