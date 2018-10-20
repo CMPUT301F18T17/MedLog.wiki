@@ -162,7 +162,7 @@ or perform a search of problems or records that their patients have.
 
 Add Patient                | Post Addition Navigation
 :-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerAddPatientScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerAddPatientScreen-Navigation.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerAddPatientScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-providerAddPatientScreen-Navigation.png" height="200" width="200">
 
 Screen for Care Providers to add patients that they are assigned to. After adding a patient, the provider can either
 proceed to add another, view the patients profile or return to the main menu
@@ -190,6 +190,8 @@ Screen for Care Providers to view a list of all of their assigned patients.
 
 ***
 
+
+<!---
 
 ## Slideshow
 
@@ -226,3 +228,5 @@ Screen for viewing and interacting with patients as a care provider.
 After tapping on a patient, you can either go to their [profile](https://github.com/CMPUT301F18T17/MedLog/wiki/Interface-Mockups#patient-profile-view) or view a list of their problems. You can also tap the add button in the bottom-right corner to search for a patient to add to your patient list.
 
 When viewing a patient's list of problems, you can add a comment to their problem.
+
+-->
