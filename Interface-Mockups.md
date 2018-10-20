@@ -29,7 +29,7 @@ The signup screens for creating a patient account. They include the entering of 
 Base Main Menu             | Menu Options Dropdown     | First Login Body Photo Prompt |
 :-------------------------:|:-------------------------:|:-----------------------------:|
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-First.png" height="200" width="200">
-Body Photo Selection Dialog | Body Photo Location Prompt  | Body Photo Dialog With Added Photo
+Body Photo Addition Dialog | Body Photo Location Prompt  | Body Photo Dialog With Added Photo
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodySelect.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientMainMenuScreen-BodyAdded.png" height="200" width="200">
 
 The main menu screens for a patient account. From here the patient can proceed to screens that allow them to add a problem, view their existing problems or search through all of their problems and records with certain keywords.
@@ -42,99 +42,102 @@ During the first patient login they are given an additional option for adding bo
 
 ## Patient - Profile View
 
-Main Profile View          | Edit Contact Information  | Body Picture Selection Dialog |
-:-------------------------:|:-------------------------:|:-------------------------:
+Base Profile View          | Edit Contact Information  | Body Photo Addition Dialog    |
+:-------------------------:|:-------------------------:|:------------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Edit.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Body.png" height="200" width="200">
-When Adding a photo  | Map of All Location Based Records Dialog
+Body Photo Location Prompt  | All Mapped Records View
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-BodySelect.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Map.png" height="200" width="200">
 
-Screen for patients to edit and view their contact information, as well as related account functionality such as changing
-their body pictures and viewing a map of all their geo-location records.
+The screen for a patient to view/change their contact information and body photos. These can be changed by pressing the edit button in the top corner for changing their contact information, or the body photo button to open a dialog to add additional photos. 
+
+An additional option is present to view a map of the Geo-locations of all records that possess them.
 
 ***
 
-## Patient - Create Problem
+## Patient - Add Problem
 
-Add Problem                | Set Date Dialog           | Post Addition Navigation
+Base Add Problem           | Set Date Dialog           | Post Addition Navigation
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddProblemScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddProblemScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddProblemScreen-Navigation.png" height="200" width="200"> 
 
-Screen for handling the creation of a new problem, has a specific dialog for setting a date that is initially set to the current one. After creating a new problem, the patient can either proceed to create another, view the created problem or return to the main menu
+The screen for a patient to add a new problem to their account. This includes text boxes to add necessary titles and comments to their records, as well as a dialog to set the date that the problem started, with the date defaulting to the current day.
+
+Following the addition of a new problem, the patient receives a navigation prompt from which they can proceed to create another problem, view their created problem, or return to the main menu for future actions.
 
 ***
 
 ## Patient - Problems List
 
-Patient Problems List        |
+Problems List                |
 :---------------------------:|
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemsListScreen.png" height="200" width="200"> |
 
-The screen that holds a list of all problems that the patient has, with their title, date and number of records shown
+The screen for a patient to view a list of all of their problems, organized by the order of their creation they present the title of the problem, the date that the problem started and the number of records that are attached to the given problem.
 
 ***
 
 ## Patient - Search Problems and Records
 
-Main Search Menu   | Set Search Map Location Dialog  | Map Location Set |
+Base Search Menu           | Set Map Location Dialog   | After Map Location Set   |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-MapSelected.png" height="200" width="200">
-| Set Search Body Location Dialog  | Body Location Set | With Search Results Printed
+Set Body Location Dialog   | After Body Location Set   | With Search Results
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Body.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-BodySelected.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientSearchScreen-Results.png" height="200" width="200">
 
-Allows the patient to search their problems and records by specific keywords, body locations and geographic locations.
+The screen for a patient to search all of their problems and records. Searches are performed by specific keywords, with additional functionality for searching around a specific geographic and/or body location.
+
+The results are printed out on the screen, with the matching problems or records highlighted, and if a record matches the search then the owning problem is also shown.
 
 ***
 
 ## Patient - View Problem
 
-Base Problem View          | Menu on Pressing Dots     | Edit Title Dialog         |
+Base Problem View          | Menu Options Dropdown     | Edit Title Dialog        |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Menu.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Title.png" height="200" width="200"> |
- Edit Date Dialog          | Edit Description Dialog     | Slideshow View Dialog
- <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Slideshow.png" height="200" width="200"> 
+Edit Date Dialog          | Edit Description Dialog     | Record Photo Slideshow
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Calendar.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Description.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProblemViewScreen-Slideshow.png" height="200" width="200"> 
 
-Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
-From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
+The screen for a patient to view on of their problems, showing the title, date it started and the description that the patient wrote of problem. Buttons to travel to screens to view the records attached to the given problem, and to add a new record are also present. As well as a button to view a slideshow of all of the photos that are attached to records for the given problem.
+
+Using the dropdown menu the patient can edit their problem title, date and description, as well as choose to delete the problem, returning them to their previous screen.
 
 ***
 
 ## Patient - Problem Records List
 
-Patient Problem Records List |
+Problem Records List         |
 :---------------------------:|
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordsListScreen.png" height="200" width="200"> |
 
-The screen that presents a list of all the records that are attached to a given problem of the patients.
+The screen for a patient to view a list of the records that are attached to a given problem of the patients, the identifier being a numbering of the record in relation to the list with information on if it was created by the patient or the care provider.
 
 ***
 
 ## Patient - Add Record
 
-Main Record Options View   | Title and Comment Dialog  | Body Location Dialog     |
+Base Add Record            | Title and Comment Dialog  | Body Location Dialog     |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Body.png" height="200" width="200"> |
-Body Location when Selected | Map Location Dialog | Map Location when Selected |
+After Body Location Set | Map Location Dialog | After Map Location Set |
  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-BodySelected.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Map.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-MapSelected.png" height="200" width="200"> |
-Photo Dialog | When Adding a photo | After photo is added |
+Photo Dialog | Photo Location Prompt | Photo Dialog With Added Photo |
  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-Photo.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-PhotoType.png" height="200" width="200"> |  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientAddRecordScreen-PhotoAdded.png" height="200" width="200"> |
 
-
-Screens for when a user wants to create a new Record for a Problem, buttons are present to add all four elements of a
-record, being a title and comment, body location, geographic location, and additional photos. The patient can save the record once at least one has been added.
+The screen for a patient to add a new record to a problem, buttons are present to add all for elements that can be contained in a record, being a title and comment, a body location, a geographic location, and additional photos to illustrate the issue. The addition of each element is covered by dialogs for the user. Once the patient has entered one field the record can be added to the given problem.
 
 ***
 
 
 ## Patient - View Record
 
-Base Record View           | Record Title and Comment Dialog | Record Body Location Dialog |
+Base Record View           | Title and Comment View    | Body Location View       |
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-TitleComment.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Body.png" height="200" width="200"> |
-Record Map Location Dialog      | Record Photos Dialog
+Map Location  View     | Attached Photos View
  <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Map.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordViewScreen-Photos.png" height="200" width="200">
 
-Screen for when a patient views a problem, shows the title, date it started, and the description the patient wrote.
-From here the patient can easily add a record by the corresponding button, view all the records already attached, or view a slideshow of all the photo records attached to the Problem. Using the menu the patient can edit the Problem data or delete the Problem, returning them to the main menu.
+The screen for a patient to view a record that is attached to a problem, showing the problem that it is connected to, the username of the creator (to differentiate patient and care provider created records) and the timestamp of the records creation. Additional buttons are present for the patient to view any of the four record elements that are present, with the buttons greyed out if they are not. 
 
 ***
 
