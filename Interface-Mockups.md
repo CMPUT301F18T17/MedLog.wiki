@@ -151,7 +151,7 @@ From here the patient can easily add a record by the corresponding button, view 
 
 Base Main Menu             | Menu on Pressing Dots     |
 :-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerMainMenuScreen.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerMainMenuScreen.png" height="200" width="200">  | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerMainMenuScreen-Menu.png" height="200" width="200">
 
 A Care Provider accounts main menu, where they can proceed to add assigned patients, view their assigned patients
 or perform a search of problems or records that their patients have.
@@ -219,7 +219,7 @@ records attached to the problem, or add a new comment record to the problem.
 
 Patient Problem Records List |
 :---------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientRecordsListScreen.png" height="200" width="200"> |
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medlog-patientRecordsListScreen.png" height="200" width="200"> |
 
 The screen from which a Care Provider can see all of the records that are attached to a given problem.
 
