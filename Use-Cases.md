@@ -19,9 +19,10 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 11: Related User Story: US 02.04.01](#02.04.01) Record Body Location
 * [Use case 12: Related User Story: US 02.05.01](#02.05.01) Add Title and Comment to Record
 * [Use case 13: Related User Story: US 02.06.01](#02.06.01) Add Photo to Record
-
-* [Use case 18: Related User Story : US 03.01.01](#03.01.01) Create Account
-* [Use case 19: Related User Story : US 3.02.01](#03.02.01) Edit Account Details
+* [Use case 14: Related User Story: US 02.07.01](#02.07.01) Add Care Provider Comment Record to Problem
+* [Use case 15: Related User Story: US 02.08.01](#02.08.01) Record Timestamp
+* [Use case 18: Related User Story: US 03.01.01](#03.01.01) Create Account
+* [Use case 19: Related User Story: US 3.02.01](#03.02.01) Edit Account Details
 
 Task Basics
 ==============
@@ -38,7 +39,7 @@ Task Basics
 |Basic Flow| 1. User taps "Add Problem" </br> 2. System displays Add Problem menu. </br>  3. User enters date, title and description. </br> 3. User clicks save problem. </br> 4. System prompts the user to either view the new problem, add another, or return to the main menu. |
 |Alternative Flow|3. User clicks cancel and cancels the recording.|
 |Exception Flow| 2. User enters invalid information </br> 2.1 System displays message stating the invalid information and discards the invalid input.</br>|
-|Related Artifacts|  [Use case 2: US 01.01.02](#01.01.02),  [Use case 1: US 01.01.03](#01.01.03) |
+|Related Artifacts|  [Use case 2: US 01.01.02](#01.01.02),  [Use case 3: US 01.01.03](#01.01.03) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -94,7 +95,7 @@ Task Basics
 |Basic Flow| 1. Patient selects problem. </br> 2. System displays problem in a more descriptive view. </br> 3. Patient opens menu and clciks on the information they want to edit. </br> 5. System displays window to edit information. </br> 6. Patient enters new information and clicks submit. </br> 7. System saves new information.|
 |Alternative Flow|6. The data does not change. </br> 6.1 Say the data was updated but do not send a signal to </br> update the server.|
 |Exception Flow| N/A |
-|Related Artifacts| [Use case 1: US 01.02.01](#01.02.01) |
+|Related Artifacts| [Use case 4: US 01.02.01](#01.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -108,7 +109,7 @@ Task Basics
 |Basic Flow| 1. Patient selects a Problem they wish to delete. </br> 2. System displays the Problem in greater detail. </br> 3. Patient clicks the delete button. </br> 4. The system prompts the Patient to confirm their choice. </br> 5. The user confirms. </br> 6. The system moves them back a window and removes the Problem.  |
 |Alternative Flow|5. The user does not confirm. </br> 5.1 The system closes the prompt and leaves the Patient on the current window. |
 |Exception Flow| N/A |
-|Related Artifacts| [Use case 1: US 01.02.01](#01.02.01) |
+|Related Artifacts| [Use case 4: US 01.02.01](#01.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -148,7 +149,7 @@ Record Details
 | Participating Actors|Record Recorder, Problem Updater, Patient|
 |Goal | Allow the patient to add records of their condition to the problem. |
 |Trigger | Patient clicks "Add Record" after opening a Problem. |
-| Extends | [Use case 1: US 01.05.01](#01.05.01) |
+| Extends | [Use case 7: US 01.05.01](#01.05.01) |
 | Precondition |Patient has picked a Problem to to add a record to and is on the detailed view of the Problem.|
 | Postcondition|An update task with status "awaiting" is sent to notify the server of the new record. |
 |Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
@@ -168,7 +169,7 @@ Record Details
 |Basic Flow| 1. Patient selects geo-location. </br> 2. System displays a map. </br> 3. Patient selects the location they would like to record</br> 4. System drops pin on location to show selected location. </br> 5. User clicks ok. </br> 6. System updates location on record and adds it to the Problem.  |
 |Alternative Flow| 5. Patient clicks cancel. </br> 5.1 System returns Patient back to the record subtype menu with nothing recorded. |
 |Exception Flow| 3. Patient does not select a location. </br> 3.1 System prompts user to input a valid location.|
-|Related Artifacts| [Use case 1: US 01.05.01](#01.05.01) |
+|Related Artifacts| [Use case 7: US 01.05.01](#01.05.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -208,8 +209,37 @@ Record Details
 | Precondition | Patient is currently in the process of adding a record and Patient provided camera permissions.|
 | Postcondition| The record contains a photo. |
 |Basic Flow| 1. Patient clicks add photo. </br> 2. System displays a multi-image upload view. </br> 4. Patient clicks "+" to add a photo. </br> 5. System opens camera. <br> 6. Patient takes a photo. </br> 7. System adds photo to the multi-viewer. </br> 8. Patient clicks on ok. </br> 9. System submits the photos for the current record and returns the Patient to the preivous menu. |
-|Alternative Flow| 8. Patient clicks on cancel. </br> 8.1 the photos are removed Patient is returned to the previous menu. |
+|Alternative Flow| 8. Patient clicks on cancel. </br> 8.1 the photos are removed Patient is returned to the previous menu. </br> 8. Patient clicks on "+" again. </br> 8.1 Goto step 5. |
 |Exception Flow | 5. Patient did not provide camera permissions. </br> 5.1 System displays that it cannot take photos without the permission and requests the Patient for it. </br> 5.2 if the Patient ignores it, return to the previous menu. </br>8. Patient did not take any photos. </br> 8.1 System returns to the previous menu and ignores photo.|
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.07.01">**02.07.01**</a>  |
+| Name | Add Care Provider Comment Record to Problem |
+| Participating Actors| Record Recorder, Care Provider|
+|Goal | Allows a Care Provider to provide a comment to a Patients record. |
+|Trigger | Care Provider clicks "Add Comment Record"   |
+| Precondition | Care Provider has permission for a Problem and is currently looking at it iun the detailed view.|
+| Postcondition| The Problem has a comment record added to it. An update task is created with status "awaiting". |
+|Basic Flow| 1. Care Provier clicks "Add Comment Record" </br> 2. System displays a comment record creator. </br> 3. Care Provider enters title and comment. </br> 4. System displays entered text in the boxes. <br> 5. Care Provider clicks ok. </br> 6. System creates a record for only the comment and then updates the Problem. |
+|Alternative Flow| 5. Care Provider clicks on cancel. </br> 5.1 The input is discarded and the Care Provider is returned to the Problem detailed view. |
+|Exception Flow | 3. Care Provider leaves fields empty. </br> 3.1 System promps Care Provider to enter a valid title and comment. Disables ok button until its valid. |
+|Related Artifacts|  [Use case 12: US 02.05.01](#02.05.01) |
+
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="02.08.01">**02.08.01**</a>  |
+| Name | Record Timestamp |
+| Participating Actors| Record Recorder, Patient|
+|Goal | Record the timestamp of when the record was created. |
+|Trigger | Patient clicks ok after creating a new record. |
+| Precondition | Patient has filled out a valid record and clicked "save" to add it to a Problem.|
+| Postcondition| The record will contain a timestamp of when it was created. |
+|Basic Flow| 1. Patient clicks save. </br> 2. System records the date and time and adds it to the currently being added record. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | <!-- Done to space the very empty line-->
+|Alternative Flow| N/A |
+|Exception Flow | N/A |
 |Related Artifacts| N/A |
 
 
