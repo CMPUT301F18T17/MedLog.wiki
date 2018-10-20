@@ -33,5 +33,4 @@ Storyboard images are done in regards to more self contained logical actions of 
 
 ## Login Storyboard
 
-
-<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-loginStoryboard.png" height="300" width="400">
+<img src="https://github.com/CMPUT301F18T17/MedLog/blob/master/doc/storyboardImages/medLog-loginStoryBoard.png" height="300" width="400">
