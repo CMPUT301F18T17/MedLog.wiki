@@ -21,7 +21,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 13: Related User Story: US 02.06.01](#02.06.01) Add Photo to Record
 * [Use case 14: Related User Story: US 02.07.01](#02.07.01) Add Care Provider Comment Record to Problem
 * [Use case 15: Related User Story: US 02.08.01](#02.08.01) Record Timestamp
-* [Use case 16: Related User Story: US 02.09.01](#02.09.01) Consistant Photo Helper
+* [Use case 16: Related User Story: US 02.09.01](#02.09.01) Consistent Photo Helper
 * [Use case 17: Related User Story: US 02.10.01](#02.10.01) Slideshow Mode
 * [Use case 18: Related User Story: US 03.01.01](#03.01.01) Create Account
 * [Use case 19: Related User Story: US 3.02.01](#03.02.01) Edit Account Details
@@ -94,7 +94,7 @@ Task Basics
 |Trigger | Patient clicks on edit (title/date/description) in the top right menu of a Problem when viewing in detail. |
 | Precondition |Patient is currently viewing a list of their problems. |
 | Postcondition|An "update problem" task is sent with status "awaiting". |
-|Basic Flow| 1. Patient selects problem. </br> 2. System displays problem in a more descriptive view. </br> 3. Patient opens menu and clciks on the information they want to edit. </br> 5. System displays window to edit information. </br> 6. Patient enters new information and clicks submit. </br> 7. System saves new information.|
+|Basic Flow| 1. Patient selects problem. </br> 2. System displays problem in a more descriptive view. </br> 3. Patient opens menu and clicks on the information they want to edit. </br> 5. System displays window to edit information. </br> 6. Patient enters new information and clicks submit. </br> 7. System saves new information.|
 |Alternative Flow|6. The data does not change. </br> 6.1 Say the data was updated but do not send a signal to </br> update the server.|
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 4: US 01.02.01](#01.02.01) |
@@ -123,7 +123,7 @@ Task Basics
 | Precondition |Patient has picked a Problem to have information added to it.|
 | Postcondition|An "update data" task is created with status "awaiting". |
 |Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
-|Alternative Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
+|Alternative Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores added information and returns Patient to their viewed Problem. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
@@ -139,7 +139,7 @@ Record Details
 |Trigger | User clicks "View Records" button after opening a Problem. |
 | Precondition | User has picked one a Problem to view information on and has permission to access the information. |
 | Postcondition| The User is able to view all records for the selected Problem. |
-|Basic Flow| 1. User clicks "View Records". </br> 2. System displays a list of the records with their respective identifyer. |
+|Basic Flow| 1. User clicks "View Records". </br> 2. System displays a list of the records with their respective identifier. |
 |Alternative Flow| N/A |
 |Exception Flow| 2. There are no records to show the Patient. </br> 2.1 In the space provided display "No Records for this Problem". |
 |Related Artifacts| N/A |
@@ -155,7 +155,7 @@ Record Details
 | Precondition |Patient has picked a Problem to to add a record to and is on the detailed view of the Problem.|
 | Postcondition|An update task with status "awaiting" is sent to notify the server of the new record. |
 |Basic Flow|  1. Patient selects "Add Record". </br> 2. System displays choices of records the user may choose. </br> 3. Patient picks the record type they wish to add. </br> 4. System displays an input menu for that record type. </br> 5. Patient enters the record information and clicks save. </br> 6. System saves the newly added Record. |
-|Alternative Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores inputed information and returns Patient to their viewed Problem. |
+|Alternative Flow| 5. Patient does not click save and instead hits back. </br> 5.1 System ignores added information and returns Patient to their viewed Problem. |
 |Exception Flow| N/A |
 |Related Artifacts| N/A |
 
@@ -224,9 +224,9 @@ Record Details
 |Trigger | Care Provider clicks "Add Comment Record"   |
 | Precondition | Care Provider has permission for a Problem and is currently looking at it iun the detailed view.|
 | Postcondition| The Problem has a comment record added to it. An update task is created with status "awaiting". |
-|Basic Flow| 1. Care Provier clicks "Add Comment Record" </br> 2. System displays a comment record creator. </br> 3. Care Provider enters title and comment. </br> 4. System displays entered text in the boxes. <br> 5. Care Provider clicks ok. </br> 6. System creates a record for only the comment and then updates the Problem. |
+|Basic Flow| 1. Care Provider clicks "Add Comment Record" </br> 2. System displays a comment record creator. </br> 3. Care Provider enters title and comment. </br> 4. System displays entered text in the boxes. <br> 5. Care Provider clicks ok. </br> 6. System creates a record for only the comment and then updates the Problem. |
 |Alternative Flow| 5. Care Provider clicks on cancel. </br> 5.1 The input is discarded and the Care Provider is returned to the Problem detailed view. |
-|Exception Flow | 3. Care Provider leaves fields empty. </br> 3.1 System promps Care Provider to enter a valid title and comment. Disables ok button until its valid. |
+|Exception Flow | 3. Care Provider leaves fields empty. </br> 3.1 System prompts Care Provider to enter a valid title and comment. Disables ok button until its valid. |
 |Related Artifacts|  [Use case 12: US 02.05.01](#02.05.01) |
 
 
@@ -247,12 +247,12 @@ Record Details
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="02.09.01">**02.09.01**</a>  |
-| Name | Consistant Photo Helper |
+| Name | Consistent Photo Helper |
 | Participating Actors| Record Recorder, Patient|
-|Goal | Help the Patient take consistant photos of the same location. |
+|Goal | Help the Patient take consistent photos of the same location. |
 |Trigger | Patient is taking photos of the same Problem location. |
 | Precondition | Patient has taken a photo of the location before. |
-| Postcondition| The Patient will have consistant photos of the same location. |
+| Postcondition| The Patient will have consistent photos of the same location. |
 |Basic Flow| <b>DEPENDENT : DISCUSSION</b> | 
 |Alternative Flow| <b>DEPENDENT : BASIC FLOW</b> |
 |Exception Flow | <b>DEPENDENT : BASIC FLOW</b> |
@@ -284,10 +284,10 @@ User Profile
 | Participating Actors|User(s)|
 |Goal | Allows the patient to create a user profile with their email address of choice and phone numbers (home, mobile etc) |
 |Trigger | Patient clicks the 'create account' button. |
-| Precondition |Patient must provide their name, a username, password, and thier contact info.|
-| Postcondition| An account with the patient's unique username and contact info is maedd. |
-|Basic Flow| 1. Patient clicks the 'sign up' button, and are brought to the 'sign up' menu. </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields. </br>  2.1. An optional field prompts the patient to select a profile picture. </br>  2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo. </br>  2.3 Patient is brought back to the 'sign up' menu where the selected photo has been added to the field. </br> 3. Patient clicks the 'create account' button. </br> 4. System sends a message to the patient notifying them that their account has been created. </br> 5. Patient is brought back to the main menu, where they are logged in to their newly created acount. |
-|Alternative Flow| USER DOES NOT SELECT A PHOTO </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields, but no photo is selected for the optional field. </br> 3. Patient clicks the 'create account' button. </br> 4. System sends a message to the patient notifying them that their account has been created. </br> 5. Patient is brought back to the main menu, where they are logged in to their newly created acount. </br> USER CANCELS </br> 2. At some point while filling in the required fields, the patient decides not to create a new profile. </br> 3. User clicks the 'cancel' button. </br> 4. Patient is brought back to the 'login' menu. |
+| Precondition |Patient must provide their name, a username, password, and their contact info.|
+| Postcondition| An account with the patient's unique username and contact info is made. |
+|Basic Flow| 1. Patient clicks the 'sign up' button, and are brought to the 'sign up' menu. </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields. </br>  2.1. An optional field prompts the patient to select a profile picture. </br>  2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo. </br>  2.3 Patient is brought back to the 'sign up' menu where the selected photo has been added to the field. </br> 3. Patient clicks the 'create account' button. </br> 4. System sends a message to the patient notifying them that their account has been created. </br> 5. Patient is brought back to the main menu, where they are logged in to their newly created account. |
+|Alternative Flow| USER DOES NOT SELECT A PHOTO </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields, but no photo is selected for the optional field. </br> 3. Patient clicks the 'create account' button. </br> 4. System sends a message to the patient notifying them that their account has been created. </br> 5. Patient is brought back to the main menu, where they are logged in to their newly created account. </br> USER CANCELS </br> 2. At some point while filling in the required fields, the patient decides not to create a new profile. </br> 3. User clicks the 'cancel' button. </br> 4. Patient is brought back to the 'login' menu. |
 |Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY </br> 3. Patient selects 'create account button' </br>   3.1 Patient is notified about required fields that are not filled in or in the wrong format </br>  3.2 Patient fills out required fields again and returns to step 3. </br> USERNAME IS ALREADY TAKEN </br> 3. User selects 'create account button' </br>   3.1 Patient is notified that their chosen username already exists, and must enter a different one. </br>  3.2 Patient enters a different username and returns to step 3. </br>   PHOTO IS TOO LARGE </br> 2. Patient gives their name, username, password, confirm password, and contact info to the required fields. </br>     2.1. An optional field prompts the patient to select a profile picture. </br>     2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo that is larger than 65536 bytes. </br>   2.3 Patient is brought back to the 'sign up' menu where a message is given stating that their chosen photo was too large and must try again. </br>     2.4 User is given the option to choose another photo, and is returned to step 2.  |
 |Related Artifacts| N/A |
 
@@ -301,6 +301,6 @@ User Profile
 | Precondition |Patient must be logged into their account|
 | Postcondition| Patient's contact info is updated upon returning to the main menu |
 |Basic Flow| 1. Patient clicks the 'my account button' and is brought to a menu displaying the patient's account information. </br> 2. The patient clicks the 'edit account details' button </br> 3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. </br> 4. The patient updates their contact info by making changes to the field. </br> 5. The patient changes their profile picture. </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu.  |
-|Alternative Flow| USER DOES NOT UPDATE THEIR PROFILE PICTURE </br> 4. The patient updates their contact info by making changes to the field. </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. </br> USER DOES NOT CHANGE THEIR CONTACT INFO </br> 5. The patient changes their profile picture.  </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. THE USER CANCELS THEIR CHANGES </br> 3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. </br>   3.1 The patient changes their contact info. </br>    3.2 The patient updates thier profile picture. </br> 4. The patient clicks the 'cancel changes' button </br> 5. The changes the user made are not saved in the account, and the old information is displayed on screen. The patient cannot edit this information until they click the 'edit account details' button  |
+|Alternative Flow| USER DOES NOT UPDATE THEIR PROFILE PICTURE </br> 4. The patient updates their contact info by making changes to the field. </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. </br> USER DOES NOT CHANGE THEIR CONTACT INFO </br> 5. The patient changes their profile picture.  </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. THE USER CANCELS THEIR CHANGES </br> 3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. </br>   3.1 The patient changes their contact info. </br>    3.2 The patient updates their profile picture. </br> 4. The patient clicks the 'cancel changes' button </br> 5. The changes the user made are not saved in the account, and the old information is displayed on screen. The patient cannot edit this information until they click the 'edit account details' button  |
 |Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY </br> 6. Patient clicks the 'save changes' button</br>   6.1 Patient is notified about required fields that are not filled in or in the wrong format </br>  6.2 Patient fills out required fields again and returns to step 5. </br> PHOTO IS TOO LARGE </br> 5. The patient changes their profile picture to a picture that is larger than 65536 bytes. </br>     5.1. The patient is brought back to the 'edit account details' menu where a message is given stating that their chosen photo was too large and must try again. </br>     5.2 Patient is given the option to select a new photo, and is returned to step 5 of basic flow |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
