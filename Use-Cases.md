@@ -27,6 +27,9 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 
 * [Use case 38: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
+* [Use case 39: Related User Story: US 11.02.01](#11.02.01) Body Location References
+* [Use case 40: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
+* [Use case 41: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
 
 
 Task Basics
@@ -313,12 +316,54 @@ User Profile
 | ------------------  |-------------------------------------------------------|
 | ID |   <a name="11.01.01">**11.01.01**</a>  |
 | Name | Add Body Photos |
-| Participating Actors|User(s)|
-|Goal | Allow the patient to upload body photos |
+| Participating Actors|Patient|
+|Goal | Allow the patient to upload body photos. |
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
-| Precondition |Patient must be logged into their account|
-| Postcondition| Patient's body photos are updated upon closing the add body photo prompt |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
 |Basic Flow| 1. Patient logs in, or clicks the stick figure button when viewing their profile. The body photo addition dialogue appears. </br> 2. The patient clicks on the + sign button. The add body photo prompt appears. </br> 2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. </br> 2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. </br> 2.2.1. The phone camera is opened. </br> 2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. </br> 3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu.  |
-|Alternative Flow| USER HAS NOT LOGGED IN BEFORE </br> 1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. </br> 1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. </br>USER CANCELS THEIR CHANGES </br> 3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu.  |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE </br> 1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. </br> 1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. </br> USER CANCELS THEIR CHANGES </br> 3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu.  |
 |Exception Flow| PHOTO IS TOO LARGE </br> 2.2 The patient tries to add a body photo that is larger than 65536 bytes. </br>     2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="11.02.01">**11.02.01**</a>  |
+| Name | Body Location References |
+| Participating Actors|Patient|
+|Goal | Allow a patient to associate a body location with a point location on a body photo. |
+|Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| The record is associated with a point location on a body photo. |
+|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. </br> 1.1 If a point location is already associated with the record, this location is initially selected. </br> 2. The patient selects a point location on a body photo. </br> 3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu.  |
+|Alternative Flow| </br> USER CANCELS THEIR CHANGES </br> 3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu.  |
+|Exception Flow| USER DOES NOT SELECT A POINT LOCATION </br> 3. Patient clicks on "OK". </br>   3.1 The patient is notified that no point location has been set, and returns to step 3.  |
+|Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="11.03.01">**11.03.01**</a>  |
+| Name | Max Body Photos|
+| Participating Actors|Patient|
+|Goal | The patient should be able to upload multiple body photos. |
+|Trigger | Patient uploads body photos. |
+| Precondition |Patient must be logged into their account. Patient already has at least one body photo.|
+| Postcondition|The patient can have multiple body photos uploaded.   |
+|Basic Flow| 1. The patient opens the body photo addition dialogue </br> 2. The patient adds a body photo, using the regular process as described for US 11.01.01 </br> 3. The new body photo is shown alongside the previously existing body photos in the add body photo dialogue  |
+|Alternative Flow|N/A |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 38: US 11.01.01](#11.01.01)|
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="11.04.01">**11.04.01**</a>  |
+| Name | Point Location Indicator |
+| Participating Actors|Patient|
+|Goal | Allow a patient to see a point location on a body location picture as associated with a record's body location. |
+|Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
+| Precondition |Patient must be logged into their account. |
+| Postcondition| The record is associated with a point location on a body photo. |
+|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. </br> 1.1 If a point location is already associated with the record, a red asterix is shown in this location. </br> 2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. </br> 3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu.  |
+|Alternative Flow| N/A  |
+|Exception Flow| N/A  |
+|Related Artifacts| [Use case 39: US 11.02.01](#11.02.01) |
