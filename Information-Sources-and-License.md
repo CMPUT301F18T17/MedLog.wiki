@@ -2,6 +2,10 @@
 
 * TheProfessionals Wiki - https://github.com/CMPUT301W18T17/TheProfessionals/wiki
 Accessed Oct. 10, 2018
+* Computer Hope - https://www.computerhope.com
+Accessed Oct. 18, 2018
+* Tech Terms - https://techterms.com
+Accessed Oct. 18, 2018
 
 
 **License:**
