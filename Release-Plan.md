@@ -1,18 +1,59 @@
-Quick generalized planning. <b>Still needs work!</b>
+Key
+- [x] Completed
+- [ ] In Progress/Not Started
 
-Plan the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. This will be used to help track progress on completing the requirements. You must have some server connectivity working by project part 4.
-
-Project Part 4
+Project Part 4 (November 20th)
 =================
-* Login system implementation
-* Problem and Record system (create, delete, update, modify)
-* Photos
-* Save data online
-* Care Providers assigned to Patients
+1. - [ ] [US 01.01.01](Use-Cases\#01.01.01)
+   - [ ] US 01.01.02
+   - [ ] US 01.01.03
+   - [ ] US 01.02.01
+   - [ ] US 01.03.01
+   - [ ] US 01.04.01
+   - [ ] US 01.05.01
+2. - [ ] US 02.01.01 
+   - [ ] US 02.02.01
+   - [ ] US 02.03.01
+   - [ ] US 02.04.01
+   - [ ] US 02.05.01
+   - [ ] US 02.06.01
+   - [ ] US 02.07.01
+   - [ ] US 02.08.01
+   - [ ] US 02.09.01
+3. - [ ] US 03.01.01
+   - [ ] US 03.01.02
+   - [ ] US 03.01.03
+   - [ ] [US 03.03.01](Use-Cases\#03.03.01)
+4. <b>NONE</b>
+5. <b>NONE</b>
+6. - [ ] US 06.01.01
+7. - [ ] US 07.01.01
+   - [ ] US 07.01.02
+8. - [ ] US 08.01.01
+9. - [ ] US 09.01.01
+   - [ ] US 09.01.02
+   - [ ] US 09.02.01
+   - [ ] US 09.03.01
+10. - [ ] US 10.01.01
+    - [ ] US 10.02.01
+11. - [ ] US 11.01.01
+    - [ ] US 11.02.01
+    - [ ] US 11.03.01
+    - [ ] US 11.04.01
 
 
-Deferred to Part 5
+Deferred to Part 5 (December 3rd)
 ====================
-* User Profile Customization
-* Searching
-* Wow Factor
+1. <b>NONE</b>
+2. - [ ] US 02.10.01
+3. - [ ] US 03.02.01
+4. - [ ] US 04.01.01
+   - [ ] US 04.02.02
+   - [ ] US 04.03.01
+5. <b>NONE</b>
+6. <b>NONE</b>
+7. - [ ] US 07.01.03
+8. <b>NONE</b>
+9. <b>NONE</b>
+10. - [ ] US 10.03.01
+11. <b>NONE</b>
