@@ -1,4 +1,4 @@
-All items marked "<b>DEPENDENT : ITEM</b>" are waiting for that element to be completed.
+﻿All items marked "<b>DEPENDENT : ITEM</b>" are waiting for that element to be completed.
 
 Rotate between system and user -> Basic Flow is user point of view
 
@@ -27,6 +27,9 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
 
+* [Use case 35: Related User Story: US 10.01.01](#10.01.01) Add Geo-location
+* [Use case 36: Related User Story: US 10.02.01](#10.02.01) View Geo-location
+* [Use case 37: Related User Story: US 10.03.01](#10.03.01) View All Geo-locations Associated with a Patient's Records
 * [Use case 38: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
 * [Use case 39: Related User Story: US 11.02.01](#11.02.01) Body Location References
 * [Use case 40: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
@@ -324,6 +327,49 @@ User Profile
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
+| ID | <a name="10.01.01">**10.01.01**</a> |
+| Name | Add Geo-location |
+| Participating Actors|Patient|
+|Goal | Allow the patient to add a geo-location to a record. |
+|Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| The selected geo-location is added to the record. |
+|Basic Flow| 1. Patient clicks the map button on the add record or view record screen. The map dialogue opens. <br>2. The patient clicks a location on the map, and the location is shown as being selected. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record or view record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record or view record menu. |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="10.02.01">**10.02.01**</a> |
+| Name | View Geo-location |
+| Participating Actors|Patient|
+|Goal | Allow the patient to add a geo-location to a record. |
+|Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
+|Extends | [Use case 35: US 10.01.01](#10.01.01) |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| The geo-location associated with a record can be viewed. |
+|Basic Flow| 1. Patient clicks the map button on the add record or view record screen. The map dialogue opens. <br>1.1 If the record already has a geo-location associated with it, a marker is visible in this area on the map. <br>2.The patient selects a location on the map, and the maker moves to this location to show that the geo-location has changed. <br>3. The patient clicks on "OK" or "Cancel" to close the dialogue. The patient is remains on the add record or view record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record or view record menu. |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="10.03.01">**10.03.01**</a> |
+| Name | View All Geo-locations Associated with a Patient's Records |
+| Participating Actors|Patient|
+|Goal | Allow the patient to see all of the geo-locations associated with their records. |
+|Trigger | Patient clicks on the map button when viewing their profile. |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| All of the geo-locations associated with the patient's records can be viewed. |
+|Basic Flow| 1. Patient clicks the map button on the view profile screen. The map dialogue opens. <br>1.1 A marker is shown in every geo-location associated with the patient's records. <br>2.The patient clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
+|Alternative Flow| N/A |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
 | ID | <a name="11.01.01">**11.01.01**</a> |
 | Name | Add Body Photos |
 | Participating Actors|Patient|
@@ -374,7 +420,7 @@ User Profile
 |Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
 | Extends | [Use case 39: US 11.02.01](#11.02.01) |
 | Precondition |Patient must be logged into their account. |
-| Postcondition| The record is associated with a point location on a body photo. |
+| Postcondition| The record's associated point location is visible on on a body photo. |
 |Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, a red asterix is shown in this location. <br>2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. <br>3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
