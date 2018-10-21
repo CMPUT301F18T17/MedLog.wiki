@@ -45,14 +45,14 @@ Project Part 4 (November 20th)
 Deferred to Part 5 (December 3rd)
 ====================
 1. <br>
-2. - [ ] [US 02.10.01](Use-Cases\#2.10.01)
-3. - [ ] [US 03.02.01](Use-Cases\#3.02.01)
-4. - [ ] [US 04.01.01](Use-Cases\#4.01.01)
-   - [ ] [US 04.02.02](Use-Cases\#4.02.02)
-   - [ ] [US 04.03.01](Use-Cases\#4.03.01)
+2. - [ ] [US 02.10.01](Use-Cases\#02.10.01)
+3. - [ ] [US 03.02.01](Use-Cases\#03.02.01)
+4. - [ ] [US 04.01.01](Use-Cases\#04.01.01)
+   - [ ] [US 04.02.02](Use-Cases\#04.02.02)
+   - [ ] [US 04.03.01](Use-Cases\#04.03.01)
 5. <br>
 6. <br>
-7. - [ ] [US 07.01.03](Use-Cases\#7.01.03)
+7. - [ ] [US 07.01.03](Use-Cases\#07.01.03)
 8. <br>
 9. <br>
 10. - [ ] [US 10.03.01](Use-Cases\#10.03.01)
