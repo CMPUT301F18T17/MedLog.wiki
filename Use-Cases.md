@@ -26,6 +26,9 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 18: Related User Story: US 03.01.01](#03.01.01) Create Account
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 
+* [Use case 38: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
+
+
 Task Basics
 ==============
 
@@ -303,4 +306,19 @@ User Profile
 |Basic Flow| 1. Patient clicks the 'my account button' and is brought to a menu displaying the patient's account information. </br> 2. The patient clicks the 'edit account details' button </br> 3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. </br> 4. The patient updates their contact info by making changes to the field. </br> 5. The patient changes their profile picture. </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu.  |
 |Alternative Flow| USER DOES NOT UPDATE THEIR PROFILE PICTURE </br> 4. The patient updates their contact info by making changes to the field. </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. </br> USER DOES NOT CHANGE THEIR CONTACT INFO </br> 5. The patient changes their profile picture.  </br> 6. The patient clicks the 'save changes' button. </br> 7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. THE USER CANCELS THEIR CHANGES </br> 3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. </br>   3.1 The patient changes their contact info. </br>    3.2 The patient updates their profile picture. </br> 4. The patient clicks the 'cancel changes' button </br> 5. The changes the user made are not saved in the account, and the old information is displayed on screen. The patient cannot edit this information until they click the 'edit account details' button  |
 |Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY </br> 6. Patient clicks the 'save changes' button</br>   6.1 Patient is notified about required fields that are not filled in or in the wrong format </br>  6.2 Patient fills out required fields again and returns to step 5. </br> PHOTO IS TOO LARGE </br> 5. The patient changes their profile picture to a picture that is larger than 65536 bytes. </br>     5.1. The patient is brought back to the 'edit account details' menu where a message is given stating that their chosen photo was too large and must try again. </br>     5.2 Patient is given the option to select a new photo, and is returned to step 5 of basic flow |
+|Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
+
+
+| TYPE | DESCRIPTION|
+| ------------------  |-------------------------------------------------------|
+| ID |   <a name="11.01.01">**11.01.01**</a>  |
+| Name | Add Body Photos |
+| Participating Actors|User(s)|
+|Goal | Allow the patient to upload body photos |
+|Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
+| Precondition |Patient must be logged into their account|
+| Postcondition| Patient's body photos are updated upon closing the add body photo prompt |
+|Basic Flow| 1. Patient logs in, or clicks the stick figure button when viewing their profile. The body photo addition dialogue appears. </br> 2. The patient clicks on the + sign button. The add body photo prompt appears. </br> 2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. </br> 2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. </br> 2.2.1. The phone camera is opened. </br> 2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. </br> 3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu.  |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE </br> 1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. </br> 1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. </br>USER CANCELS THEIR CHANGES </br> 3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu.  |
+|Exception Flow| PHOTO IS TOO LARGE </br> 2.2 The patient tries to add a body photo that is larger than 65536 bytes. </br>     2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
