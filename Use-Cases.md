@@ -29,7 +29,7 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 38: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
 * [Use case 39: Related User Story: US 11.02.01](#11.02.01) Body Location References
 * [Use case 40: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
-* [Use case 41: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
+* [Use case 41: Related User Story: US 11.04.01](#11.04.01) Point Location Indicator
 
 
 Task Basics
