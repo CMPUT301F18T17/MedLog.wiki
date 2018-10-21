@@ -347,12 +347,13 @@ User Profile
 | Participating Actors|Patient|
 |Goal | The patient should be able to upload multiple body photos. |
 |Trigger | Patient uploads body photos. |
+| Extends | [Use case 39: US 11.01.01](#11.01.01) |
 | Precondition |Patient must be logged into their account. Patient already has at least one body photo.|
 | Postcondition|The patient can have multiple body photos uploaded.   |
 |Basic Flow| 1. The patient opens the body photo addition dialogue </br> 2. The patient adds a body photo, using the regular process as described for US 11.01.01 </br> 3. The new body photo is shown alongside the previously existing body photos in the add body photo dialogue  |
 |Alternative Flow|N/A |
 |Exception Flow| N/A |
-|Related Artifacts| [Use case 38: US 11.01.01](#11.01.01)|
+|Related Artifacts|[Use case 12: US 03.01.01](#03.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------  |-------------------------------------------------------|
@@ -361,9 +362,10 @@ User Profile
 | Participating Actors|Patient|
 |Goal | Allow a patient to see a point location on a body location picture as associated with a record's body location. |
 |Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
+| Extends | [Use case 39: US 11.02.01](#11.02.01) |
 | Precondition |Patient must be logged into their account. |
 | Postcondition| The record is associated with a point location on a body photo. |
 |Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. </br> 1.1 If a point location is already associated with the record, a red asterix is shown in this location. </br> 2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. </br> 3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu.  |
 |Alternative Flow| N/A  |
 |Exception Flow| N/A  |
-|Related Artifacts| [Use case 39: US 11.02.01](#11.02.01) |
+|Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
