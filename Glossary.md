@@ -26,7 +26,7 @@
 
 * [Search](https://www.computerhope.com/jargon/s/search.htm) - A function used to quickly find specific problems or records. It may be initiated using a [keyword](https://www.computerhope.com/jargon/k/keyword.htm), geo location, or body location.
 
-* User Profile - A set of information specific to a single user. It includes a user ID. If the user is a patient, it also includes contact information.
+* User Profile - A set of information specific to a single user. It includes a user ID. If the user is a patient, it also includes contact information and may include body photos.
 	* User ID - A unique line of text that identifies a user. May be called a username. (8 characters minimum)
 	* Contact Information - Information that can be used to contact the user. Includes an email address and phone number.
 		* Email Address - An identifier that can be used to send an [email](https://www.dictionary.com/browse/e-mail) to the user.
