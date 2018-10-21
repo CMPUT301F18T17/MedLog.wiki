@@ -49,7 +49,7 @@ Storyboard images are done in regards to more self contained logical actions of 
 
 ## Patient Search Problems and Records Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="150" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="200" width="600">
 
 ## Care Provider Signup Storyboard
 
@@ -61,4 +61,4 @@ Storyboard images are done in regards to more self contained logical actions of 
 
 ## Care Provider Search Problems and Records Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSearchStoryBoard.png" height="150" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSearchStoryBoard.png" height="200" width="600">
