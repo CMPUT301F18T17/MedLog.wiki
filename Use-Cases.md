@@ -445,7 +445,7 @@ PHOTO IS TOO LARGE <br>
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="030301">**03.03.01**</a> |
+| ID | <a name="03.03.01">**03.03.01**</a> |
 | Name | Display Contact Info Of Username |
 | Participating Actors| User|
 |Goal | Display the contact info of account with selected username |
