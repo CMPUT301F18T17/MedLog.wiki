@@ -256,25 +256,25 @@ Record Details
 | Participating Actors| Record Recorder, Patient|
 |Goal | Help the Patient take consistent photos of the same location. |
 |Trigger | Patient is taking photos of the same Problem location. |
-| Precondition | Patient has taken a photo of the location before. |
+| Precondition | Patient has taken a photo of the location before. System has been granted camera permissions. |
 | Postcondition| The Patient will have consistent photos of the same location. |
-|Basic Flow| <b>DEPENDENT : DISCUSSION</b> |
-|Alternative Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow | <b>DEPENDENT : BASIC FLOW</b> |
-|Related Artifacts| N/A |
+|Basic Flow| 1. Patient goes to record a photo. <br>2. System displays camera, alongside image of body location Patient provided previously. |
+|Alternative Flow| N/A |
+|Exception Flow | 2. System has not been granted camera permissions.<br>2.1 System notifies user that it requires camera permissions to continue and returns to previous screen. |
+|Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.10.01">**02.10.01**</a> |
 | Name | Slideshow Mode |
 | Participating Actors| Patient/Care Provider, Problem Viewer, Slideshow Manager|
-|Goal | Display a slideshow of all photos taken for a given problem. |
-|Trigger | User clicks on view attacked photos on a problem. |
-| Precondition | Problem has photos associated with it and the User has permission to view Problem. |
+|Goal | Display a slideshow of all photos taken for a given record. |
+|Trigger | User clicks on view attacked photos on a record. |
+| Precondition | Record has photos associated with it and the User has permission to view Problem. |
 | Postcondition| The Problems photos will be displayed in a slideshow to demonstrate to the Care Provider the changes. |
-|Basic Flow| <b>DEPENDENT : DISCUSSION</b> |
-|Alternative Flow| <b>DEPENDENT : BASIC FLOW</b> |
-|Exception Flow | <b>DEPENDENT : BASIC FLOW</b> |
+|Basic Flow| 1. User selects record. <br>2. System displays record in detail. <br>3. User clicks on the slideshow button. <br>4. System displays all photos to record with options to go to the next photo or back to a previous one. |
+|Alternative Flow| N/A |
+|Exception Flow | 4. There are no photos associated with the record. <br>4.1 System tells user there are no photos associated with the record and returns user to previous screen. |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
 User Profile
