@@ -47,6 +47,14 @@ Storyboard images are done in regards to more self contained logical actions of 
 
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProfileStoryBoard.png" height="300" width="600">
 
+## Patient Add Problem Storyboard
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddProblemStoryBoard.png" height="450" width="600">
+
+## Patient Problems List Storyboard
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProblemListStoryBoard.png" height="450" width="600">
+
 ## Patient Search Problems and Records Storyboard
 
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="200" width="600">
@@ -55,9 +63,17 @@ Storyboard images are done in regards to more self contained logical actions of 
 
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSignupStoryBoard.png" height="150" width="600">
 
-## Care Provider Main Menu Storyboards
+## Care Provider Main Menu Storyboard
 
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerMenuStoryBoard.png" height="450" width="600">
+
+## Care Provider Add Assigned Patient Storyboard
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerAddPatientStoryBoard.png" height="450" width="600">
+
+## Care Provider Assigned Patient List Storyboard
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerPatientListStoryBoard.png" height="450" width="600">
 
 ## Care Provider Search Problems and Records Storyboard
 
