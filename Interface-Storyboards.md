@@ -17,20 +17,24 @@ Storyboards are done in regards to more self contained logical actions of the ap
 ## Patient: View profile
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProfileStoryBoard.png" height="458" width="800">
 
+## Patient: View and edit a problem
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientViewProblem.png">
+
 ## Patient: Adding a problem
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddProblemStoryBoard.png" height="910" width="800">
 
 ## Patient: List problems
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProblemListStoryBoard.png" height="508" width="800">
 
-## Patient: Search problems and records
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="306" width="800">
+## Patient: View a record
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientViewRecord.png">
 
 ## Patient: Add a record
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddRecord.png">
 
-## Patient: View and edit a problem
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientViewProblem.png">
+## Patient: Search problems and records
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="306" width="800">
+
 
 # Care Provider
 
