@@ -1,2 +1,2 @@
 ## Encryption
-We will encrypt all users password and photos uploaded to the server to provide additional security and safety. Encryption would effect all password use cases to include the system encrypting the password before sending it to the server, and it would effect all photo use cases to include encryption on photo upload and photo server/client syncing.
+We will encrypt all users password and photos uploaded to the server to provide additional security and safety. Encryption would effect all password use cases to include the system encrypting the password before sending it to the server, and it would effect all photo use cases to include encryption on photo upload and photo server/client syncing decryption.
