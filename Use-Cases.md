@@ -18,7 +18,7 @@
 * [Use case 18: Related User Story: US 03.01.01](#03.01.01) Create Account
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
-* [Use case 21: Related User Story : US 04.01.01/04.02.01/4.03.01](#04.01.01) Search For Problems
+* [Use case 21: Related User Story: US 04.01.01/04.02.01/4.03.01](#04.01.01) Search For Problems
 * [Use case 22: Related User Story: US 06.01.01](#06.01.01) List Current Patients
 * [Use case 23: Related User Story: US 07.01.01](#07.01.01) Add Patient
 * [Use case 24: Related User Story: US 07.01.02](#07.01.02) View Patient Problems
@@ -332,7 +332,7 @@ Searching
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="040101">**04.01.01**</a> |
+| ID | <a name="04.01.01">**04.01.01**</a> |
 | Name | Search For Problems |
 | Participating Actors| Patient|
 |Goal | Display list of problems including keywords/geo-location/body region specified by the patient |
