@@ -1,12 +1,4 @@
-﻿All items marked "<b>DEPENDENT : ITEM</b>" are waiting for that element to be completed.
-
-Rotate between system and user -> Basic Flow is user point of view
-
-Can include notes, open issues, extends and includes if required.
-
-Before submission, check for all instances of "user" and replace with "patient".
-
-* [Use case 1: Related User Story: US 01.01.01](#01.01.01) Record Problem
+﻿* [Use case 1: Related User Story: US 01.01.01](#01.01.01) Record Problem
 * [Use case 2: Related User Story: US 01.01.02](#01.01.02) Problem Max Title Length
 * [Use case 3: Related User Story: US 01.01.03](#01.01.03) Problem Max Description Length
 * [Use case 4: Related User Story: US 01.02.01](#01.02.01) List Problems
