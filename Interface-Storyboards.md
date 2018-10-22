@@ -26,11 +26,11 @@ Storyboards are done in regards to more self contained logical actions of the ap
 ## Patient: View and Edit Problem
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProblemViewStoryBoard.png" height="1080" width="800">
 
+## Patient: Add a Record
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddRecordStoryBoard.png" height="769" width="800">
+
 ## Patient: View a Record
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerRecordViewStoryBoard.png" height="1048" width="800">
-
-## Patient: Add a Record
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddRecord.png">
 
 ## Patient: Search Problems and Records
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="306" width="800">
