@@ -33,48 +33,48 @@ Storyboard images are done in regards to more self contained logical actions of 
 
 ## Login Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-loginStoryBoard.png" height="450" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-LoginStoryBoard.png" height="537" width="800">
 
 ## Patient Signup Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSignupStoryBoard.png" height="300" width="700">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSignupStoryBoard.png" height="400" width="800">
 
 ## Patient Main Menu Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientMenuStoryBoard.png" height="700" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientMenuStoryBoard.png" height="992" width="800">
 
 ## Patient View Profile Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProfileStoryBoard.png" height="300" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProfileStoryBoard.png" height="458" width="800">
 
 ## Patient Add Problem Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddProblemStoryBoard.png" height="450" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientAddProblemStoryBoard.png" height="910" width="800">
 
 ## Patient Problems List Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProblemListStoryBoard.png" height="450" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientProblemListStoryBoard.png" height="508" width="800">
 
 ## Patient Search Problems and Records Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="200" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-patientSearchStoryBoard.png" height="306" width="800">
 
 ## Care Provider Signup Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSignupStoryBoard.png" height="150" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSignupStoryBoard.png" height="315" width="800">
 
 ## Care Provider Main Menu Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerMenuStoryBoard.png" height="450" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerMenuStoryBoard.png" height="658" width="800">
 
 ## Care Provider Add Assigned Patient Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerAddPatientStoryBoard.png" height="450" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerAddPatientStoryBoard.png" height="391" width="800">
 
 ## Care Provider Assigned Patient List Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerPatientListStoryBoard.png" height="450" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerPatientListStoryBoard.png" height="509" width="800">
 
 ## Care Provider Search Problems and Records Storyboard
 
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSearchStoryBoard.png" height="200" width="600">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSearchStoryBoard.png" height="306" width="800">
