@@ -324,29 +324,6 @@ User Profile
 |Related Artifacts| [Use case 18: US 03.01.01](#03.01.01) |
 
 
-
-| TYPE | DESCRIPTION|
-| ------------------ |-------------------------------------------------------|
-| ID | <a name="040101">**04.01.01**</a> |
-| Name | Search For Problems |
-| Participating Actors| Task Provider|
-|Goal | Display problems that contain provided keywords|
-|Trigger | Patient clicks 'search' button |
-| Precondition | Patient has submitted keywords |
-| Postcondition| List of problems that contain the keywords are displayed on screen, and organized by distance from patient's location |
-|Basic Flow|1. System generates a list of problems that contain one or more of the specified keywords. <br>
-
-2.List is sorted by euclidean distance from the patient to the location where each problem was recorded. <br>
-
-3. System displays the list on screen. <br>
-
-4. System allows user to scroll through problem and view solutions to each one|
-|Alternative Flow| NO RESULTS
-1. The system cannot find any problems containing inputted keywords
-2. The system displays a messsage stating there were no results.|
-|Exception Flow | N/A |
-|Related Artifacts| N/A |
-
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="040101">**04.01.01**</a> |
@@ -376,7 +353,7 @@ Offline behavior
 | Postcondition| The patient's edits are synced after regaining connectivity. |
 |Basic Flow| 1. While offline, patient adds or edits a problem and saves his/her changes. <br>2. The patient adds a record and saves his/her changes. <br>3. The patient re-connects to the network. <br>3.1 The patient's changes are synced.|
 |Alternative Flow| N/A |
-|Exception Flow| <br>NETWORK CONNECTIVITY LOST WHILE SYNCING <br>3. The patient re-connected to the network, but connectivity was lost while syncing. <br>3.1. The sync is cancelled. The patient's changes are still kept offline, and will be sync after connecting again. |
+|Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>3. The patient re-connected to the network, but connectivity was lost while syncing. <br>3.1. The sync is cancelled. The patient's changes are still kept offline, and will be sync after connecting again. |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01), [Use case 5: US 01.03.01](#01.03.01), [Use case 9: US 02.02.01](#02.02.01) |
 
 Photographs
@@ -393,7 +370,7 @@ Photographs
 | Postcondition| The selected photo is added to the record. |
 |Basic Flow| 1. Patient clicks the photo button on the add record screen. The add photo dialogue opens. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record menu. |
 |Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
-|Exception Flow| PHOTO IS TOO LARGE <br>2.2. The patient tries to add a photo that is 65536 or more bytes in size. <br>5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt. |
+|Exception Flow| PHOTO IS TOO LARGE <br>2.2. The patient tries to add a photo that is 65536 or more bytes in size. <br>3. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt. |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
 | TYPE | DESCRIPTION|
@@ -407,7 +384,7 @@ Photographs
 | Precondition |Patient must be logged into their account. |
 | Postcondition|The patient can have at least 10 photos uploaded for a single record. |
 |Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient adds a photo, using the regular process as described for US 09.01.01 <br>3. The new photo is shown alongside the previously existing body photos in the add body photo dialogue. <br>3.1. At least 10 body photos can be uploaded and attached to a single record. |
-|Alternative Flow|N/A |
+|Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts|[Use case 13: US 02.06.01](#02.06.01)|
 
