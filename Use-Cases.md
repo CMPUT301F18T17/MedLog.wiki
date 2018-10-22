@@ -20,7 +20,7 @@
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
 
 
-* [Use case 31: Related User Story: US 109.01.01](#09.01.01) Add Photograph to Record
+* [Use case 31: Related User Story: US 09.01.01](#09.01.01) Add Photograph to Record
 * [Use case 32: Related User Story: US 09.01.02](#09.01.02) Max Photos per Record
 * [Use case 33: Related User Story: US 09.02.01](#09.02.01) View Record Photos
 * [Use case 34: Related User Story: US 09.03.01](#09.03.01) Max Photo Size
@@ -322,6 +322,9 @@ User Profile
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 18: US 03.01.01](#030101) |
 
+Photographs
+==============
+
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="09.01.01">**09.01.01**</a> |
@@ -380,6 +383,9 @@ User Profile
 |Exception Flow| N/A |
 |Related Artifacts| N/A |
 
+Geolocation and Maps
+======================
+
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="10.01.01">**10.01.01**</a> |
@@ -421,6 +427,9 @@ User Profile
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
+
+Body-locations
+================
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
