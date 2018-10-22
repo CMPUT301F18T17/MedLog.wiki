@@ -54,7 +54,7 @@ Storyboards are done in regards to more self contained logical actions of the ap
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerSearchStoryBoard.png" height="306" width="800">
 
 ## Care Provider: View a patient's profile
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerViewPatient.png">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerPatientProfileStoryBoard.png" height="731" width="800">
 
 ## Care Provider: View a patient's problem
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/storyboardImages/medLog-providerViewProblem.png">
