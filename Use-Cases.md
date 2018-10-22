@@ -23,19 +23,18 @@
 * [Use case 23: Related User Story: US 07.01.01](#07.01.01) Add Patient
 * [Use case 24: Related User Story: US 07.01.02](#07.01.02) View Patient Problems
 * [Use case 25: Related User Story: US 07.01.03](#07.01.03) Comment On Patient Problems
-
-* [Use case 30: Related User Story: US 08.01.01](#08.01.01) Syncing Offline Problem and Record Editing
-* [Use case 31: Related User Story: US 09.01.01](#09.01.01) Add Photograph to Record
-* [Use case 32: Related User Story: US 09.01.02](#09.01.02) Max Photos per Record
-* [Use case 33: Related User Story: US 09.02.01](#09.02.01) View Record Photos
-* [Use case 34: Related User Story: US 09.03.01](#09.03.01) Max Photo Size
-* [Use case 35: Related User Story: US 10.01.01](#10.01.01) Add Geo-location
-* [Use case 36: Related User Story: US 10.02.01](#10.02.01) View Geo-location
-* [Use case 37: Related User Story: US 10.03.01](#10.03.01) View All Geo-locations Associated with a Patient's Records
-* [Use case 38: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
-* [Use case 39: Related User Story: US 11.02.01](#11.02.01) Body Location References
-* [Use case 40: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
-* [Use case 41: Related User Story: US 11.04.01](#11.04.01) Point Location Indicator
+* [Use case 26: Related User Story: US 08.01.01](#08.01.01) Syncing Offline Problem and Record Editing
+* [Use case 27: Related User Story: US 09.01.01](#09.01.01) Add Photograph to Record
+* [Use case 28: Related User Story: US 09.01.02](#09.01.02) Max Photos per Record
+* [Use case 29: Related User Story: US 09.02.01](#09.02.01) View Record Photos
+* [Use case 30: Related User Story: US 09.03.01](#09.03.01) Max Photo Size
+* [Use case 31: Related User Story: US 10.01.01](#10.01.01) Add Geo-location
+* [Use case 32: Related User Story: US 10.02.01](#10.02.01) View Geo-location
+* [Use case 33: Related User Story: US 10.03.01](#10.03.01) View All Geo-locations Associated with a Patient's Records
+* [Use case 34: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
+* [Use case 35: Related User Story: US 11.02.01](#11.02.01) Body Location References
+* [Use case 36: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
+* [Use case 37: Related User Story: US 11.04.01](#11.04.01) Point Location Indicator
 
 Task Basics
 ==============
@@ -447,7 +446,7 @@ Photographs
 | Participating Actors|Patient|
 |Goal | The patient should be able to upload at least 10 photos per record. |
 |Trigger | Patient uploads photos. |
-| Extends | [Use case 31: US 09.01.01](#09.01.01) |
+| Extends | [Use case 27: US 09.01.01](#09.01.01) |
 | Precondition |Patient must be logged into their account. |
 | Postcondition|The patient can have at least 10 photos uploaded for a single record. |
 |Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient adds a photo, using the regular process as described for US 09.01.01 <br>3. The new photo is shown alongside the previously existing body photos in the add body photo dialogue. <br>3.1. At least 10 body photos can be uploaded and attached to a single record. |
@@ -476,7 +475,7 @@ Photographs
 | Participating Actors| Patient|
 |Goal | The patient should not be able to upload photos that are 65536 or more bytes in size. |
 |Trigger | Patient uploads a photo that is too large. |
-| Extends | [Use case 13: US 02.06.01](#02.06.01), [Use case 38: US 11.01.01](#11.01.01) |
+| Extends | [Use case 13: US 02.06.01](#02.06.01), [Use case 34: US 11.01.01](#11.01.01) |
 | Precondition | Patient must be logged into their account. |
 | Postcondition| The patient cannot add a photo that is 65536 or more bytes in size. |
 |Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient tries to add a photo that is 65536 or more bytes in size. <br>5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt.|
@@ -513,7 +512,7 @@ Geolocation and Maps
 |Basic Flow| 1. User clicks the map button on the view record screen. <br>2. The map dialogue opens. A marker is visible on the map at the record's associated geo-location. <br>3. The user clicks outside of the dialogue to close it. The user remains on the view record menu. |
 |Alternative Flow| NO GEO-LOCATIONS ARE ASSOCIATED WITH THE RECORD <br>1. The map button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
 |Exception Flow| N/A |
-|Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
+|Related Artifacts| [Use case 31: US 10.01.01](#10.01.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
@@ -527,7 +526,7 @@ Geolocation and Maps
 |Basic Flow| 1. User clicks the map button on the view profile screen. <br>2. The map dialogue opens. A marker is shown in every geo-location associated with the patient's records. <br>3.The user clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
-|Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
+|Related Artifacts| [Use case 31: US 10.01.01](#10.01.01) |
 
 Body-locations
 ================
@@ -567,7 +566,7 @@ Body-locations
 | Participating Actors|Patient|
 |Goal | The patient should be able to upload multiple body photos. |
 |Trigger | Patient uploads body photos. |
-| Extends | [Use case 39: US 11.01.01](#11.01.01) |
+| Extends | [Use case 34: US 11.01.01](#11.01.01) |
 | Precondition |Patient must be logged into their account. Patient already has at least one body photo.|
 | Postcondition|The patient can have multiple body photos uploaded. |
 |Basic Flow| 1. The patient opens the body photo addition dialogue <br>2. The patient adds a body photo, using the regular process as described for US 11.01.01 <br>3. The new body photo is shown alongside the previously existing body photos in the add body photo dialogue |
@@ -582,7 +581,7 @@ Body-locations
 | Participating Actors|Patient|
 |Goal | Allow a patient to see a point location on a body location picture as associated with a record's body location. |
 |Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
-| Extends | [Use case 39: US 11.02.01](#11.02.01) |
+| Extends | [Use case 35: US 11.02.01](#11.02.01) |
 | Precondition |Patient must be logged into their account. |
 | Postcondition| The record's associated point location is visible on on a body photo. |
 |Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, a red asterix is shown in this location. <br>2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. <br>3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu. |
