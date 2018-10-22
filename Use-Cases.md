@@ -27,6 +27,11 @@ Before submission, check for all instances of "user" and replace with "patient".
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
 
+
+* [Use case 31: Related User Story: US 109.01.01](#09.01.01) Add Photograph to Record
+* [Use case 32: Related User Story: US 09.01.02](#09.01.02) Max Photos per Record
+* [Use case 33: Related User Story: US 09.02.01](#09.02.01) View Record Photos
+* [Use case 34: Related User Story: US 09.03.01](#09.03.01) Max Photo Size
 * [Use case 35: Related User Story: US 10.01.01](#10.01.01) Add Geo-location
 * [Use case 36: Related User Story: US 10.02.01](#10.02.01) View Geo-location
 * [Use case 37: Related User Story: US 10.03.01](#10.03.01) View All Geo-locations Associated with a Patient's Records
@@ -327,15 +332,73 @@ User Profile
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
+| ID | <a name="09.01.01">**09.01.01**</a> |
+| Name | Add Photograph to Record |
+| Participating Actors|Patient|
+|Goal | Allow the patient to add a photo to a record. |
+|Trigger | Patient clicks on the photo button when adding a record. |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| The selected photo is added to the record. |
+|Basic Flow| 1. Patient clicks the photo button on the add record screen. The add photo dialogue opens. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
+|Exception Flow| <br>PHOTO IS TOO LARGE <br>2.2. The patient tries to add a photo that is 65536 or more bytes in size. <br>5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt. |
+|Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="09.01.02">**09.01.02**</a> |
+| Name | Max Photos per Record |
+| Participating Actors|Patient|
+|Goal | The patient should be able to upload at least 10 photos per record. |
+|Trigger | Patient uploads photos. |
+| Extends | [Use case 31: US 09.01.01](#09.01.01) |
+| Precondition |Patient must be logged into their account. |
+| Postcondition|The patient can have at least 10 photos uploaded for a single record. |
+|Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient adds a photo, using the regular process as described for US 09.01.01 <br>3. The new photo is shown alongside the previously existing body photos in the add body photo dialogue. <br>3.1. At least 10 body photos can be uploaded and attached to a single record. |
+|Alternative Flow|N/A |
+|Exception Flow| N/A |
+|Related Artifacts|[Use case 13: US 02.06.01](#02.06.01)|
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="09.02.01">**09.02.01**</a> |
+| Name | View Record Photos |
+| Participating Actors|Patient or Care Provider|
+|Goal | Allow the patient to add a geo-location to a record. |
+|Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
+| Precondition |User must be logged into their account.|
+| Postcondition| The geo-location associated with a record can be viewed. |
+|Basic Flow| 1. The user clicks the photo button on the view record screen. The view photo dialogue opens. <br>2.The user can scroll through all of the photos associated with the record. <br>3. The user clicks outside of the dialogue to close it, and remains on the view record menu. |
+|Alternative Flow| NO PHOTOS ARE ASSOCIATED WITH THE RECORD <br>1. The photo button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="09.03.01">**09.03.01**</a> |
+| Name | Max Photo Size |
+| Participating Actors|Patient|
+|Goal | The patient should not be able to upload photos that are 65536 or more bytes in size. |
+|Trigger | Patient uploads a photo that is too large. |
+| Extends | [Use case 13: US 02.06.01](#02.06.01), [Use case 38: US 11.01.01](#11.01.01) |
+| Precondition |Patient must be logged into their account. |
+| Postcondition|The patient cannot add a photo that is 65536 or more bytes in size. |
+|Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient tries to add a photo that is 65536 or more bytes in size. <br>5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt.|
+|Alternative Flow|N/A |
+|Exception Flow| N/A |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
 | ID | <a name="10.01.01">**10.01.01**</a> |
 | Name | Add Geo-location |
 | Participating Actors|Patient|
 |Goal | Allow the patient to add a geo-location to a record. |
-|Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
+|Trigger | Patient clicks on the map button when adding a record. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| The selected geo-location is added to the record. |
-|Basic Flow| 1. Patient clicks the map button on the add record or view record screen. The map dialogue opens. <br>2. The patient clicks a location on the map, and the location is shown as being selected. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record or view record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record or view record menu. |
+|Basic Flow| 1. Patient clicks the map button on the add record screen. The map dialogue opens. <br>2. The patient clicks a location on the map, and the location is shown as being selected. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
 
@@ -343,27 +406,26 @@ User Profile
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="10.02.01">**10.02.01**</a> |
 | Name | View Geo-location |
-| Participating Actors|Patient|
-|Goal | Allow the patient to add a geo-location to a record. |
-|Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
-|Extends | [Use case 35: US 10.01.01](#10.01.01) |
-| Precondition |Patient must be logged into their account.|
+| Participating Actors|Patient or Care Provider|
+|Goal | Allow the user to view a record's geo-location. |
+|Trigger | User clicks on the map button when viewing a record. |
+| Precondition |User must be logged into their account.|
 | Postcondition| The geo-location associated with a record can be viewed. |
-|Basic Flow| 1. Patient clicks the map button on the add record or view record screen. The map dialogue opens. <br>1.1 If the record already has a geo-location associated with it, a marker is visible in this area on the map. <br>2.The patient selects a location on the map, and the maker moves to this location to show that the geo-location has changed. <br>3. The patient clicks on "OK" or "Cancel" to close the dialogue. The patient is remains on the add record or view record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record or view record menu. |
+|Basic Flow| 1. User clicks the map button on the view record screen. <br>2. The map dialogue opens. A marker is visible on the map at the record's associated geo-location. <br>3. The user clicks outside of the dialogue to close it. The user remains on the view record menu. |
+|Alternative Flow| NO GEO-LOCATIONS ARE ASSOCIATED WITH THE RECORD <br>1. The map button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
 |Exception Flow| N/A |
-|Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
+|Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="10.03.01">**10.03.01**</a> |
 | Name | View All Geo-locations Associated with a Patient's Records |
-| Participating Actors|Patient|
+| Participating Actors|Patient or Care Provider|
 |Goal | Allow the patient to see all of the geo-locations associated with their records. |
-|Trigger | Patient clicks on the map button when viewing their profile. |
+|Trigger | User clicks on the map button when viewing the patient's profile. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| All of the geo-locations associated with the patient's records can be viewed. |
-|Basic Flow| 1. Patient clicks the map button on the view profile screen. The map dialogue opens. <br>1.1 A marker is shown in every geo-location associated with the patient's records. <br>2.The patient clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
+|Basic Flow| 1. User clicks the map button on the view profile screen. <br>2. The map dialogue opens. A marker is shown in every geo-location associated with the patient's records. <br>3.The user clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
@@ -379,7 +441,7 @@ User Profile
 | Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
 |Basic Flow| 1. Patient logs in, or clicks the stick figure button when viewing their profile. The body photo addition dialogue appears. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu. |
 |Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu. |
-|Exception Flow| PHOTO IS TOO LARGE <br>2.2 The patient tries to add a body photo that is larger than 65536 bytes. <br>2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
+|Exception Flow| PHOTO IS TOO LARGE <br>2.2 The patient tries to add a body photo that is 65536 or more bytes in size. <br>2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
 
 | TYPE | DESCRIPTION|
