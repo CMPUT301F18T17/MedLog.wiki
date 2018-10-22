@@ -19,7 +19,7 @@
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
 
-
+* [Use case 30: Related User Story: US 08.01.01](#08.01.01) Syncing Offline Problem and Record Editing
 * [Use case 31: Related User Story: US 09.01.01](#09.01.01) Add Photograph to Record
 * [Use case 32: Related User Story: US 09.01.02](#09.01.02) Max Photos per Record
 * [Use case 33: Related User Story: US 09.02.01](#09.02.01) View Record Photos
@@ -320,7 +320,24 @@ User Profile
 |Basic Flow|1. Patient clicks on another patient's username. <br> 2.Patient is brought to a new menu where the selected patient's username, profile picture, and contact info are displayed. <br> 3. The user clicks the 'back' button and is returned to the main menu. |
 |Alternative Flow| N/A |
 |Exception Flow | N/A |
-|Related Artifacts| [Use case 18: US 03.01.01](#030101) |
+|Related Artifacts| [Use case 18: US 03.01.01](#03.01.01) |
+
+Offline behavior
+==================
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="08.01.01">**08.01.01**</a> |
+| Name | Syncing Offline Problem and Record Editing |
+| Participating Actors|Patient|
+|Goal | Allow the patient to edit problems and records offline, and sync them once they connect online. |
+|Trigger | Patient disconnects from the network and edits problems/records. |
+| Precondition |Patient must be logged into their account. Patient must be disconnected from network.|
+| Postcondition| The patient's edits are synced after regaining connectivity. |
+|Basic Flow| 1. While offline, patient adds or edits a problem and saves his/her changes. <br>2. The patient adds a record and saves his/her changes. <br>3. The patient re-connects to the network. <br>3.1 The patient's changes are synced.|
+|Alternative Flow| N/A |
+|Exception Flow| <br>NETWORK CONNECTIVITY LOST WHILE SYNCING <br>3. The patient re-connected to the network, but connectivity was lost while syncing. <br>3.1. The sync is cancelled. The patient's changes are still kept offline, and will be sync after connecting again. |
+|Related Artifacts| [Use case 1: US 01.01.01](#01.01.01), [Use case 5: US 01.03.01](#01.03.01), [Use case 9: US 02.02.01](#02.02.01) |
 
 Photographs
 ==============
