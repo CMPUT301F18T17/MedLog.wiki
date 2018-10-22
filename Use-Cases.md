@@ -38,7 +38,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |---------------------------------------------------------|
-| ID | <a name="010101">**01.01.01**</a> |
+| ID | <a name="01.01.01">**01.01.01**</a> |
 | Name | Record Problem |
 | Participating Actors|Problem Recorder, Patient|
 |Goal | Record a problem with a title, the date the problem started, and a brief description. |
@@ -52,7 +52,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="010102">**01.01.02**</a> |
+| ID | <a name="01.01.02">**01.01.02**</a> |
 | Name | Problem Max Title Length|
 | Participating Actors|Problem Recorder, Patient|
 |Goal | The Problems title should no larger than 30 characters long. |
@@ -66,7 +66,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="010103">**01.01.03**</a> |
+| ID | <a name="01.01.03">**01.01.03**</a> |
 | Name | Problem Max Description Length|
 | Participating Actors|Problem Recorder, Patient|
 |Goal | The Problem description should be no larger than 300 characters long. |
@@ -80,7 +80,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="010201">**01.02.01**</a> |
+| ID | <a name="01.02.01">**01.02.01**</a> |
 | Name | List Problem |
 | Participating Actors|Problem Viewer, Patient|
 |Goal | View all recorded problems with their titles, dates and number of records. |
@@ -94,7 +94,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="010301">**01.03.01**</a> |
+| ID | <a name="01.03.01">**01.03.01**</a> |
 | Name | Edit Problem |
 | Participating Actors|Problem Updater, Patient|
 |Goal | Update a problems information with the new information provided. |
@@ -108,7 +108,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="010401">**01.04.01**</a> |
+| ID | <a name="01.04.01">**01.04.01**</a> |
 | Name | Delete Problem|
 | Participating Actors|Problem Updater, Patient|
 |Goal | Delete a Problem the user wants us to remove. |
@@ -122,7 +122,7 @@ Task Basics
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="010501">**01.05.01**</a> |
+| ID | <a name="01.05.01">**01.05.01**</a> |
 | Name | Add Records to Problems |
 | Participating Actors|Problem Updater, Patient|
 |Goal | Allow the patient to provide photos, a location, and a comment to their problem. |
@@ -139,7 +139,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020101">**02.01.01**</a> |
+| ID | <a name="02.01.01">**02.01.01**</a> |
 | Name | View Records for Problem |
 | Participating Actors|Problem Viewer, Patient, Care Provider|
 |Goal | Allow the patient or care provider to view all records they submitted for a given problem. |
@@ -153,7 +153,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020201">**02.02.01**</a> |
+| ID | <a name="02.02.01">**02.02.01**</a> |
 | Name |Add Records to Problems |
 | Participating Actors|Record Recorder, Problem Updater, Patient|
 |Goal | Allow the patient to add records of their condition to the problem. |
@@ -168,35 +168,21 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020301">**02.03.01**</a> |
+| ID | <a name="02.03.01">**02.03.01**</a> |
 | Name | Record Geo-location |
 | Participating Actors|Record Recorder, Patient|
 |Goal | Allows the patient to provide a location of where the record was taken. |
 |Trigger | Patient selects geo-location from the list of record types they can choose. |
 | Precondition |Patient has account and has a record currently being modified.|
 | Postcondition| The record contains a location the Patient provided. An update task is created, and the user is return to the add record subtype menu. |
-|Basic Flow| 1. Patient selects geo-location. <br>
-
-2. System displays a map. <br>
-
-3. Patient selects the location they would like to record<br>
-
-4. System drops pin on location to show selected location. <br>
-
-5. User clicks ok. <br>
-
-6. System updates location on record and adds it to the Problem. |
-|Alternative Flow| 5. Patient clicks cancel. <br>
-
-5.1 System returns Patient back to the record subtype menu with nothing recorded. |
-|Exception Flow| 3. Patient does not select a location. <br>
-
-3.1 System prompts user to input a valid location.|
+|Basic Flow| 1. Patient selects geo-location. <br>2. System displays a map. <br>3. Patient selects the location they would like to record<br>4. System drops pin on location to show selected location. <br>5. User clicks ok. <br>6. System updates location on record and adds it to the Problem. |
+|Alternative Flow| 5. Patient clicks cancel. <br>5.1 System returns Patient back to the record subtype menu with nothing recorded. |
+|Exception Flow| 3. Patient does not select a location. <br>3.1 System prompts user to input a valid location.|
 |Related Artifacts| [Use case 7: US 01.05.01](#01.05.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020401">**02.04.01**</a> |
+| ID | <a name="02.04.01">**02.04.01**</a> |
 | Name | Record Body Location |
 | Participating Actors|Record Recorder, Patient|
 |Goal | Allows the patient to provide a location on their body of where the Problem is. |
@@ -210,7 +196,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020501">**02.05.01**</a> |
+| ID | <a name="02.05.01">**02.05.01**</a> |
 | Name | Add Title and Comment to Record|
 | Participating Actors| Record Recorder, Patient|
 |Goal | Allows the patient to provide a title and a comment to one of their records. |
@@ -224,7 +210,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020601">**02.06.01**</a> |
+| ID | <a name="02.06.01">**02.06.01**</a> |
 | Name | Add Photo to Record |
 | Participating Actors| Record Recorder, Patient|
 |Goal | Allows the patient to provide a photo to one of their records. |
@@ -238,7 +224,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020701">**02.07.01**</a> |
+| ID | <a name="02.07.01">**02.07.01**</a> |
 | Name | Add Care Provider Comment Record to Problem |
 | Participating Actors| Record Recorder, Care Provider|
 |Goal | Allows a Care Provider to provide a comment to a Patients record. |
@@ -252,7 +238,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020801">**02.08.01**</a> |
+| ID | <a name="02.08.01">**02.08.01**</a> |
 | Name | Record Timestamp |
 | Participating Actors| Record Recorder, Patient|
 |Goal | Record the timestamp of when the record was created. |
@@ -266,7 +252,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="020901">**02.09.01**</a> |
+| ID | <a name="02.09.01">**02.09.01**</a> |
 | Name | Consistent Photo Helper |
 | Participating Actors| Record Recorder, Patient|
 |Goal | Help the Patient take consistent photos of the same location. |
@@ -280,7 +266,7 @@ Record Details
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="021001">**02.10.01**</a> |
+| ID | <a name="02.10.01">**02.10.01**</a> |
 | Name | Slideshow Mode |
 | Participating Actors| Patient/Care Provider, Problem Viewer, Slideshow Manager|
 |Goal | Display a slideshow of all photos taken for a given record. |
@@ -297,7 +283,7 @@ User Profile
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="030101">**03.01.01**</a> |
+| ID | <a name="03.01.01">**03.01.01**</a> |
 | Name | Create Patient Account |
 | Participating Actors|User(s)|
 |Goal | Allows the patient to create a user profile with their email address of choice and phone numbers (home, mobile etc) |
@@ -311,7 +297,7 @@ User Profile
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="030201">**03.02.01**</a> |
+| ID | <a name="03.02.01">**03.02.01**</a> |
 | Name | Edit account Details |
 | Participating Actors|User(s)|
 |Goal | Allow the patient to update their contact information and profile picture |
@@ -325,7 +311,7 @@ User Profile
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="030301">**03.03.01**</a> |
+| ID | <a name="03.03.01">**03.03.01**</a> |
 | Name | Display Contact Info Of Username |
 | Participating Actors| User|
 |Goal | Display the contact info of account with selected username |
@@ -337,6 +323,29 @@ User Profile
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 18: US 03.01.01](#03.01.01) |
 
+
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="040101">**04.01.01**</a> |
+| Name | Search For Problems |
+| Participating Actors| Task Provider|
+|Goal | Display problems that contain provided keywords|
+|Trigger | Patient clicks 'search' button |
+| Precondition | Patient has submitted keywords |
+| Postcondition| List of problems that contain the keywords are displayed on screen, and organized by distance from patient's location |
+|Basic Flow|1. System generates a list of problems that contain one or more of the specified keywords. <br>
+
+2.List is sorted by euclidean distance from the patient to the location where each problem was recorded. <br>
+
+3. System displays the list on screen. <br>
+
+4. System allows user to scroll through problem and view solutions to each one|
+|Alternative Flow| NO RESULTS
+1. The system cannot find any problems containing inputted keywords
+2. The system displays a messsage stating there were no results.|
+|Exception Flow | N/A |
+|Related Artifacts| N/A |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
@@ -370,37 +379,26 @@ Offline behavior
 |Exception Flow| <br>NETWORK CONNECTIVITY LOST WHILE SYNCING <br>3. The patient re-connected to the network, but connectivity was lost while syncing. <br>3.1. The sync is cancelled. The patient's changes are still kept offline, and will be sync after connecting again. |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01), [Use case 5: US 01.03.01](#01.03.01), [Use case 9: US 02.02.01](#02.02.01) |
 
-
 Photographs
 ==============
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="090101">**09.01.01**</a> |
+| ID | <a name="09.01.01">**09.01.01**</a> |
 | Name | Add Photograph to Record |
 | Participating Actors|Patient|
 |Goal | Allow the patient to add a photo to a record. |
 |Trigger | Patient clicks on the photo button when adding a record. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| The selected photo is added to the record. |
-|Basic Flow| 1. Patient clicks the photo button on the add record screen. The add photo dialogue opens. <br>
-2. The patient clicks on the + sign button. The add body photo prompt appears. <br>
-2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>
-2.1.2 The patient selects a picture. The picture is added to the list in the add photo prompt. <br>
-2.2.1. The phone camera is opened. <br>
-2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add photo prompt. <br>
-3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>
-3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
-|Exception Flow| <br>
-PHOTO IS TOO LARGE <br>
-2.2. The patient tries to add a photo that is 65536 or more bytes in size. <br>
-5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt. |
+|Basic Flow| 1. Patient clicks the photo button on the add record screen. The add photo dialogue opens. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
+|Exception Flow| PHOTO IS TOO LARGE <br>2.2. The patient tries to add a photo that is 65536 or more bytes in size. <br>5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt. |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="090102">**09.01.02**</a> |
+| ID | <a name="09.01.02">**09.01.02**</a> |
 | Name | Max Photos per Record |
 | Participating Actors|Patient|
 |Goal | The patient should be able to upload at least 10 photos per record. |
@@ -408,45 +406,37 @@ PHOTO IS TOO LARGE <br>
 | Extends | [Use case 31: US 09.01.01](#09.01.01) |
 | Precondition |Patient must be logged into their account. |
 | Postcondition|The patient can have at least 10 photos uploaded for a single record. |
-|Basic Flow| 1. The patient opens the add photo dialogue. <br>
-2. The patient adds a photo, using the regular process as described for US 09.01.01 <br>
-3. The new photo is shown alongside the previously existing body photos in the add body photo dialogue. <br>
-3.1. At least 10 body photos can be uploaded and attached to a single record. |
+|Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient adds a photo, using the regular process as described for US 09.01.01 <br>3. The new photo is shown alongside the previously existing body photos in the add body photo dialogue. <br>3.1. At least 10 body photos can be uploaded and attached to a single record. |
 |Alternative Flow|N/A |
 |Exception Flow| N/A |
 |Related Artifacts|[Use case 13: US 02.06.01](#02.06.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="090201">**09.02.01**</a> |
+| ID | <a name="09.02.01">**09.02.01**</a> |
 | Name | View Record Photos |
 | Participating Actors|Patient or Care Provider|
 |Goal | Allow the patient to add a geo-location to a record. |
 |Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
 | Precondition |User must be logged into their account.|
 | Postcondition| The geo-location associated with a record can be viewed. |
-|Basic Flow| 1. The user clicks the photo button on the view record screen. The view photo dialogue opens. <br>
-2.The user can scroll through all of the photos associated with the record. <br>
-3. The user clicks outside of the dialogue to close it, and remains on the view record menu. |
-|Alternative Flow| NO PHOTOS ARE ASSOCIATED WITH THE RECORD <br>
-1. The photo button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
+|Basic Flow| 1. The user clicks the photo button on the view record screen. The view photo dialogue opens. <br>2.The user can scroll through all of the photos associated with the record. <br>3. The user clicks outside of the dialogue to close it, and remains on the view record menu. |
+|Alternative Flow| NO PHOTOS ARE ASSOCIATED WITH THE RECORD <br>1. The photo button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="090301">**09.03.01**</a> |
+| ID | <a name="09.03.01">**09.03.01**</a> |
 | Name | Max Photo Size |
-| Participating Actors|Patient|
+| Participating Actors| Patient|
 |Goal | The patient should not be able to upload photos that are 65536 or more bytes in size. |
 |Trigger | Patient uploads a photo that is too large. |
 | Extends | [Use case 13: US 02.06.01](#02.06.01), [Use case 38: US 11.01.01](#11.01.01) |
-| Precondition |Patient must be logged into their account. |
-| Postcondition|The patient cannot add a photo that is 65536 or more bytes in size. |
-|Basic Flow| 1. The patient opens the add photo dialogue. <br>
-2. The patient tries to add a photo that is 65536 or more bytes in size. <br>
-5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt.|
-|Alternative Flow|N/A |
+| Precondition | Patient must be logged into their account. |
+| Postcondition| The patient cannot add a photo that is 65536 or more bytes in size. |
+|Basic Flow| 1. The patient opens the add photo dialogue. <br>2. The patient tries to add a photo that is 65536 or more bytes in size. <br>5.1. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt.|
+|Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| N/A |
 
@@ -455,84 +445,42 @@ Geolocation and Maps
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="040101">**04.01.01**</a> |
-| Name | Search For Problems |
-| Participating Actors| Task Provider|
-|Goal | Display problems that contain provided keywords|
-|Trigger | Patient clicks 'search' button |
-| Precondition | Patient has submitted keywords |
-| Postcondition| List of problems that contain the keywords are displayed on screen, and organized by distance from patient's location |
-|Basic Flow|1. System generates a list of problems that contain one or more of the specified keywords. <br>
-
-2.List is sorted by euclidean distance from the patient to the location where each problem was recorded. <br>
-
-3. System displays the list on screen. <br>
-
-4. System allows user to scroll through problem and view solutions to each one|
-|Alternative Flow| NO RESULTS
-1. The system cannot find any problems containing inputted keywords
-2. The system displays a messsage stating there were no results.|
-|Exception Flow | N/A |
-|Related Artifacts| N/A |
-
-| TYPE | DESCRIPTION|
-| ------------------ |-------------------------------------------------------|
-| ID | <a name="100101">**10.01.01**</a> |
+| ID | <a name="10.01.01">**10.01.01**</a> |
 | Name | Add Geo-location |
 | Participating Actors|Patient|
 |Goal | Allow the patient to add a geo-location to a record. |
 |Trigger | Patient clicks on the map button when adding a record. |
-| Precondition |Patient must be logged into their account.|
+| Precondition | Patient must be logged into their account.|
 | Postcondition| The selected geo-location is added to the record. |
-
-|Basic Flow| 1. Patient clicks the map button on the add record screen. The map dialogue opens. <br>
-
-2. The patient clicks a location on the map, and the location is shown as being selected. <br>
-
-3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>
-
-3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
-
+|Basic Flow| 1. Patient clicks the map button on the add record screen. The map dialogue opens. <br>2. The patient clicks a location on the map, and the location is shown as being selected. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="100201">**10.02.01**</a> |
+| ID | <a name="10.02.01">**10.02.01**</a> |
 | Name | View Geo-location |
 | Participating Actors|Patient or Care Provider|
 |Goal | Allow the user to view a record's geo-location. |
 |Trigger | User clicks on the map button when viewing a record. |
-| Precondition |User must be logged into their account.|
+| Precondition | User must be logged into their account.|
 | Postcondition| The geo-location associated with a record can be viewed. |
-|Basic Flow| 1. User clicks the map button on the view record screen. <br>
-
-2. The map dialogue opens. A marker is visible on the map at the record's associated geo-location. <br>
-
-3. The user clicks outside of the dialogue to close it. The user remains on the view record menu. |
-
-|Alternative Flow| NO GEO-LOCATIONS ARE ASSOCIATED WITH THE RECORD <br>
-
-1. The map button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
-
+|Basic Flow| 1. User clicks the map button on the view record screen. <br>2. The map dialogue opens. A marker is visible on the map at the record's associated geo-location. <br>3. The user clicks outside of the dialogue to close it. The user remains on the view record menu. |
+|Alternative Flow| NO GEO-LOCATIONS ARE ASSOCIATED WITH THE RECORD <br>1. The map button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="100301">**10.03.01**</a> |
+| ID | <a name="10.03.01">**10.03.01**</a> |
 | Name | View All Geo-locations Associated with a Patient's Records |
 | Participating Actors|Patient or Care Provider|
 |Goal | Allow the patient to see all of the geo-locations associated with their records. |
 |Trigger | User clicks on the map button when viewing the patient's profile. |
-| Precondition |Patient must be logged into their account.|
+| Precondition | Patient must be logged into their account.|
 | Postcondition| All of the geo-locations associated with the patient's records can be viewed. |
-|Basic Flow| 1. User clicks the map button on the view profile screen. <br>
-
-2. The map dialogue opens. A marker is shown in every geo-location associated with the patient's records. <br>
-
-3.The user clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
+|Basic Flow| 1. User clicks the map button on the view profile screen. <br>2. The map dialogue opens. A marker is shown in every geo-location associated with the patient's records. <br>3.The user clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 35: US 10.01.01](#10.01.01) |
@@ -542,72 +490,35 @@ Body-locations
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="110101">**11.01.01**</a> |
+| ID | <a name="11.01.01">**11.01.01**</a> |
 | Name | Add Body Photos |
 | Participating Actors|Patient|
 |Goal | Allow the patient to upload body photos. |
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
-|Basic Flow| 1. Patient logs in, or clicks the stick figure button when viewing their profile. The body photo addition dialogue appears. <br>
-
-2. The patient clicks on the + sign button. The add body photo prompt appears. <br>
-
-2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>
-
-2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. <br>
-
-2.2.1. The phone camera is opened. <br>
-
-2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. <br>
-
-3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu. |
-
-|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>
-1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>
-
-1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. <br>
-
-USER CANCELS THEIR CHANGES <br>
-3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu. |
-
-|Exception Flow| PHOTO IS TOO LARGE <br>
-2.2 The patient tries to add a body photo that is 65536 or more bytes in size. <br>
-
-2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
+|Basic Flow| 1. Patient logs in, or clicks the stick figure button when viewing their profile. The body photo addition dialogue appears. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu. |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu. |
+|Exception Flow| PHOTO IS TOO LARGE <br>2.2 The patient tries to add a body photo that is 65536 or more bytes in size. <br>2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="110201">**11.02.01**</a> |
+| ID | <a name="11.02.01">**11.02.01**</a> |
 | Name | Body Location References |
 | Participating Actors|Patient|
 |Goal | Allow a patient to associate a body location with a point location on a body photo. |
 |Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| The record is associated with a point location on a body photo. |
-|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>
-
-1.1 If a point location is already associated with the record, this location is initially selected. <br>
-
-2. The patient selects a point location on a body photo. <br>
-
-3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu. |
-|Alternative Flow| <br>
-
-USER CANCELS THEIR CHANGES <br>
-
-3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu. |
-|Exception Flow| USER DOES NOT SELECT A POINT LOCATION <br>
-
-3. Patient clicks on "OK". <br>
-
-3.1 The patient is notified that no point location has been set, and returns to step 3. |
+|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, this location is initially selected. <br>2. The patient selects a point location on a body photo. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu. |
+|Exception Flow| USER DOES NOT SELECT A POINT LOCATION <br>3. Patient clicks on "OK". <br>3.1 The patient is notified that no point location has been set, and returns to step 3. |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="110301">**11.03.01**</a> |
+| ID | <a name="11.03.01">**11.03.01**</a> |
 | Name | Max Body Photos|
 | Participating Actors|Patient|
 |Goal | The patient should be able to upload multiple body photos. |
@@ -615,18 +526,14 @@ USER CANCELS THEIR CHANGES <br>
 | Extends | [Use case 39: US 11.01.01](#11.01.01) |
 | Precondition |Patient must be logged into their account. Patient already has at least one body photo.|
 | Postcondition|The patient can have multiple body photos uploaded. |
-|Basic Flow| 1. The patient opens the body photo addition dialogue <br>
-
-2. The patient adds a body photo, using the regular process as described for US 11.01.01 <br>
-
-3. The new body photo is shown alongside the previously existing body photos in the add body photo dialogue |
-|Alternative Flow|N/A |
+|Basic Flow| 1. The patient opens the body photo addition dialogue <br>2. The patient adds a body photo, using the regular process as described for US 11.01.01 <br>3. The new body photo is shown alongside the previously existing body photos in the add body photo dialogue |
+|Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts|[Use case 12: US 03.01.01](#03.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
-| ID | <a name="110401">**11.04.01**</a> |
+| ID | <a name="11.04.01">**11.04.01**</a> |
 | Name | Point Location Indicator |
 | Participating Actors|Patient|
 |Goal | Allow a patient to see a point location on a body location picture as associated with a record's body location. |
@@ -634,13 +541,7 @@ USER CANCELS THEIR CHANGES <br>
 | Extends | [Use case 39: US 11.02.01](#11.02.01) |
 | Precondition |Patient must be logged into their account. |
 | Postcondition| The record's associated point location is visible on on a body photo. |
-|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>
-
-1.1 If a point location is already associated with the record, a red asterix is shown in this location. <br>
-
-2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. <br>
-
-3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu. |
+|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, a red asterix is shown in this location. <br>2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. <br>3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
