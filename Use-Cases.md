@@ -608,6 +608,30 @@ PHOTO IS TOO LARGE <br>
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 18: US 03.01.01](#030101) |
 
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="040101">**04.01.01**</a> |
+| Name | Search For Problems |
+| Participating Actors| Task Provider|
+|Goal | Display list of problems including keywords specified by the patient |
+|Trigger | Patient clicks 'search' button |
+| Precondition | Patient has entered keywords |
+| Postcondition| Problems are displayed on screen ordered by euclidiean distance from patient to location where problem was recorded |
+|Basic Flow|1. System searches for problems containing inputted keywords. <br>
+
+2.System computes euclidiean distance between patient and problem location and sorts list of problems by this distance, smallest to greatest. <br>
+
+3. System Displays list on screen <br>
+
+4. System allwos user to scroll through list and view solutions to each problem |
+|Alternative Flow| NO SEARCH RESULTS
+1. System searches for problems containing keywords, but cannot find any <br>
+2. System displays a message stating that no search results were found|
+|Exception Flow | N/A |
+|Related Artifacts| N/A |
+
+
+
 Photographs
 ==============
 
