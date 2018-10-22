@@ -15,7 +15,7 @@
 * [Use case 15: Related User Story: US 02.08.01](#02.08.01) Record Timestamp
 * [Use case 16: Related User Story: US 02.09.01](#02.09.01) Consistent Photo Helper
 * [Use case 17: Related User Story: US 02.10.01](#02.10.01) Slideshow Mode
-* [Use case 18: Related User Story: US 03.01.01](#03.01.01) Create Account
+* [Use case 18: Related User Story: US 03.01.01/03.01.02/3.01.03](#03.01.01) Create Account
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
 * [Use case 21: Related User Story: US 04.01.01/04.02.01/4.03.01](#04.01.01) Search For Problems
