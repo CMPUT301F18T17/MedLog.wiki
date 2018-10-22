@@ -203,7 +203,7 @@ The results are printed out on the screen, with the matching problems or records
 
 Patient Information View   | All Mapped Records View
 :-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerPatientInfoScreen.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-patientProfileScreen-Map.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerPatientInfoScreen.png" height="200" width="200"> | <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/mockupImages/medLog-providerPatientInfoScreen-Map.png" height="200" width="200">
 
 The screen for care providers to view their patients contact information, with additional functionality to view a map of all geographically located records that the patient has made. As well as a button to transport the provider to view a list of all of the patients problems.
 
