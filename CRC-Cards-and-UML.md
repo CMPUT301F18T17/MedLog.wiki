@@ -3,16 +3,17 @@
 | Patient | |
 | --- | --- |
 | Add Problem  | COLLABORATORS |
-| Retrieve Problems | |
-| Retrieve Contact Info | |
+| Retrieve Problems | Problems |
+| Retrieve Contact Info | Body Locations |
 | Search Problems | |
 
 | Care Provider| |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
+| Add Patients | Patients |
+| View Patients | Problems |
+| View Patient Problems | |
+| Comment on Patient Problems | |
 
 | Problems | |
 | --- | --- |
