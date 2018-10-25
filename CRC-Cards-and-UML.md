@@ -2,9 +2,10 @@
 
 | Patient | |
 | --- | --- |
-| Add Problem  | COLLABORATORS |
-| Retrieve Problems | Problems |
-| Retrieve Contact Info | Body Locations |
+RESPONSIBILITIES | COLLABORATORS |
+| Add Problem  | Problems |
+| Retrieve Problems | Body Locations |
+| Retrieve Contact Info |
 | Search Problems | |
 
 | Care Provider| |
