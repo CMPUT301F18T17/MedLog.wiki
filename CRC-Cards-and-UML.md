@@ -19,16 +19,18 @@ RESPONSIBILITIES | COLLABORATORS |
 | Problems | |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
+| Add Records | Records |
+| Add Comments | |
 | | |
 
 | Records | |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
+| Add Comments | Body Location |
+| Add Photos | |
+| Reference Body Location | |
+| Create and Store Timestamp | |
+| Slideshow | |
 
 | Body Location | |
 | --- | --- |
