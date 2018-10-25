@@ -2,76 +2,93 @@
 
 | Patient | |
 | --- | --- |
-RESPONSIBILITIES | COLLABORATORS |
-| Add Problem  | Problems |
-| Retrieve Problems | Body Locations |
-| Retrieve Contact Info |
-| Search Problems | |
+| RESPONSIBILITIES | COLLABORATORS |
+| Add Problem  | Problem |
+| Retrieve Problems | Body Location |
+| Retrieve Contact Info | Record |
+| Set Contact Information | Contact Info |
+| Retrieve Body Photos |
+| Set Body Photos |
+| Search Problems and Records | |
+
+| Contact Info | |
+| --- | --- |
+| RESPONSIBILITIES | COLLABORATORS |
+| Get Email | |
+| Get Phone Number | |
+| Set Email | |
+| Set Phone Number | |
 
 | Care Provider| |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| Add Patients | Patients |
-| View Patients | Problems |
-| View Patient Problems | |
-| Comment on Patient Problems | |
+| Add Patient | Patient |
+| View Patients | Problem |
+| View Patient Problems | Record |
+| Add Comment Record | |
+| Search Patient Problems and Records | |
 
-| Problems | |
+| Problem | |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| Add Records | Records |
-| Add Comments | |
-| | |
-
-| Records | |
-| --- | --- |
-| RESPONSIBILITIES | COLLABORATORS |
-| Add Comments | Body Location |
-| Add Photos | |
-| Reference Body Location | |
-| Create and Store Timestamp | |
-| Slideshow | |
-
-| Body Location | |
-| --- | --- |
-| RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
-
-| Map Location | |
-| --- | --- |
-| RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
-
-| Title and Comment | |
-| --- | --- |
-| RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
-
-| Record Photos | |
-| --- | --- |
-| RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
+| Get Title | Record |
+| Get Date  | Date   |
+| Get Description |  |
+| Retrieve Records | |
+| Add Record | |
 
 | Date | |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
+| Get Date | |
+| Set Date | |
+
+| Record | |
+| --- | --- |
+| RESPONSIBILITIES | COLLABORATORS |
+| Get Timestamp | Timestamp |
+| Get Title and Comment | Title and Comment |
+| Get Map Location | Map Location |
+| Get Body Location | Body Location |
+| Get Photos | Photo |
+| Add Title and Comment | |
+| Add Map Location | |
+| Add Body Location | |
+| Add Photo | |
+
+| Body Location | |
+| --- | --- |
+| RESPONSIBILITIES | COLLABORATORS |
+| Get Related Body Photo | Body Photo |
+| Get Location | |
+| Set Related Body Photo | |
+| Set Location | |
+
+| Map Location | |
+| --- | --- |
+| RESPONSIBILITIES | COLLABORATORS |
+| Get Map Location | |
+| Set Map Location | |
+
+| Title and Comment | |
+| --- | --- |
+| RESPONSIBILITIES | COLLABORATORS |
+| Get Title | |
+| Get Comment | |
+| Set Title | |
+| Set Comment | |
+
+| Photo | |
+| --- | --- |
+| RESPONSIBILITIES | COLLABORATORS |
+| Get Photo Data | |
+| Set Photo | |
+| Take Photo | | 
 
 | Timestamp | |
 | --- | --- |
 | RESPONSIBILITIES | COLLABORATORS |
-| | |
-| | |
-| | |
+| Get Timestamp | |
+| Set Timestamp | |
 
 
