@@ -57,7 +57,7 @@ Task Basics
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="01.01.02">**01.01.02**</a> |
 | Name | Problem Max Title Length|
-| Participating Actors|Problem Recorder, Patient|
+| Participating Actors|Patient|
 |Goal | The Problems title should no larger than 30 characters long. |
 |Trigger | Patient submits title text. |
 | Precondition |Patient has account and is editing or creating a Problem.|
@@ -71,7 +71,7 @@ Task Basics
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="01.01.03">**01.01.03**</a> |
 | Name | Problem Max Description Length|
-| Participating Actors|Problem Recorder, Patient|
+| Participating Actors|Patient|
 |Goal | The Problem description should be no larger than 300 characters long. |
 |Trigger | Patient submits description text. |
 | Precondition |Patient has account and is editing or creating a Problem.|
@@ -85,7 +85,7 @@ Task Basics
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="01.02.01">**01.02.01**</a> |
 | Name | List Problem |
-| Participating Actors|Problem Viewer, Patient|
+| Participating Actors|Patient|
 |Goal | View all recorded problems with their titles, dates and number of records. |
 |Trigger | Patient signs onto account and is on the home screen. |
 | Precondition |Patient is signed into their account and is on the Main Menu.|
@@ -99,7 +99,7 @@ Task Basics
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="01.03.01">**01.03.01**</a> |
 | Name | Edit Problem |
-| Participating Actors|Problem Updater, Patient|
+| Participating Actors|Patient|
 |Goal | Update a problems information with the new information provided. |
 |Trigger | Patient clicks on edit (title/date/description) in the top right menu of a Problem when viewing in detail. |
 | Precondition |Patient is currently viewing a list of their problems. |
@@ -113,7 +113,7 @@ Task Basics
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="01.04.01">**01.04.01**</a> |
 | Name | Delete Problem|
-| Participating Actors|Problem Updater, Patient|
+| Participating Actors|Patient|
 |Goal | Delete a Problem the user wants us to remove. |
 |Trigger | Patient clicks delete in the top right menu of a Problem when viewing in detail. |
 | Precondition |Patient is currently viewing a list of their problems.|
@@ -127,7 +127,7 @@ Task Basics
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="01.05.01">**01.05.01**</a> |
 | Name | Add Records to Problems |
-| Participating Actors|Problem Updater, Patient|
+| Participating Actors|Patient|
 |Goal | Allow the patient to provide photos, a location, and a comment to their problem. |
 |Trigger | Patient clicks "Add Record" button after opening a Problem. |
 | Precondition |Patient has picked a Problem to have information added to it.|
@@ -144,7 +144,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.01.01">**02.01.01**</a> |
 | Name | View Records for Problem |
-| Participating Actors|Problem Viewer, Patient, Care Provider|
+| Participating Actors|Patient, Care Provider|
 |Goal | Allow the patient or care provider to view all records they submitted for a given problem. |
 |Trigger | User clicks "View Records" button after opening a Problem. |
 | Precondition | User has picked one a Problem to view information on and has permission to access the information. |
@@ -158,7 +158,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.02.01">**02.02.01**</a> |
 | Name |Add Records to Problems |
-| Participating Actors|Record Recorder, Problem Updater, Patient|
+| Participating Actors|Patient|
 |Goal | Allow the patient to add records of their condition to the problem. |
 |Trigger | Patient clicks "Add Record" after opening a Problem. |
 | Extends | [Use case 7: US 01.05.01](#01.05.01) |
@@ -173,7 +173,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.03.01">**02.03.01**</a> |
 | Name | Record Geo-location |
-| Participating Actors|Record Recorder, Patient|
+| Participating Actors|Patient|
 |Goal | Allows the patient to provide a location of where the record was taken. |
 |Trigger | Patient selects geo-location from the list of record types they can choose. |
 | Precondition |Patient has account and has a record currently being modified.|
@@ -187,7 +187,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.04.01">**02.04.01**</a> |
 | Name | Record Body Location |
-| Participating Actors|Record Recorder, Patient|
+| Participating Actors|Patient|
 |Goal | Allows the patient to provide a location on their body of where the Problem is. |
 |Trigger | Patient is on the add record screen and clicks to set body location. |
 | Precondition |Patient has account and has a record currently being modified.|
@@ -201,7 +201,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.05.01">**02.05.01**</a> |
 | Name | Add Title and Comment to Record|
-| Participating Actors| Record Recorder, Patient|
+| Participating Actors| Patient|
 |Goal | Allows the patient to provide a title and a comment to one of their records. |
 |Trigger | Patient clicks on title and comment image in the "Add Record" window. |
 | Precondition | Patient is currently in the process of adding a record.|
@@ -215,7 +215,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.06.01">**02.06.01**</a> |
 | Name | Add Photo to Record |
-| Participating Actors| Record Recorder, Patient|
+| Participating Actors| Patient|
 |Goal | Allows the patient to provide a photo to one of their records. |
 |Trigger | Patient clicks on Photo image in the "Add Record" window. |
 | Precondition | Patient is currently in the process of adding a record and Patient provided camera permissions.|
@@ -229,7 +229,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.07.01">**02.07.01**</a> |
 | Name | Add Care Provider Comment Record to Problem |
-| Participating Actors| Record Recorder, Care Provider|
+| Participating Actors| Care Provider|
 |Goal | Allows a Care Provider to provide a comment to a Patients record. |
 |Trigger | Care Provider clicks "Add Comment Record" |
 | Precondition | Care Provider has permission for a Problem and is currently looking at it iun the detailed view.|
@@ -243,7 +243,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.08.01">**02.08.01**</a> |
 | Name | Record Timestamp |
-| Participating Actors| Record Recorder, Patient|
+| Participating Actors| Patient|
 |Goal | Record the timestamp of when the record was created. |
 |Trigger | Patient clicks ok after creating a new record. |
 | Precondition | Patient has filled out a valid record and clicked "save" to add it to a Problem.|
@@ -257,7 +257,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.09.01">**02.09.01**</a> |
 | Name | Consistent Photo Helper |
-| Participating Actors| Record Recorder, Patient|
+| Participating Actors| Patient|
 |Goal | Help the Patient take consistent photos of the same location. |
 |Trigger | Patient is taking photos of the same Problem location. |
 | Precondition | Patient has taken a photo of the location before. System has been granted camera permissions. |
@@ -271,7 +271,7 @@ Record Details
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="02.10.01">**02.10.01**</a> |
 | Name | Slideshow Mode |
-| Participating Actors| Patient/Care Provider, Problem Viewer, Slideshow Manager|
+| Participating Actors| Patient/Care Provider, Problem Viewer|
 |Goal | Display a slideshow of all photos taken for a given record. |
 |Trigger | User clicks on view attacked photos on a record. |
 | Precondition | Record has photos associated with it and the User has permission to view Problem. |
