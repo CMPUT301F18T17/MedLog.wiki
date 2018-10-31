@@ -45,11 +45,11 @@ Task Basics
 | Name | Record Problem |
 | Participating Actors|Problem Recorder, Patient|
 |Goal | Record a problem with a title, the date the problem started, and a brief description. |
-|Trigger | Patient clicks the "Add Problem" button. |
+|Trigger | Patient selects the "Add Problem" button. |
 | Precondition |Patient has an account, is logged into the home screen, and wants to record a problem.|
 | Postcondition|A submission task is created with status "awaiting" in preparation to send the new data. |
-|Basic Flow| 1. User taps "Add Problem" <br>2. System displays Add Problem menu. <br>3. User enters date, title and description. <br>3.1 User clicks save problem. <br>4. System prompts the user to either view the new problem, add another, or return to the main menu. |
-|Alternative Flow|3. User clicks cancel and cancels the recording.|
+|Basic Flow| 1. User taps "Add Problem" <br>2. System displays Add Problem menu. <br>3. User enters date, title and description. <br>3.1 User selects save problem. <br>4. System prompts the user to either view the new problem, add another, or return to the main menu. |
+|Alternative Flow|3. User selects cancel and cancels the recording.|
 |Exception Flow| 2. User enters invalid information <br>2.1 System displays message stating the invalid information and discards the invalid input.<br>|
 |Related Artifacts| [Use case 2: US 01.01.02](#01.01.02), [Use case 3: US 01.01.03](#01.01.03) |
 
@@ -101,10 +101,10 @@ Task Basics
 | Name | Edit Problem |
 | Participating Actors|Patient|
 |Goal | Update a problems information with the new information provided. |
-|Trigger | Patient clicks on edit (title/date/description) in the top right menu of a Problem when viewing in detail. |
+|Trigger | Patient selects on edit (title/date/description) in the top right menu of a Problem when viewing in detail. |
 | Precondition |Patient is currently viewing a list of their problems. |
 | Postcondition|An "update problem" task is sent with status "awaiting". |
-|Basic Flow| 1. Patient selects problem. <br>2. System displays problem in a more descriptive view. <br>3. Patient opens menu and clicks on the information they want to edit. <br>5. System displays window to edit information. <br>6. Patient enters new information and clicks submit. <br>7. System saves new information.|
+|Basic Flow| 1. Patient selects problem. <br>2. System displays problem in a more descriptive view. <br>3. Patient opens menu and selects on the information they want to edit. <br>5. System displays window to edit information. <br>6. Patient enters new information and selects submit. <br>7. System saves new information.|
 |Alternative Flow|6. The data does not change. <br>6.1 Say the data was updated but do not send a signal to <br>update the server.|
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 4: US 01.02.01](#01.02.01) |
@@ -115,10 +115,10 @@ Task Basics
 | Name | Delete Problem|
 | Participating Actors|Patient|
 |Goal | Delete a Problem the user wants us to remove. |
-|Trigger | Patient clicks delete in the top right menu of a Problem when viewing in detail. |
+|Trigger | Patient selects delete in the top right menu of a Problem when viewing in detail. |
 | Precondition |Patient is currently viewing a list of their problems.|
 | Postcondition|A delete task is created with status "awaiting" and the Patient is moved back to a list of their Problems. |
-|Basic Flow| 1. Patient selects a Problem they wish to delete. <br>2. System displays the Problem in greater detail. <br>3. Patient clicks the delete button. <br>4. The system prompts the Patient to confirm their choice. <br>5. The user confirms. <br>6. The system moves them back a window and removes the Problem. |
+|Basic Flow| 1. Patient selects a Problem they wish to delete. <br>2. System displays the Problem in greater detail. <br>3. Patient selects the delete button. <br>4. The system prompts the Patient to confirm their choice. <br>5. The user confirms. <br>6. The system moves them back a window and removes the Problem. |
 |Alternative Flow|5. The user does not confirm. <br>5.1 The system closes the prompt and leaves the Patient on the current window. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 4: US 01.02.01](#01.02.01) |
@@ -129,11 +129,11 @@ Task Basics
 | Name | Add Records to Problems |
 | Participating Actors|Patient|
 |Goal | Allow the patient to provide photos, a location, and a comment to their problem. |
-|Trigger | Patient clicks "Add Record" button after opening a Problem. |
+|Trigger | Patient selects "Add Record" button after opening a Problem. |
 | Precondition |Patient has picked a Problem to have information added to it.|
 | Postcondition|An "update data" task is created with status "awaiting". |
-|Basic Flow| 1. Patient selects "Add Record". <br>2. System displays choices of records the user may choose. <br>3. Patient picks the record type they wish to add. <br>4. System displays an input menu for that record type. <br>5. Patient enters the record information and clicks save. <br>6. System saves the newly added Record. |
-|Alternative Flow| 5. Patient does not click save and instead hits back. <br>5.1 System ignores added information and returns Patient to their viewed Problem. |
+|Basic Flow| 1. Patient selects "Add Record". <br>2. System displays choices of records the user may choose. <br>3. Patient picks the record type they wish to add. <br>4. System displays an input menu for that record type. <br>5. Patient enters the record information and selects save. <br>6. System saves the newly added Record. |
+|Alternative Flow| 5. Patient does not select save and instead hits back. <br>5.1 System ignores added information and returns Patient to their viewed Problem. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 1: US 01.01.01](#01.01.01)|
 
@@ -146,10 +146,10 @@ Record Details
 | Name | View Records for Problem |
 | Participating Actors|Patient, Care Provider|
 |Goal | Allow the patient or care provider to view all records they submitted for a given problem. |
-|Trigger | User clicks "View Records" button after opening a Problem. |
+|Trigger | User selects "View Records" button after opening a Problem. |
 | Precondition | User has picked one a Problem to view information on and has permission to access the information. |
 | Postcondition| The User is able to view all records for the selected Problem. |
-|Basic Flow| 1. User clicks "View Records". <br>2. System displays a list of the records with their respective identifier. |
+|Basic Flow| 1. User selects "View Records". <br>2. System displays a list of the records with their respective identifier. |
 |Alternative Flow| N/A |
 |Exception Flow| 2. There are no records to show the Patient. <br>2.1 In the space provided display "No Records for this Problem". |
 |Related Artifacts| N/A |
@@ -160,12 +160,12 @@ Record Details
 | Name |Add Records to Problems |
 | Participating Actors|Patient|
 |Goal | Allow the patient to add records of their condition to the problem. |
-|Trigger | Patient clicks "Add Record" after opening a Problem. |
+|Trigger | Patient selects "Add Record" after opening a Problem. |
 | Extends | [Use case 7: US 01.05.01](#01.05.01) |
 | Precondition |Patient has picked a Problem to to add a record to and is on the detailed view of the Problem.|
 | Postcondition|An update task with status "awaiting" is sent to notify the server of the new record. |
-|Basic Flow| 1. Patient selects "Add Record". <br>2. System displays choices of records the user may choose. <br>3. Patient picks the record type they wish to add. <br>4. System displays an input menu for that record type. <br>5. Patient enters the record information and clicks save. <br>6. System saves the newly added Record. |
-|Alternative Flow| 5. Patient does not click save and instead hits back. <br>5.1 System ignores added information and returns Patient to their viewed Problem. |
+|Basic Flow| 1. Patient selects "Add Record". <br>2. System displays choices of records the user may choose. <br>3. Patient picks the record type they wish to add. <br>4. System displays an input menu for that record type. <br>5. Patient enters the record information and selects save. <br>6. System saves the newly added Record. |
+|Alternative Flow| 5. Patient does not select save and instead hits back. <br>5.1 System ignores added information and returns Patient to their viewed Problem. |
 |Exception Flow| N/A |
 |Related Artifacts| N/A |
 
@@ -178,8 +178,8 @@ Record Details
 |Trigger | Patient selects geo-location from the list of record types they can choose. |
 | Precondition |Patient has account and has a record currently being modified.|
 | Postcondition| The record contains a location the Patient provided. An update task is created, and the user is return to the add record subtype menu. |
-|Basic Flow| 1. Patient selects geo-location. <br>2. System displays a map. <br>3. Patient selects the location they would like to record<br>4. System drops pin on location to show selected location. <br>5. User clicks ok. <br>6. System updates location on record and adds it to the Problem. |
-|Alternative Flow| 5. Patient clicks cancel. <br>5.1 System returns Patient back to the record subtype menu with nothing recorded. |
+|Basic Flow| 1. Patient selects geo-location. <br>2. System displays a map. <br>3. Patient selects the location they would like to record<br>4. System drops pin on location to show selected location. <br>5. User selects ok. <br>6. System updates location on record and adds it to the Problem. |
+|Alternative Flow| 5. Patient selects cancel. <br>5.1 System returns Patient back to the record subtype menu with nothing recorded. |
 |Exception Flow| 3. Patient does not select a location. <br>3.1 System prompts user to input a valid location.|
 |Related Artifacts| [Use case 7: US 01.05.01](#01.05.01) |
 
@@ -189,12 +189,12 @@ Record Details
 | Name | Record Body Location |
 | Participating Actors|Patient|
 |Goal | Allows the patient to provide a location on their body of where the Problem is. |
-|Trigger | Patient is on the add record screen and clicks to set body location. |
+|Trigger | Patient is on the add record screen and selects to set body location. |
 | Precondition |Patient has account and has a record currently being modified.|
 | Postcondition| The record contains a body location the Patient provided. |
-|Basic Flow| 1. Patient clicks set body location. <br>2. System displays a cut out of a person. <br>3. Patient taps on the body location where they have the problem. <br>4. System circles the choice to show Patient. <br>5. Patient clicks ok to save. |
-|Alternative Flow| 5. Patient clicks cancel. <br>5.1 System does not record the location and returns user to previous menu. |
-|Exception Flow| 3. Patient clicks on a location not on the body. <br>3.1 A prompt telling the patient to select a proper location is displayed. |
+|Basic Flow| 1. Patient selects set body location. <br>2. System displays a cut out of a person. <br>3. Patient taps on the body location where they have the problem. <br>4. System circles the choice to show Patient. <br>5. Patient selects ok to save. |
+|Alternative Flow| 5. Patient selects cancel. <br>5.1 System does not record the location and returns user to previous menu. |
+|Exception Flow| 3. Patient selects on a location not on the body. <br>3.1 A prompt telling the patient to select a proper location is displayed. |
 |Related Artifacts| N/A |
 
 | TYPE | DESCRIPTION|
@@ -203,11 +203,11 @@ Record Details
 | Name | Add Title and Comment to Record|
 | Participating Actors| Patient|
 |Goal | Allows the patient to provide a title and a comment to one of their records. |
-|Trigger | Patient clicks on title and comment image in the "Add Record" window. |
+|Trigger | Patient selects on title and comment image in the "Add Record" window. |
 | Precondition | Patient is currently in the process of adding a record.|
 | Postcondition| The record contains a title and comment. |
-|Basic Flow| 1. Patient clicks add title and comment. <br>2. System displays an edit dialogue. <br>4. Patient enters a title and description. <br>5. System displays the text they entered. <br>6. Patient clicks ok. <br>7. System submits the title and comment for the current record and returns the Patient to the previous menu. |
-|Alternative Flow| 6. Patient clicks on cancel. <br>6.1 the information entered is discarded and the Patient is returned to the previous menu. |
+|Basic Flow| 1. Patient selects add title and comment. <br>2. System displays an edit dialogue. <br>4. Patient enters a title and description. <br>5. System displays the text they entered. <br>6. Patient selects ok. <br>7. System submits the title and comment for the current record and returns the Patient to the previous menu. |
+|Alternative Flow| 6. Patient selects on cancel. <br>6.1 the information entered is discarded and the Patient is returned to the previous menu. |
 |Exception Flow | 4. Patient leaves a box empty or it consists of spaces. <br>4.1 System prompts Patient to enter a valid title and description, disables ok button until its valid.|
 |Related Artifacts| N/A |
 
@@ -217,11 +217,11 @@ Record Details
 | Name | Add Photo to Record |
 | Participating Actors| Patient|
 |Goal | Allows the patient to provide a photo to one of their records. |
-|Trigger | Patient clicks on Photo image in the "Add Record" window. |
+|Trigger | Patient selects on Photo image in the "Add Record" window. |
 | Precondition | Patient is currently in the process of adding a record and Patient provided camera permissions.|
 | Postcondition| The record contains a photo. |
-|Basic Flow| 1. Patient clicks add photo. <br>2. System displays a multi-image upload view. <br>4. Patient clicks "+" to add a photo. <br>5. System opens camera. <br>6. Patient takes a photo. <br>7. System adds photo to the multi-viewer. <br>8. Patient clicks on ok. <br>9. System submits the photos for the current record and returns the Patient to the preivous menu. |
-|Alternative Flow| 8. Patient clicks on cancel. <br>8.1 the photos are removed Patient is returned to the previous menu. <br>8. Patient clicks on "+" again. <br>8.1 Goto step 5. |
+|Basic Flow| 1. Patient selects add photo. <br>2. System displays a multi-image upload view. <br>4. Patient selects "+" to add a photo. <br>5. System opens camera. <br>6. Patient takes a photo. <br>7. System adds photo to the multi-viewer. <br>8. Patient selects on ok. <br>9. System submits the photos for the current record and returns the Patient to the preivous menu. |
+|Alternative Flow| 8. Patient selects on cancel. <br>8.1 the photos are removed Patient is returned to the previous menu. <br>8. Patient selects on "+" again. <br>8.1 Goto step 5. |
 |Exception Flow | 5. Patient did not provide camera permissions. <br>5.1 System displays that it cannot take photos without the permission and requests the Patient for it. <br>5.2 if the Patient ignores it, return to the previous menu. <br>8. Patient did not take any photos. <br>8.1 System returns to the previous menu and ignores photo.|
 |Related Artifacts| N/A |
 
@@ -231,11 +231,11 @@ Record Details
 | Name | Add Care Provider Comment Record to Problem |
 | Participating Actors| Care Provider|
 |Goal | Allows a Care Provider to provide a comment to a Patients record. |
-|Trigger | Care Provider clicks "Add Comment Record" |
+|Trigger | Care Provider selects "Add Comment Record" |
 | Precondition | Care Provider has permission for a Problem and is currently looking at it iun the detailed view.|
 | Postcondition| The Problem has a comment record added to it. An update task is created with status "awaiting". |
-|Basic Flow| 1. Care Provider clicks "Add Comment Record" <br>2. System displays a comment record creator. <br>3. Care Provider enters title and comment. <br>4. System displays entered text in the boxes. <br>5. Care Provider clicks ok. <br>6. System creates a record for only the comment and then updates the Problem. |
-|Alternative Flow| 5. Care Provider clicks on cancel. <br>5.1 The input is discarded and the Care Provider is returned to the Problem detailed view. |
+|Basic Flow| 1. Care Provider selects "Add Comment Record" <br>2. System displays a comment record creator. <br>3. Care Provider enters title and comment. <br>4. System displays entered text in the boxes. <br>5. Care Provider selects ok. <br>6. System creates a record for only the comment and then updates the Problem. |
+|Alternative Flow| 5. Care Provider selects on cancel. <br>5.1 The input is discarded and the Care Provider is returned to the Problem detailed view. |
 |Exception Flow | 3. Care Provider leaves fields empty. <br>3.1 System prompts Care Provider to enter a valid title and comment. Disables ok button until its valid. |
 |Related Artifacts| [Use case 12: US 02.05.01](#02.05.01) |
 
@@ -245,10 +245,10 @@ Record Details
 | Name | Record Timestamp |
 | Participating Actors| Patient|
 |Goal | Record the timestamp of when the record was created. |
-|Trigger | Patient clicks ok after creating a new record. |
-| Precondition | Patient has filled out a valid record and clicked "save" to add it to a Problem.|
+|Trigger | Patient selects ok after creating a new record. |
+| Precondition | Patient has filled out a valid record and selected "save" to add it to a Problem.|
 | Postcondition| The record will contain a timestamp of when it was created. |
-|Basic Flow| 1. Patient clicks save. <br>2. System records the date and time and adds it to the currently being added record.       |
+|Basic Flow| 1. Patient selects save. <br>2. System records the date and time and adds it to the currently being added record.       |
 |Alternative Flow| N/A |
 |Exception Flow | N/A |
 |Related Artifacts| N/A |
@@ -273,10 +273,10 @@ Record Details
 | Name | Slideshow Mode |
 | Participating Actors| Patient/Care Provider, Problem Viewer|
 |Goal | Display a slideshow of all photos taken for a given record. |
-|Trigger | User clicks on view attacked photos on a record. |
+|Trigger | User selects on view attacked photos on a record. |
 | Precondition | Record has photos associated with it and the User has permission to view Problem. |
 | Postcondition| The Problems photos will be displayed in a slideshow to demonstrate to the Care Provider the changes. |
-|Basic Flow| 1. User selects record. <br>2. System displays record in detail. <br>3. User clicks on the slideshow button. <br>4. System displays all photos to record with options to go to the next photo or back to a previous one. |
+|Basic Flow| 1. User selects record. <br>2. System displays record in detail. <br>3. User selects on the slideshow button. <br>4. System displays all photos to record with options to go to the next photo or back to a previous one. |
 |Alternative Flow| N/A |
 |Exception Flow | 4. There are no photos associated with the record. <br>4.1 System tells user there are no photos associated with the record and returns user to previous screen. |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
@@ -290,11 +290,11 @@ User Profile
 | Name | Create Patient Account |
 | Participating Actors|User(s)|
 |Goal | Allows the patient to create a user profile with their email address of choice and phone numbers (home, mobile etc) |
-|Trigger | Patient clicks the 'create account' button. |
+|Trigger | Patient selects the 'create account' button. |
 | Precondition |Patient must provide their name, a username, password, and their contact info.|
 | Postcondition| An account with the patient's unique username and contact info is made. |
-|Basic Flow| 1. Patient clicks the 'sign up' button, and are brought to the 'sign up' menu. <br>2. Patient gives their name, username, password, confirm password, and contact info to the required fields. <br>2.1. An optional field prompts the patient to select a profile picture. <br>2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo. <br>2.3 Patient is brought back to the 'sign up' menu where the selected photo has been added to the field. <br>3. Patient clicks the 'create account' button. <br>4. System sends a message to the patient notifying them that their account has been created. <br>5. Patient is brought back to the main menu, where they are logged in to their newly created account. |
-|Alternative Flow| USER DOES NOT SELECT A PHOTO <br>2. Patient gives their name, username, password, confirm password, and contact info to the required fields, but no photo is selected for the optional field. <br>3. Patient clicks the 'create account' button. <br>4. System sends a message to the patient notifying them that their account has been created. <br>5. Patient is brought back to the main menu, where they are logged in to their newly created account. <br>USER CANCELS <br>2. At some point while filling in the required fields, the patient decides not to create a new profile. <br>3. User clicks the 'cancel' button. <br>4. Patient is brought back to the 'login' menu. |
+|Basic Flow| 1. Patient selects the 'sign up' button, and are brought to the 'sign up' menu. <br>2. Patient gives their name, username, password, confirm password, and contact info to the required fields. <br>2.1. An optional field prompts the patient to select a profile picture. <br>2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo. <br>2.3 Patient is brought back to the 'sign up' menu where the selected photo has been added to the field. <br>3. Patient selects the 'create account' button. <br>4. System sends a message to the patient notifying them that their account has been created. <br>5. Patient is brought back to the main menu, where they are logged in to their newly created account. |
+|Alternative Flow| USER DOES NOT SELECT A PHOTO <br>2. Patient gives their name, username, password, confirm password, and contact info to the required fields, but no photo is selected for the optional field. <br>3. Patient selects the 'create account' button. <br>4. System sends a message to the patient notifying them that their account has been created. <br>5. Patient is brought back to the main menu, where they are logged in to their newly created account. <br>USER CANCELS <br>2. At some point while filling in the required fields, the patient decides not to create a new profile. <br>3. User selects the 'cancel' button. <br>4. Patient is brought back to the 'login' menu. |
 |Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY <br>3. Patient selects 'create account button' <br>3.1 Patient is notified about required fields that are not filled in or in the wrong format <br>3.2 Patient fills out required fields again and returns to step 3. <br>USERNAME IS ALREADY TAKEN <br>3. User selects 'create account button' <br>3.1 Patient is notified that their chosen username already exists, and must enter a different one. <br>3.2 Patient enters a different username and returns to step 3. <br>PHOTO IS TOO LARGE <br>2. Patient gives their name, username, password, confirm password, and contact info to the required fields. <br>2.1. An optional field prompts the patient to select a profile picture. <br>2.2 Patient is brought to a new menu where a photo can be selected. Patient is chooses a photo that is larger than 65536 bytes. <br>2.3 Patient is brought back to the 'sign up' menu where a message is given stating that their chosen photo was too large and must try again. <br>2.4 User is given the option to choose another photo, and is returned to step 2. |
 |Related Artifacts| N/A |
 
@@ -304,12 +304,12 @@ User Profile
 | Name | Edit account Details |
 | Participating Actors|User(s)|
 |Goal | Allow the patient to update their contact information and profile picture |
-|Trigger | Patient clicks the 'edit account details' button. |
+|Trigger | Patient selects the 'edit account details' button. |
 | Precondition |Patient must be logged into their account|
 | Postcondition| Patient's contact info is updated upon returning to the main menu |
-|Basic Flow| 1. Patient clicks the 'my account button' and is brought to a menu displaying the patient's account information. <br>2. The patient clicks the 'edit account details' button <br>3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. <br>4. The patient updates their contact info by making changes to the field. <br>5. The patient changes their profile picture. <br>6. The patient clicks the 'save changes' button. <br>7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. |
-|Alternative Flow| USER DOES NOT UPDATE THEIR PROFILE PICTURE <br>4. The patient updates their contact info by making changes to the field. <br>6. The patient clicks the 'save changes' button. <br>7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. <br>USER DOES NOT CHANGE THEIR CONTACT INFO <br>5. The patient changes their profile picture. <br>6. The patient clicks the 'save changes' button. <br>7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. THE USER CANCELS THEIR CHANGES <br>3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. <br>3.1 The patient changes their contact info. <br>3.2 The patient updates their profile picture. <br>4. The patient clicks the 'cancel changes' button <br>5. The changes the user made are not saved in the account, and the old information is displayed on screen. The patient cannot edit this information until they click the 'edit account details' button |
-|Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY <br>6. Patient clicks the 'save changes' button<br>6.1 Patient is notified about required fields that are not filled in or in the wrong format <br>6.2 Patient fills out required fields again and returns to step 5. <br>PHOTO IS TOO LARGE <br>5. The patient changes their profile picture to a picture that is larger than 65536 bytes. <br>5.1. The patient is brought back to the 'edit account details' menu where a message is given stating that their chosen photo was too large and must try again. <br>5.2 Patient is given the option to select a new photo, and is returned to step 5 of basic flow |
+|Basic Flow| 1. Patient selects the 'my account button' and is brought to a menu displaying the patient's account information. <br>2. The patient selects the 'edit account details' button <br>3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. <br>4. The patient updates their contact info by making changes to the field. <br>5. The patient changes their profile picture. <br>6. The patient selects the 'save changes' button. <br>7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. |
+|Alternative Flow| USER DOES NOT UPDATE THEIR PROFILE PICTURE <br>4. The patient updates their contact info by making changes to the field. <br>6. The patient selects the 'save changes' button. <br>7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. <br>USER DOES NOT CHANGE THEIR CONTACT INFO <br>5. The patient changes their profile picture. <br>6. The patient selects the 'save changes' button. <br>7. The user's new information is recorded, and message is given stating that the user's changes have been saved, The patient remains on the account menu. THE USER CANCELS THEIR CHANGES <br>3. The patient's contact info will now be available to edit in their respective fields, and the patient's will now be able to select a different profile picture. <br>3.1 The patient changes their contact info. <br>3.2 The patient updates their profile picture. <br>4. The patient selects the 'cancel changes' button <br>5. The changes the user made are not saved in the account, and the old information is displayed on screen. The patient cannot edit this information until they select the 'edit account details' button |
+|Exception Flow| REQUIRED FIELDS ARE NOT FILLED IN PROPERLY <br>6. Patient selects the 'save changes' button<br>6.1 Patient is notified about required fields that are not filled in or in the wrong format <br>6.2 Patient fills out required fields again and returns to step 5. <br>PHOTO IS TOO LARGE <br>5. The patient changes their profile picture to a picture that is larger than 65536 bytes. <br>5.1. The patient is brought back to the 'edit account details' menu where a message is given stating that their chosen photo was too large and must try again. <br>5.2 Patient is given the option to select a new photo, and is returned to step 5 of basic flow |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
 
 | TYPE | DESCRIPTION|
@@ -318,10 +318,10 @@ User Profile
 | Name | Display Contact Info Of Username |
 | Participating Actors| User|
 |Goal | Display the contact info of account with selected username |
-|Trigger | Patient clicks another patient's username |
+|Trigger | Patient selects another patient's username |
 | Precondition | Another patient's username is displayed to the patient |
 | Postcondition| Contact info of the selcted patient is displayed on screen |
-|Basic Flow|1. Patient clicks on another patient's username. <br>2.Patient is brought to a new menu where the selected patient's username, profile picture, and contact info are displayed. <br>3. The user clicks the 'back' button and is returned to the main menu. |
+|Basic Flow|1. Patient selects on another patient's username. <br>2.Patient is brought to a new menu where the selected patient's username, profile picture, and contact info are displayed. <br>3. The user selects the 'back' button and is returned to the main menu. |
 |Alternative Flow| N/A |
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 18: US 03.01.01](#03.01.01) |
@@ -335,7 +335,7 @@ Searching
 | Name | Search For Problems |
 | Participating Actors| Patient|
 |Goal | Display list of problems including keywords/geo-location/body region specified by the patient |
-|Trigger | Patient clicks 'search' button |
+|Trigger | Patient selects 'search' button |
 | Precondition | Patient has entered keywords/geo-location/body region |
 | Postcondition| Problems are displayed on screen, if they contain keywords, are close to geo-location, or within body region |
 |Basic Flow|1. System searches for problems containing inputted keywords, close to geo-location, or close to body region. <br>2. System Displays list on screen <br>3. System allows user to scroll through list and view solutions to each problem|
@@ -352,11 +352,11 @@ Patient Assigned
 | Name | List Current Patients|
 | Participating Actors| Care Provider|
 |Goal | Display list of patients care provider cares for |
-|Trigger | Care provider clicks 'list patients' button|
+|Trigger | Care provider selects 'list patients' button|
 | Precondition | Care provider has at least one patient |
 | Postcondition| List of patients is displayed on screen |
-|Basic Flow|1. Care provider clicks on the 'list patients' button. <br>2. Care provider is brought to a new menu where a list of current patients. <br>3. The care provider clicks the 'back' button and is returned to the main menu. |
-|Alternative Flow| CARE PROVIDER HAS NO PATIENTS <br>1. Care provider clicks on the 'list patients' button. <br>2. System displays a message stating that the care provider has no patients. The care provider remains on the main menu. |
+|Basic Flow|1. Care provider selects on the 'list patients' button. <br>2. Care provider is brought to a new menu where a list of current patients. <br>3. The care provider selects the 'back' button and is returned to the main menu. |
+|Alternative Flow| CARE PROVIDER HAS NO PATIENTS <br>1. Care provider selects on the 'list patients' button. <br>2. System displays a message stating that the care provider has no patients. The care provider remains on the main menu. |
 |Exception Flow | N/A |
 |Related Artifacts| N/A |
 
@@ -369,10 +369,10 @@ Care Provider
 | Name |Add Patients|
 | Participating Actors| Care Provider|
 |Goal | Add a new patient|
-|Trigger | Care provider clicks 'add patient' button|
+|Trigger | Care provider selects 'add patient' button|
 | Precondition | Care provider enters a valid patient username |
 | Postcondition| Patient is added to the list of current patients |
-|Basic Flow|1. Care provider clicks on the 'add patient' button. <br>2. Care provider is brought to a new menu where they can enter a patient's username. <br>3. The care provider enters a username <br>4. The patient with the entered username, along with all their info, is added to the list of current patients, and can be viewed in the 'list patients' menu |
+|Basic Flow|1. Care provider selects on the 'add patient' button. <br>2. Care provider is brought to a new menu where they can enter a patient's username. <br>3. The care provider enters a username <br>4. The patient with the entered username, along with all their info, is added to the list of current patients, and can be viewed in the 'list patients' menu |
 |Alternative Flow| N/A |
 |Exception Flow | INVALID USERNAME INPUT 3. The care provider enters a username <br>4. A message is displayed stating that no patient with that username exists |
 |Related Artifacts| [Use case 22: US 06.01.01](#06.01.01) |
@@ -383,10 +383,10 @@ Care Provider
 | Name |Browse Patient Problems|
 | Participating Actors| Care Provider|
 |Goal | View list of patient problems|
-|Trigger | Care provider clicks patient's name in 'list patients' menu|
+|Trigger | Care provider selects patient's name in 'list patients' menu|
 | Precondition | Care provider has at least one patient |
 | Postcondition| Care provider can now see patient's problems |
-|Basic Flow|1. Care provider clicks on the 'list patients' button. <br>2. Care provider is brought to a new menu with a list of current patients. <br>3. The care provider clicks on a patient's name. <br>4. The patient's profile info, and list of problems are dipslayed on screen, if there are any recorded|
+|Basic Flow|1. Care provider selects on the 'list patients' button. <br>2. Care provider is brought to a new menu with a list of current patients. <br>3. The care provider selects on a patient's name. <br>4. The patient's profile info, and list of problems are dipslayed on screen, if there are any recorded|
 |Alternative Flow| N/A |
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 22: US 06.01.01](#06.01.01) |
@@ -397,11 +397,11 @@ Care Provider
 | Name |Comment On Patient Problems|
 | Participating Actors| Care Provider|
 |Goal | Record a comment for a patient's problem|
-|Trigger | Care provider clicks 'edit comment' button beside the patient's problem|
+|Trigger | Care provider selects 'edit comment' button beside the patient's problem|
 | Precondition | Patient has at least one problem |
 | Postcondition| Comment has been recorded and can be viewd again later |
-|Basic Flow|1. Care provider clicks on the 'list patients' button. <br>2. Care provider is brought to a new menu where a list of current patients. <br>3. The care provider clicks on a patient's name <br>4. The patient's profile info, and list of problems are dipslayed on screen, if there are any recorded <br>5. Care provider clicks the 'edit comment' button <br>6. Care provider edits their comment <br>6.1 When a problem has been created, a comment with string value '' is created along with it <br>7. The care provider clicks the 'submit' button <br>8. The comment has been saved and can be viewed, or edited again|
-|Alternative Flow| CARE PROVIDER CANCELS COMMENT EDIT <br>6. Care provider edits their comment <br>7. Care provider clicks the 'cancel' button <br>8. The comment on the patient's problem remains the same as it was before edits were made |
+|Basic Flow|1. Care provider selects on the 'list patients' button. <br>2. Care provider is brought to a new menu where a list of current patients. <br>3. The care provider selects on a patient's name <br>4. The patient's profile info, and list of problems are dipslayed on screen, if there are any recorded <br>5. Care provider selects the 'edit comment' button <br>6. Care provider edits their comment <br>6.1 When a problem has been created, a comment with string value '' is created along with it <br>7. The care provider selects the 'submit' button <br>8. The comment has been saved and can be viewed, or edited again|
+|Alternative Flow| CARE PROVIDER CANCELS COMMENT EDIT <br>6. Care provider edits their comment <br>7. Care provider selects the 'cancel' button <br>8. The comment on the patient's problem remains the same as it was before edits were made |
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 22: US 06.01.01](#06.01.01) |
 
@@ -431,11 +431,11 @@ Photographs
 | Name | Add Photograph to Record |
 | Participating Actors|Patient|
 |Goal | Allow the patient to add a photo to a record. |
-|Trigger | Patient clicks on the photo button when adding a record. |
+|Trigger | Patient selects on the photo button when adding a record. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| The selected photo is added to the record. |
-|Basic Flow| 1. Patient clicks the photo button on the add record screen. The add photo dialogue opens. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
+|Basic Flow| 1. Patient selects the photo button on the add record screen. The add photo dialogue opens. <br>2. The patient selects on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient selects on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add photo prompt. <br>3. The patient selects on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
 |Exception Flow| PHOTO IS TOO LARGE <br>2.2. The patient tries to add a photo that is 65536 or more bytes in size. <br>3. A message is given stating that the chosen photo was too large and the patient must try again. The patient is returned to the add photo prompt. |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
@@ -460,11 +460,11 @@ Photographs
 | Name | View Record Photos |
 | Participating Actors|Patient or Care Provider|
 |Goal | Allow the patient to add a geo-location to a record. |
-|Trigger | Patient clicks on the map button, either when adding a record or viewing a record. |
+|Trigger | Patient selects on the map button, either when adding a record or viewing a record. |
 | Precondition |User must be logged into their account.|
 | Postcondition| The geo-location associated with a record can be viewed. |
-|Basic Flow| 1. The user clicks the photo button on the view record screen. The view photo dialogue opens. <br>2.The user can scroll through all of the photos associated with the record. <br>3. The user clicks outside of the dialogue to close it, and remains on the view record menu. |
-|Alternative Flow| NO PHOTOS ARE ASSOCIATED WITH THE RECORD <br>1. The photo button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
+|Basic Flow| 1. The user selects the photo button on the view record screen. The view photo dialogue opens. <br>2.The user can scroll through all of the photos associated with the record. <br>3. The user selects outside of the dialogue to close it, and remains on the view record menu. |
+|Alternative Flow| NO PHOTOS ARE ASSOCIATED WITH THE RECORD <br>1. The photo button is greyed out, showing it cannot be selected. Nothing will happen if the user selects on it. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 13: US 02.06.01](#02.06.01) |
 
@@ -492,11 +492,11 @@ Geolocation and Maps
 | Name | Add Geo-location |
 | Participating Actors|Patient|
 |Goal | Allow the patient to add a geo-location to a record. |
-|Trigger | Patient clicks on the map button when adding a record. |
+|Trigger | Patient selects on the map button when adding a record. |
 | Precondition | Patient must be logged into their account.|
 | Postcondition| The selected geo-location is added to the record. |
-|Basic Flow| 1. Patient clicks the map button on the add record screen. The map dialogue opens. <br>2. The patient clicks a location on the map, and the location is shown as being selected. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
+|Basic Flow| 1. Patient selects the map button on the add record screen. The map dialogue opens. <br>2. The patient selects a location on the map, and the location is shown as being selected. <br>3. The patient selects on "OK". A message is given stating that the user's changes have been saved. The patient is remains on the add record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is remains on the add record menu. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
 
@@ -506,11 +506,11 @@ Geolocation and Maps
 | Name | View Geo-location |
 | Participating Actors|Patient or Care Provider|
 |Goal | Allow the user to view a record's geo-location. |
-|Trigger | User clicks on the map button when viewing a record. |
+|Trigger | User selects on the map button when viewing a record. |
 | Precondition | User must be logged into their account.|
 | Postcondition| The geo-location associated with a record can be viewed. |
-|Basic Flow| 1. User clicks the map button on the view record screen. <br>2. The map dialogue opens. A marker is visible on the map at the record's associated geo-location. <br>3. The user clicks outside of the dialogue to close it. The user remains on the view record menu. |
-|Alternative Flow| NO GEO-LOCATIONS ARE ASSOCIATED WITH THE RECORD <br>1. The map button is greyed out, showing it cannot be selected. Nothing will happen if the user clicks on it. |
+|Basic Flow| 1. User selects the map button on the view record screen. <br>2. The map dialogue opens. A marker is visible on the map at the record's associated geo-location. <br>3. The user selects outside of the dialogue to close it. The user remains on the view record menu. |
+|Alternative Flow| NO GEO-LOCATIONS ARE ASSOCIATED WITH THE RECORD <br>1. The map button is greyed out, showing it cannot be selected. Nothing will happen if the user selects on it. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 31: US 10.01.01](#10.01.01) |
 
@@ -520,10 +520,10 @@ Geolocation and Maps
 | Name | View All Geo-locations Associated with a Patient's Records |
 | Participating Actors|Patient or Care Provider|
 |Goal | Allow the patient to see all of the geo-locations associated with their records. |
-|Trigger | User clicks on the map button when viewing the patient's profile. |
+|Trigger | User selects on the map button when viewing the patient's profile. |
 | Precondition | Patient must be logged into their account.|
 | Postcondition| All of the geo-locations associated with the patient's records can be viewed. |
-|Basic Flow| 1. User clicks the map button on the view profile screen. <br>2. The map dialogue opens. A marker is shown in every geo-location associated with the patient's records. <br>3.The user clicks outside of the map. The dialogue closes and the patient remains on the view profile screen. |
+|Basic Flow| 1. User selects the map button on the view profile screen. <br>2. The map dialogue opens. A marker is shown in every geo-location associated with the patient's records. <br>3.The user selects outside of the map. The dialogue closes and the patient remains on the view profile screen. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 31: US 10.01.01](#10.01.01) |
@@ -540,8 +540,8 @@ Body-locations
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
-|Basic Flow| 1. Patient logs in, or clicks the stick figure button when viewing their profile. The body photo addition dialogue appears. <br>2. The patient clicks on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient clicks on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu. |
-|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient clicks 'Yes' in the prompt and the body photo addition dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu. |
+|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo addition dialogue appears. <br>2. The patient selects on the + sign button. The add body photo prompt appears. <br>2.1.1 The patient selects on "Choose existing". The patient will be able to select a picture that is stored on their phone. <br>2.1.2 The patient selects a picture. The picture is added to the list in the add body photo prompt. <br>2.2.1. The phone camera is opened. <br>2.2.2 The patient takes a picture with the camera. The picture is added to the list in the add body photo prompt. <br>3. The patient selects on "OK". A message is given stating that the user's changes have been saved. The patient is taken to the main menu, or remains on the profile menu. |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient selects 'Yes' in the prompt and the body photo addition dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the user's changes have not been saved. The patient is taken to the main menu, or remains on the profile menu. |
 |Exception Flow| PHOTO IS TOO LARGE <br>2.2 The patient tries to add a body photo that is 65536 or more bytes in size. <br>2.3 The patient is brought back to the add body photo prompt, and a message is given stating that their chosen photo was too large and must try again. |
 |Related Artifacts| [Use case 12: US 03.01.01](#03.01.01) |
 
@@ -551,12 +551,12 @@ Body-locations
 | Name | Body Location References |
 | Participating Actors|Patient|
 |Goal | Allow a patient to associate a body location with a point location on a body photo. |
-|Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
+|Trigger | Patient selects the stick figure button on the add record screen or view record screen. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| The record is associated with a point location on a body photo. |
-|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, this location is initially selected. <br>2. The patient selects a point location on a body photo. <br>3. The patient clicks on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient clicks on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu. |
-|Exception Flow| USER DOES NOT SELECT A POINT LOCATION <br>3. Patient clicks on "OK". <br>3.1 The patient is notified that no point location has been set, and returns to step 3. |
+|Basic Flow| 1. Patient selects the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, this location is initially selected. <br>2. The patient selects a point location on a body photo. <br>3. The patient selects on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu. |
+|Exception Flow| USER DOES NOT SELECT A POINT LOCATION <br>3. Patient selects on "OK". <br>3.1 The patient is notified that no point location has been set, and returns to step 3. |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
 
 | TYPE | DESCRIPTION|
@@ -580,11 +580,11 @@ Body-locations
 | Name | Point Location Indicator |
 | Participating Actors|Patient|
 |Goal | Allow a patient to see a point location on a body location picture as associated with a record's body location. |
-|Trigger | Patient clicks the stick figure button on the add record screen or view record screen. |
+|Trigger | Patient selects the stick figure button on the add record screen or view record screen. |
 | Extends | [Use case 35: US 11.02.01](#11.02.01) |
 | Precondition |Patient must be logged into their account. |
 | Postcondition| The record's associated point location is visible on on a body photo. |
-|Basic Flow| 1. Patient clicks the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, a red asterix is shown in this location. <br>2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. <br>3. The patient closes the dialogue by clicking "OK" or "CANCEL". The patient remains on the add record or view record menu. |
+|Basic Flow| 1. Patient selects the stick figure button and the body location dialogue appears. <br>1.1 If a point location is already associated with the record, a red asterix is shown in this location. <br>2. The patient selects a point location on a body photo. The red asterix is moved to this location to show that the point location has changed. <br>3. The patient closes the dialogue by selecting "OK" or "CANCEL". The patient remains on the add record or view record menu. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
