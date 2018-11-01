@@ -9,7 +9,7 @@ Storyboards are done in regards to more self contained logical actions of the ap
 # Patient Storyboards
 
 ## Patient: Signup
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/Storyboards/PatientSignupStoryBoard.png" height="400" width="800">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/Storyboards/PatientSignupStoryBoard.png" height="211" width="800">
 
 ## Patient: Main Menu
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/Storyboards/PatientMenuStoryBoard.png" height="992" width="800">
