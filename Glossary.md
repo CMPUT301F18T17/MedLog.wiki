@@ -31,3 +31,12 @@
 	* Contact Information - Information that can be used to contact the user. Includes an email address and phone number.
 		* Email Address - An identifier that can be used to send an [email](https://www.dictionary.com/browse/e-mail) to the user.
 		* Phone Number - A series of digits that can be used to contact the user by [telephone](https://www.dictionary.com/browse/telephone).
+
+* User View - A [graphical user interface](https://www.computerhope.com/jargon/g/gui.htm) that shows the current state of the application and the user's options.
+	* Patient Views - A view that can be accessed by a patient.
+		* Patient Signup View - A menu that allows the user to create a patient user account.
+	* Care Provider View - A view that can be accessed by a care provider.
+		* Care Provider Signup View - A menu that allows the user to create a care provider user account.
+	* Login View - A view that lets the user sign into a patient or care provider user account.
+
+* Notification - A message (specifically, an [Android Toast](https://developer.android.com/guide/topics/ui/notifiers/toasts)) that delivers information to the user. Usually tells the user that he/she has completed an action, or tells user why he/she is currently unable to perform an action.
