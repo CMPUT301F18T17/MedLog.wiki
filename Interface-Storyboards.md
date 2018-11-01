@@ -2,7 +2,7 @@ Storyboards are done in regards to more self contained logical actions of the ap
 
 ***
 
-## Login storyboard
+## Login Storyboard
 
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/Storyboards/LoginStoryBoard.png" height="537" width="800">
 
@@ -63,3 +63,7 @@ Storyboards are done in regards to more self contained logical actions of the ap
 
 ## Care Provider: View Patient Problem Record
 <img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/Storyboards/ProviderRecordViewStoryBoard.png" height="1048" width="800">
+
+## Offline Behavior Storyboard
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/Storyboards/OfflineStoryBoard.png" height="269" width="800">
