@@ -21,7 +21,7 @@ Both patients and care providers must provide a unique username to login to thei
 
 Patient Info Input         |
 :-------------------------:|
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/InterfaceMockups/PatientSignupScreen.png" height="200" width="200">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/InterfaceMockups/PatientSignupScreen.png" height="200" width="200"> |
 
 The signup screen for creating a patient account. It includes the entering of a unique username, as well as entering
 the required contact information for the patient in the form of an email and phone number.
