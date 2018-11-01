@@ -1,0 +1,3 @@
+# UML
+
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/UML/ModelUML.png" height="963" width="800">
