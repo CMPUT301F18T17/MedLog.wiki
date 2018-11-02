@@ -52,4 +52,4 @@
 		* Care Provider Search View - A menu that allows a care provider to search for his/her patients' problems, records, and profiles.
 	* Login View - A view that lets the user sign into a patient or care provider user account.
 
-* Notification - A message that delivers information to the user. Usually tells the user that he/she has completed an action, or tells user why he/she is currently unable to perform an action.
+* Notification - A message that delivers information to the user. Usually tells the user that he/she has completed an action, or tells the user why he/she is currently unable to perform an action.
