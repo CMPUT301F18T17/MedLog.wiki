@@ -34,9 +34,22 @@
 
 * User View - A [graphical user interface](https://www.computerhope.com/jargon/g/gui.htm) that shows the current state of the application and the user's options.
 	* Patient Views - A view that can be accessed by a patient.
-		* Patient Signup View - A menu that allows the user to create a patient user account.
+		* Patient Signup View - A menu that allows a user to create a patient user account.
+		* Patient Main Menu View - A menu that allows a patient to access the problem, search, and profile views.
+		* Patient Problem View - A menu that allows a patient to create/view/edit a problem. Also allows the patient to access the record view for a record associated with a problem.
+		* Patient Record View - A menu that allows a patient to create or view a record.
+		* Patient Search View - A menu that allows a patient to search for their problems and records.
+		* Patient Profile View - A menu that allows a patient to view and edit the details in their user profile.
 	* Care Provider View - A view that can be accessed by a care provider.
 		* Care Provider Signup View - A menu that allows the user to create a care provider user account.
+		* Care Provider Main Menu View - A menu that allows a care provider to access the add patient, view patient, and search views.
+		* Care Provider Add Patient View - A menu that allows a care provider to add a patient to his/her patient list. Also allows the care provider to access the view patient profile view for a newly added patient.
+		* Care Provider List Assigned Patients View - A menu that allows a care provider to view all of the patients he/she is assigned to.
+		* Care Provider View Patient Profile View - A menu that allows a care provider to view a patient's user profile details and access their problems.
+		* Care Provider List Patient Problems View - A menu that allows a care provider to view all of a patient's problems and access an individual problem.
+		* Care Provider View Patient Problem View - A menu that allows a care provider to view the details for a patient's problem and access the problem's records. Also allows the care provider to add a comment to the problem.
+		* Care Provider View Patient Record View - A menu that allows a care provider to view the details for a patient's record.
+		* Care Provider Search View - A menu that allows a care provider to search for his/her patients' problems, records, and profiles.
 	* Login View - A view that lets the user sign into a patient or care provider user account.
 
-* Notification - A message (specifically, an [Android Toast](https://developer.android.com/guide/topics/ui/notifiers/toasts)) that delivers information to the user. Usually tells the user that he/she has completed an action, or tells user why he/she is currently unable to perform an action.
+* Notification - A message that delivers information to the user. Usually tells the user that he/she has completed an action, or tells user why he/she is currently unable to perform an action.
