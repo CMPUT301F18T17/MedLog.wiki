@@ -57,3 +57,4 @@ Deferred to Part 5 (December 3rd)
 9. <br>
 10. - [ ] [US 10.03.01](Use-Cases\#10.03.01)
 11. <br>
+12. - [ ] [Encryption](WOW-Factor)
