@@ -26,7 +26,7 @@ Project Part 4 (November 20th)
    - [ ] [US 03.03.01](Use-Cases\#03.03.01)
 4. <br>
 5. <br>
-6. - [ ] [US 06.01.01](Use-Cases\#06.01.01)
+6. - [x] [US 06.01.01](Use-Cases\#06.01.01)
 7. - [ ] [US 07.01.01](Use-Cases\#07.01.01)
    - [ ] [US 07.01.02](Use-Cases\#07.01.02)
 8. - [ ] [US 08.01.01](Use-Cases\#08.01.01)
@@ -47,9 +47,9 @@ Deferred to Part 5 (December 3rd)
 1. <br>
 2. - [ ] [US 02.10.01](Use-Cases\#02.10.01)
 3. - [ ] [US 03.02.01](Use-Cases\#03.02.01)
-4. - [ ] [US 04.01.01](Use-Cases\#04.01.01)
-   - [ ] [US 04.02.02](Use-Cases\#04.02.02)
-   - [ ] [US 04.03.01](Use-Cases\#04.03.01)
+4. - [x] [US 04.01.01](Use-Cases\#04.01.01) - Everything but Map Location and Body Location
+   - [x] [US 04.02.02](Use-Cases\#04.02.02) - Everything but Map Location and Body Location
+   - [x] [US 04.03.01](Use-Cases\#04.03.01) - Everything but Map Location and Body Location
 5. <br>
 6. <br>
 7. - [ ] [US 07.01.03](Use-Cases\#07.01.03)
