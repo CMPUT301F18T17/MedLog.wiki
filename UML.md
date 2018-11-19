@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/UML/FullUML.png" height="439" width="800">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T17/MedLog/master/doc/UML/FullUML.png" height="440" width="800">
