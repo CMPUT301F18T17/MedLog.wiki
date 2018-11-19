@@ -55,6 +55,6 @@ Deferred to Part 5 (December 3rd)
 7. - [x] [US 07.01.03](Use-Cases\#07.01.03) Comment On Patient Problems
 8. <br>
 9. <br>
-10. - [ ] [US 10.03.01](Use-Cases\#10.03.01) View All Geo-locations Associated with a Patient's Records
+10. - [x] [US 10.03.01](Use-Cases\#10.03.01) View All Geo-locations Associated with a Patient's Records
 11. <br>
 12. - [ ] [Photo Encryption](WOW-Factor)
