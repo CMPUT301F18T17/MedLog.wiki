@@ -44,9 +44,9 @@ Deferred to Part 5 (December 3rd)
    - [ ] [US 02.09.01](Use-Cases\#02.09.01) Consistent Photo Helper
    - [ ] [US 02.10.01](Use-Cases\#02.10.01) Slideshow Mode
 3. <br>
-4. - [ ] [US 04.01.01](Use-Cases\#04.01.01) Search For Problems - Finished Keyword Search
-   - [ ] [US 04.02.02](Use-Cases\#04.02.02) Search For Problems - Finished Keyword Search
-   - [ ] [US 04.03.01](Use-Cases\#04.03.01) Search For Problems - Finished Keyword Search
+4. - [x] [US 04.01.01](Use-Cases\#04.01.01) Search For Problems
+   - [x] [US 04.02.02](Use-Cases\#04.02.02) Search For Problems
+   - [x] [US 04.03.01](Use-Cases\#04.03.01) Search For Problems
 5. <br>
 6. <br>
 7. <br>
