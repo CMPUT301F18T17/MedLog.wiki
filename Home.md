@@ -13,10 +13,10 @@
 * US 10 - Geolocation
 * US 11 - Assigning photos and spots
 
-### Project Delegation
-* Tyler: UI
-* Kyle: 1, 2, 3
-* Thomas: 4, 6
-* Calvin: 10
-* Tem: 7, 8
-* Ziqing: 9, 11
+### Project Delegation - Part 5 - Week 1
+* Tyler: Finish UI
+* Kyle: Testing and Documentation
+* Thomas: Online Model
+* Calvin: Update Requirements and Testing
+* Tem: Offline Model
+* Ziqing: Testing and Documentation
