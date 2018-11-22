@@ -1,5 +1,4 @@
 **Reference list:**
-
 * TheProfessionals Wiki - https://github.com/CMPUT301W18T17/TheProfessionals/wiki
 Accessed Oct. 10, 2018
 * Computer Hope - https://www.computerhope.com
@@ -18,6 +17,8 @@ Accessed Nov. 18, 2018
 Accessed Nov. 20, 2018
 * Android Documentation, Get the last known location - https://developer.android.com/training/location/retrieve-current
 Accessed Nov. 20, 2018
+* ColorStateList - apply background tint - https://stackoverflow.com/questions/27735890/lollipops-backgroundtint-has-no-effect-on-a-button
+Accessed Nov. 21, 2018
 
 
 **License:**
