@@ -20,6 +20,7 @@ Project Part 4 (November 20th)
 3. - [x] [US 03.01.01](Use-Cases\#03.01.01) Create Account
    - [x] [US 03.01.02](Use-Cases\#03.01.02) Create Account
    - [x] [US 03.01.03](Use-Cases\#03.01.03) Create Account
+   - [x] [US 03.02.01](Use-Cases\#03.02.01) Edit Account Details
    - [x] [US 03.03.01](Use-Cases\#03.03.01) Display Contact Info of Selected Username
 4. <br>
 5. <br>
@@ -42,7 +43,7 @@ Deferred to Part 5 (December 3rd)
    - [ ] [US 02.06.01](Use-Cases\#02.06.01) Add Photo to Record
    - [ ] [US 02.09.01](Use-Cases\#02.09.01) Consistent Photo Helper
    - [ ] [US 02.10.01](Use-Cases\#02.10.01) Slideshow Mode
-3. - [ ] [US 03.02.01](Use-Cases\#03.02.01) Edit Account Details
+3. <br>
 4. - [ ] [US 04.01.01](Use-Cases\#04.01.01) Search For Problems - Finished Keyword Search
    - [ ] [US 04.02.02](Use-Cases\#04.02.02) Search For Problems - Finished Keyword Search
    - [ ] [US 04.03.01](Use-Cases\#04.03.01) Search For Problems - Finished Keyword Search
