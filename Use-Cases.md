@@ -18,6 +18,10 @@
 * [Use case 18: Related User Story: US 03.01.01/03.01.02/3.01.03](#03.01.01) Create Account
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
+* [Use case X: Related User Story: US 03.04.01](#03.04.01) No Password On Login
+* [Use case X: Related User Story: US 03.05.01](#03.05.01) Use Profile on Multiple Devices
+* [Use case X: Related User Story: US 03.06.01](#03.06.01) Care Provider Adds Patient Using a Code
+* [Use case X: Related User Story: US 03.07.01](#03.07.01) User Logs in on Another Device Using a Code
 * [Use case 21: Related User Story: US 04.01.01/04.02.01/4.03.01](#04.01.01) Search For Problems
 * [Use case 22: Related User Story: US 06.01.01](#06.01.01) List Current Patients
 * [Use case 23: Related User Story: US 07.01.01](#07.01.01) Add Patient
@@ -325,6 +329,63 @@ User Profile
 |Alternative Flow| N/A |
 |Exception Flow | N/A |
 |Related Artifacts| [Use case 18: US 03.01.01](#03.01.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="03.04.01">**03.04.01**</a> |
+| Name | No Password On Login|
+| Participating Actors|Patient or Care Provider|
+|Goal | When logging in, the user does not need to enter a password. |
+|Trigger | User logs in. |
+| Precondition | User has an account.|
+| Postcondition| The User is able to login without a password. |
+|Basic Flow| 1. User selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>2. The user enters their ID and logs in without requiring a password. |
+|Alternative Flow| N/A |
+|Exception Flow| N/A |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="03.05.01">**03.05.01**</a> |
+| Name | Use Profile on Multiple Devices|
+| Participating Actors|Patient or Care Provider|
+|Goal | The user can log into their account on multiple different devices. |
+|Trigger | User logs in on one device. Then the user logs in on a different device. |
+| Precondition | User has an account.|
+| Postcondition| The User is able to login from multiple different devices. |
+|Basic Flow| 1. On one device, the user selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>2. The user enters their ID and logs in. <br>3. On another device, the user selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>4. The user enters their ID and logs in. |
+|Alternative Flow| N/A |
+|Exception Flow| INVALID ID ENTERED <br>1. The user enters an invalid ID. <br>2. The system displays a message stating that the ID is invalid. |
+|Related Artifacts| N/A |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="03.06.01">**03.06.01**</a> |
+| Name | Care Provider Adds Patient Using a Code|
+| Participating Actors|Care Provider|
+|Goal | The user can log into their account on multiple different devices. |
+|Trigger | Care provider attempts to add a patient. |
+| Precondition | The patient and care provider have accounts.|
+| Postcondition| The care provider is able to add the patient using a code. |
+|Basic Flow| 1. The patient shares their code with the care provider. <br>2. The care provider enters his/her ID and logs in. <br>3. The care provider navigates to the add patient screen. <br>4. The care provider enters the code and adds the patient. |
+|Alternative Flow| N/A |
+|Exception Flow| INVALID CODE ENTERED <br>1. The care provider enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
+|Related Artifacts| [Use case ?: US 03.07.01](#03.07.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="03.07.01">**03.07.01**</a> |
+| Name | User Logs in on Another Device Using a Code|
+| Participating Actors|Patient or Care Provider|
+|Goal | The user can use a code to log into their account on multiple different devices. |
+|Extends| [Use case ?: US 03.05.01](#03.05.01) |
+|Trigger | User uses a code to log in on another device. |
+| Precondition | The user has an account and has logged in on one device.|
+| Postcondition| The user is able to log in on another device using a code. |
+|Basic Flow| 1. The patient records the code. <br>2. On another device, the user navigates to the login screen. <br>3. The user enters the code and is able to log in with his/her profile. |
+|Alternative Flow| N/A |
+|Exception Flow| INVALID CODE ENTERED <br>1. The user enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
+|Related Artifacts| [Use case ?: US 03.06.01](#03.06.01) |
 
 Searching
 ===========
