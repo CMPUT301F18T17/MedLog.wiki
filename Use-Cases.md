@@ -35,7 +35,7 @@
 * [Use case 31: Related User Story: US 10.01.01](#10.01.01) Add Geo-location
 * [Use case 32: Related User Story: US 10.02.01](#10.02.01) View Geo-location
 * [Use case 33: Related User Story: US 10.03.01](#10.03.01) View All Geo-locations Associated with a Patient's Records
-* [Use case 34: Related User Story: US 11.01.01](#11.01.01) Add Body Photos
+* [Use case 34: Related User Story: US 11.01.01/11.06.01](#11.01.01) Add Body Photos
 * [Use case 35: Related User Story: US 11.02.01](#11.02.01) Body Location References
 * [Use case 36: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
 * [Use case 37: Related User Story: US 11.04.01](#11.04.01) Point Location Indicator
@@ -649,3 +649,60 @@ Body-locations
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="11.05.01">**11.05.01**</a> |
+| Name | Choose From Available Body Locations |
+| Participating Actors|Patient|
+|Goal | Allow a patient to view available body locations and choose one to add to a record. |
+|Trigger | Patient selects the stick figure button on the add record screen. |
+| Extends | [Use case 11: US 02.04.01](#02.04.01) |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| The patient is able to choose one of the available locations. |
+|Basic Flow| 1. Patient selects the stick figure button and the body location dialogue appears. <br>1.1. The available body locations on a body location photo can be selected. <br>2. The patient selects a body location. <br>3. The patient selects on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu. |
+|Exception Flow| USER DOES NOT SELECT A BODY LOCATION <br>3. Patient selects on "OK". <br>3.1 The patient is notified that no body location has been set, and returns to step 3. |
+|Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="11.07.01">**11.07.01**</a> |
+| Name | Remove Body Photos |
+| Participating Actors|Patient|
+|Goal | Allow the patient to remove body photos. |
+|Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
+|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo dialogue appears. <br>1.1. The patient selects the left or right arrows to scroll through their body photos and find the one they want to remove. <br>2. The patient selects on the - sign button. A prompt appears, asking the user if they want to remove the photo. <br>3. The patient selects on "OK". A message is given stating that the photo has been removed. The patient is taken to the main menu, or remains on the profile menu. |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient selects 'Yes' in the prompt and the body photo dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the photo has not been deleted. The patient is taken to the main menu, or remains on the profile menu. |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 34: US 11.01.01](#11.01.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="11.08.01">**11.08.01**</a> |
+| Name | Label Body Photos |
+| Participating Actors|Patient|
+|Goal | Allow the patient to label body photos. |
+|Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
+| Precondition |Patient must be logged into their account.|
+| Postcondition| Patient's body photos are updated upon closing the body photo prompt. |
+|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo dialogue appears. <br>1.1. The patient selects the left or right arrows to scroll through their body photos and find the one they want to label. <br>2. The patient selects on the label button. A prompt appears, asking the user to enter a label. <br>3. The patient selects on "OK". A message is given stating that the label has been added to the photo. The patient is taken to the main menu, or remains on the profile menu. |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient selects 'Yes' in the prompt and the body photo dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the photo has not been labeled. The patient is taken to the main menu, or remains on the profile menu. |
+|Exception Flow| N/A |
+|Related Artifacts| [Use case 34: US 11.01.01](#11.01.01) |
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="11.09.01">**11.09.01**</a> |
+| Name | Store Body-Location Photos Locally |
+| Participating Actors|Patient|
+|Goal | Allow the patient to edit problems and records offline, and sync them once they connect online. |
+|Trigger | Patient disconnects from the network and edits problems/records. |
+| Precondition |Patient must be logged into their account. Patient must be disconnected from network.|
+| Postcondition| The patient's edits are synced after regaining connectivity. |
+|Basic Flow| 1. While offline, patient adds or edits a problem and saves his/her changes. <br>2. The patient adds a record and saves his/her changes. <br>3. The patient re-connects to the network. <br>3.1 The patient's changes are synced.|
+|Alternative Flow| N/A |
+|Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>3. The patient re-connected to the network, but connectivity was lost while syncing. <br>3.1. The sync is cancelled. The patient's changes are still kept offline, and will be sync after connecting again. |
+|Related Artifacts| [Use case 26: US 08.01.01](#08.01.01) |
