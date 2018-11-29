@@ -18,10 +18,10 @@
 * [Use case 18: Related User Story: US 03.01.01/03.01.02/3.01.03](#03.01.01) Create Account
 * [Use case 19: Related User Story: US 03.02.01](#03.02.01) Edit Account Details
 * [Use case 20: Related User Story: US 03.03.01](#03.03.01) Display Contact Info of Selected Username
-* [Use case X: Related User Story: US 03.04.01](#03.04.01) No Password On Login
-* [Use case X: Related User Story: US 03.05.01](#03.05.01) Use Profile on Multiple Devices
-* [Use case X: Related User Story: US 03.06.01](#03.06.01) Care Provider Adds Patient Using a Code
-* [Use case X: Related User Story: US 03.07.01](#03.07.01) User Logs in on Another Device Using a Code
+* [Use case A: Related User Story: US 03.04.01](#03.04.01) No Password On Login
+* [Use case B: Related User Story: US 03.05.01](#03.05.01) Use Profile on Multiple Devices
+* [Use case C: Related User Story: US 03.06.01](#03.06.01) Care Provider Adds Patient Using a Code
+* [Use case D: Related User Story: US 03.07.01](#03.07.01) User Logs in on Another Device Using a Code
 * [Use case 21: Related User Story: US 04.01.01/04.02.01/4.03.01](#04.01.01) Search For Problems
 * [Use case 22: Related User Story: US 06.01.01](#06.01.01) List Current Patients
 * [Use case 23: Related User Story: US 07.01.01](#07.01.01) Add Patient
@@ -39,6 +39,11 @@
 * [Use case 35: Related User Story: US 11.02.01](#11.02.01) Body Location References
 * [Use case 36: Related User Story: US 11.03.01](#11.03.01) Max Body Photos
 * [Use case 37: Related User Story: US 11.04.01](#11.04.01) Point Location Indicator
+* [Use case F: Related User Story: US 11.05.01](#11.05.01) Choose From Available Body Locations
+* [Use case G: Related User Story: US 11.07.01](#11.07.01) Remove Body Photos
+* [Use case H: Related User Story: US 11.08.01](#11.08.01) Label Body Photos
+* [Use case I: Related User Story: US 11.09.01](#11.09.01) Store Body-Location Photos Locally
+* [Use case J: Related User Story: US 12.xx.xx](#12.??.??) Placeholder
 
 Task Basics
 ==============
@@ -370,7 +375,7 @@ User Profile
 |Basic Flow| 1. The patient shares their code with the care provider. <br>2. The care provider enters his/her ID and logs in. <br>3. The care provider navigates to the add patient screen. <br>4. The care provider enters the code and adds the patient. |
 |Alternative Flow| N/A |
 |Exception Flow| INVALID CODE ENTERED <br>1. The care provider enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
-|Related Artifacts| [Use case ?: US 03.07.01](#03.07.01) |
+|Related Artifacts| [Use case D: US 03.07.01](#03.07.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
@@ -378,14 +383,14 @@ User Profile
 | Name | User Logs in on Another Device Using a Code|
 | Participating Actors|Patient or Care Provider|
 |Goal | The user can use a code to log into their account on multiple different devices. |
-|Extends| [Use case ?: US 03.05.01](#03.05.01) |
+|Extends| [Use case B: US 03.05.01](#03.05.01) |
 |Trigger | User uses a code to log in on another device. |
 | Precondition | The user has an account and has logged in on one device.|
 | Postcondition| The user is able to log in on another device using a code. |
 |Basic Flow| 1. The patient records the code. <br>2. On another device, the user navigates to the login screen. <br>3. The user enters the code and is able to log in with his/her profile. |
 |Alternative Flow| N/A |
 |Exception Flow| INVALID CODE ENTERED <br>1. The user enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
-|Related Artifacts| [Use case ?: US 03.06.01](#03.06.01) |
+|Related Artifacts| [Use case C: US 03.06.01](#03.06.01) |
 
 Searching
 ===========
