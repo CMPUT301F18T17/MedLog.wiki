@@ -698,11 +698,11 @@ Body-locations
 | ID | <a name="11.09.01">**11.09.01**</a> |
 | Name | Store Body-Location Photos Locally |
 | Participating Actors|Patient|
-|Goal | Allow the patient to edit problems and records offline, and sync them once they connect online. |
-|Trigger | Patient disconnects from the network and edits problems/records. |
-| Precondition |Patient must be logged into their account. Patient must be disconnected from network.|
-| Postcondition| The patient's edits are synced after regaining connectivity. |
-|Basic Flow| 1. While offline, patient adds or edits a problem and saves his/her changes. <br>2. The patient adds a record and saves his/her changes. <br>3. The patient re-connects to the network. <br>3.1 The patient's changes are synced.|
+|Goal | Store a patient's body-location photos locally on his/her device. |
+|Trigger | Patient views their body-location photos. |
+| Precondition |Patient must have an account with body-location photos.|
+| Postcondition| When body-location photos are used, they can be retrieved locally. |
+|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo dialogue appears. 2. The user's body-location photos are downloaded onto their device and stored locally.|
 |Alternative Flow| N/A |
-|Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>3. The patient re-connected to the network, but connectivity was lost while syncing. <br>3.1. The sync is cancelled. The patient's changes are still kept offline, and will be sync after connecting again. |
+|Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>2. The patient re-connected to the network, but connectivity was lost while syncing. <br>2.1. The sync is cancelled. The patient's body-location photos will be synchronized after connecting again and viewing body-location photos again. |
 |Related Artifacts| [Use case 26: US 08.01.01](#08.01.01) |
