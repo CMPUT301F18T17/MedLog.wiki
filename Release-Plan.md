@@ -39,10 +39,10 @@ Project Part 4 (November 20th)
 Deferred to Part 5 (December 3rd)
 ====================
 1. <br>
-2. - [ ] [US 02.04.01](Use-Cases\#02.04.01) Record Body Location
-   - [ ] [US 02.06.01](Use-Cases\#02.06.01) Add Photo to Record
+2. - [x] [US 02.04.01](Use-Cases\#02.04.01) Record Body Location
+   - [x] [US 02.06.01](Use-Cases\#02.06.01) Add Photo to Record
    - [ ] [US 02.09.01](Use-Cases\#02.09.01) Consistent Photo Helper
-   - [ ] [US 02.10.01](Use-Cases\#02.10.01) Slideshow Mode
+   - [x] [US 02.10.01](Use-Cases\#02.10.01) Slideshow Mode
 3. <br>
 4. - [x] [US 04.01.01](Use-Cases\#04.01.01) Search For Problems
    - [x] [US 04.02.02](Use-Cases\#04.02.02) Search For Problems
@@ -51,13 +51,13 @@ Deferred to Part 5 (December 3rd)
 6. <br>
 7. <br>
 8. <br>
-9. - [ ] [US 09.01.01](Use-Cases\#09.01.01) Add Photograph to Record
+9. - [x] [US 09.01.01](Use-Cases\#09.01.01) Add Photograph to Record
    - [ ] [US 09.01.02](Use-Cases\#09.01.02) Max Photos per Record
-   - [ ] [US 09.02.01](Use-Cases\#09.02.01) View Record Photos
+   - [x] [US 09.02.01](Use-Cases\#09.02.01) View Record Photos
    - [ ] [US 09.03.01](Use-Cases\#09.03.01) Max Photo Size
 10. <br>
-11. - [ ] [US 11.01.01](Use-Cases\#11.01.01) Add Body Photos
-    - [ ] [US 11.02.01](Use-Cases\#11.02.01) Body Location References
+11. - [x] [US 11.01.01](Use-Cases\#11.01.01) Add Body Photos
+    - [x] [US 11.02.01](Use-Cases\#11.02.01) Body Location References
     - [ ] [US 11.03.01](Use-Cases\#11.03.01) Max Body Photos
     - [ ] [US 11.04.01](Use-Cases\#11.04.01) Point Location Indicator
-12. - [ ] [Photo Encryption](WOW-Factor)
+12. - [x] [Photo Encryption](WOW-Factor)
