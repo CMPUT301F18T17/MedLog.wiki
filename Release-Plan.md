@@ -43,7 +43,10 @@ Deferred to Part 5 (December 3rd)
    - [x] [US 02.06.01](Use-Cases\#02.06.01) Add Photo to Record
    - [ ] [US 02.09.01](Use-Cases\#02.09.01) Consistent Photo Helper
    - [x] [US 02.10.01](Use-Cases\#02.10.01) Slideshow Mode
-3. <br>
+3. - [x] [US 03.04.01](Use-Cases\#03.04.01) No Password On Login
+   - [x] [US 03.05.01](Use-Cases\#03.05.01) Use Profile on Multiple Devices
+   - [x] [US 03.06.01](Use-Cases\#03.06.01) Care Provider Adds Patient Using a Code
+   - [x] [US 03.07.01](Use-Cases\#03.07.01) User Logs in on Another Device Using a Code
 4. - [x] [US 04.01.01](Use-Cases\#04.01.01) Search For Problems
    - [x] [US 04.02.02](Use-Cases\#04.02.02) Search For Problems
    - [x] [US 04.03.01](Use-Cases\#04.03.01) Search For Problems
@@ -59,5 +62,10 @@ Deferred to Part 5 (December 3rd)
 11. - [x] [US 11.01.01](Use-Cases\#11.01.01) Add Body Photos
     - [x] [US 11.02.01](Use-Cases\#11.02.01) Body Location References
     - [ ] [US 11.03.01](Use-Cases\#11.03.01) Max Body Photos
-    - [ ] [US 11.04.01](Use-Cases\#11.04.01) Point Location Indicator
-12. - [x] [Photo Encryption](WOW-Factor)
+    - [x] [US 11.04.01](Use-Cases\#11.04.01) Point Location Indicator
+    - [x] [US 11.05.01](Use-Cases\#11.05.01) Choose From Available Body Locations
+    - [x] [US 11.07.01](Use-Cases\#11.07.01) Remove Body Photos
+    - [x] [US 11.08.01](Use-Cases\#11.08.01) Label Body Photos
+    - [x] [US 11.09.01](Use-Cases\#11.09.01) Store Body-Location Photos Locally
+12. - [x] [US 12.01.01](Use-Cases\#12.01.01) Open Source Data-Hosting Software
+    - [x] [Photo Encryption](WOW-Factor)
