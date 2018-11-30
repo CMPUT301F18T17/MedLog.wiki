@@ -344,7 +344,7 @@ User Profile
 |Trigger | User logs in. |
 | Precondition | User has an account.|
 | Postcondition| The User is able to login without a password. |
-|Basic Flow| 1. User selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>2. The user enters their ID and logs in without requiring a password. |
+|Basic Flow| 1. User selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>2. The user enters their username and logs in without requiring a password. |
 |Alternative Flow| N/A |
 |Exception Flow| N/A |
 |Related Artifacts| N/A |
@@ -368,13 +368,13 @@ User Profile
 | ID | <a name="03.06.01">**03.06.01**</a> |
 | Name | Care Provider Adds Patient Using a Code|
 | Participating Actors|Care Provider|
-|Goal | The user can log into their account on multiple different devices. |
+|Goal | The care provider can add a patient using the patient's code. |
 |Trigger | Care provider attempts to add a patient. |
 | Precondition | The patient and care provider have accounts.|
-| Postcondition| The care provider is able to add the patient using a code. |
-|Basic Flow| 1. The patient shares their code with the care provider. <br>2. The care provider enters his/her ID and logs in. <br>3. The care provider navigates to the add patient screen. <br>4. The care provider enters the code and adds the patient. |
+| Postcondition| The care provider has added the patient using a code. |
+|Basic Flow| 1. The patient navigates to their profile and generates a code. <br>1.1. The patient shares his/her code with the care provider. <br>2. The care provider logs in. <br>3. The care provider navigates to the add patient screen. <br>4. The care provider enters the code and selects the "ADD" button. The patient is added. <br>5. A dialogue appears, allowing the care provider to view the newly added patient, add another patient, or return to the main menu.|
 |Alternative Flow| N/A |
-|Exception Flow| INVALID CODE ENTERED <br>1. The care provider enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
+|Exception Flow| INVALID CODE ENTERED <br>1. The care provider enters an invalid code. <br>2. The system displays a message stating that the code is invalid. The care provider remains on the add patient screen. <br>NO CODE ENTERED <br>1. The care provider selects the "ADD" button without entering a code. <br>2. The system displays a message stating that no code has been entered. The care provider remains on the add patient screen.|
 |Related Artifacts| [Use case D: US 03.07.01](#03.07.01) |
 
 | TYPE | DESCRIPTION|
