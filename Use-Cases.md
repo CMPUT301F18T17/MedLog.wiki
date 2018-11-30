@@ -679,7 +679,7 @@ Body-locations
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
-|Basic Flow| 1. Patient selects the body photos button when viewing their profile. The body photos screen appears. <br>1.1. The patient selects the photo he/she wants to delete. A drop-down menu appears. <br>2. The patient selects the delete photo option. The photo is removed, and the patient remains on the body photos screen. |
+|Basic Flow| 1. Patient logs in. <br>1.1. Patient selects the body pictures button when viewing their profile. The body photos screen appears. <br>2. The patient selects the photo he/she wants to delete. A drop-down menu appears. <br>3. The patient selects the delete photo option. The photo is removed, and the patient remains on the body photos screen. |
 |Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1. After logging in, the patient is taken to the body photos screen. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 34: US 11.01.01](#11.01.01) |
@@ -693,8 +693,8 @@ Body-locations
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| Patient's body photos are updated upon closing the body photo prompt. |
-|Basic Flow| 1. Patient selects the body pictures button when viewing their profile. The body photos screen appears. <br>1.1. The patient selects the photo he/she wants to label. A drop-down menu appears. <br>2. The patient selects the label option. A prompt appears, asking the user to enter a label. <br>3. The patient enters their label in the text field, then selects on "OK". A message is given stating that the label has been added to the photo. The patient remains on the body photos screen. |
-|Alternative Flow| <br>USER HAS NOT LOGGED IN BEFORE <br>1. After logging in, the patient is taken to the body photos screen. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". The photo's label does not change. The patient remains on the body photos screen. |
+|Basic Flow| 1. Patient logs in. <br>1.1. Patient selects the body pictures button when viewing their profile. The body photos screen appears. <br>2. The patient selects the photo he/she wants to label. A drop-down menu appears. <br>3. The patient selects the label option. A prompt appears, asking the user to enter a label. <br>4. The patient enters their label in the text field, then selects on "OK". A message is given stating that the label has been added to the photo. The patient remains on the body photos screen. |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1. After logging in, the patient is taken to the body photos screen. <br>USER CANCELS THEIR CHANGES <br>4. The patient selects "CANCEL". The photo's label does not change. The patient remains on the body photos screen. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 34: US 11.01.01](#11.01.01) |
 
@@ -707,8 +707,8 @@ Body-locations
 |Trigger | Patient views their body-location photos. |
 | Precondition |Patient must have an account with body-location photos.|
 | Postcondition| When body-location photos are used, they can be retrieved locally. |
-|Basic Flow| 1. Patient logs in for the first time, or selects the body pictures button when viewing their profile. The body photos screen appears. 2. The user's body-location photos are downloaded onto their device and stored locally.|
-|Alternative Flow| N/A |
+|Basic Flow| 1. Patient logs, then selects the body pictures button when viewing their profile. The body photos screen appears. 2. The user's body-location photos are downloaded onto their device and stored locally.|
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1. After logging in, the patient is taken to the body photos screen. |
 |Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>2. The patient was connected to the network, but connectivity was lost while syncing. <br>2.1. The sync is cancelled. The patient's body-location photos will be synchronized after connecting again and viewing the body photos screen. |
 |Related Artifacts| [Use case 26: US 08.01.01](#08.01.01) |
 
