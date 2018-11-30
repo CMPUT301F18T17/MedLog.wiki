@@ -1,22 +1,49 @@
 # Welcome to the MedLog wiki!
 
-### Use Case Breakdowns
+### Team Members
+* [Tyler Gobran](https://github.com/tgobran)
+* [Thomas Roskewich](https://github.com/Pocable)
+* [Tem Tamre](https://github.com/ttamre)
+* [Calvin Chomyc](https://github.com/chomyc1)
+* [Kyle Androschuk](https://github.com/kandrosc)
+* [Ziqing Gao](https://github.com/Jasonnnngao)
 
-* US 01 - Problems
-* US 02 - Records
-* US 03 - Accounts
-* US 04 - Searching problems
-* US 06 - List patients
-* US 07 - Provider's patients
-* US 08 - Local storage
-* US 09 - Record photos
-* US 10 - Geolocation
-* US 11 - Assigning photos and spots
+***
 
-### Project Delegation - Part 5 - Week 1
-* Tyler: Finish UI
-* Kyle: Testing and Documentation
-* Thomas: Online Model
-* Calvin: Update Requirements and Testing
-* Tem: Offline Model
-* Ziqing: Testing and Documentation
+### Deliverables
+
+#### Project part 2
+* [Use cases](https://github.com/CMPUT301F18T17/MedLog/wiki/Use-Cases)
+* UI [mockups](https://github.com/CMPUT301F18T17/MedLog/wiki/Interface-Mockups) and [storyboards](https://github.com/CMPUT301F18T17/MedLog/wiki/Interface-Storyboards)
+* [Release plan](https://github.com/CMPUT301F18T17/MedLog/wiki/Release-Plan)
+* [GLossary](https://github.com/CMPUT301F18T17/MedLog/wiki/Glossary)
+
+#### Project part 3
+* [Use cases](https://github.com/CMPUT301F18T17/MedLog/wiki/Use-Cases)
+* [UML diagrams](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
+* [Unit tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/test/java/cs/ualberta/ca/medlog)
+* [Entity classes](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/main/java/cs/ualberta/ca/medlog/entity)
+* [TA feedback]()
+
+#### Project part 4
+* [Prototype code base](https://github.com/CMPUT301F18T17/MedLog)
+* [Unit tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/test/java/cs/ualberta/ca/medlog)
+* [Intent tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/androidTest/java/cs/ualberta/ca/medlog)
+* Updated documents
+   * [UML diagram](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
+   * [Glossary](https://github.com/CMPUT301F18T17/MedLog/wiki/Glossary)
+   * Information sources
+
+#### Project part 5
+* [Release code base](https://github.com/CMPUT301F18T17/MedLog)
+* [Unit tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/test/java/cs/ualberta/ca/medlog)
+* [Intent tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/androidTest/java/cs/ualberta/ca/medlog)
+* [Glossary](https://github.com/CMPUT301F18T17/MedLog/wiki/Glossary)
+* License
+* Information sources
+* [Reuse statement](https://github.com/CMPUT301F18T17/MedLog/wiki/Reused-Software)
+* [UML diagram](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
+* Promotional video
+
+***
+*Format from https://github.com/CMPUT301W18T17/TheProfessionals/wiki*
