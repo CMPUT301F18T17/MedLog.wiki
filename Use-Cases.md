@@ -358,9 +358,9 @@ User Profile
 |Trigger | User logs in on one device. Then the user logs in on a different device. |
 | Precondition | User has an account.|
 | Postcondition| The User is able to login from multiple different devices. |
-|Basic Flow| 1. On one device, the user selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>2. The user enters their ID and logs in. <br>3. On another device, the user selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>4. The user enters their ID and logs in. |
-|Alternative Flow| N/A |
-|Exception Flow| INVALID ID ENTERED <br>1. The user enters an invalid ID. <br>2. The system displays a message stating that the ID is invalid. |
+|Basic Flow| 1. On one device, the user selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>2. The user enters their username and logs in. <br>3. On another device, the user selects "Patient" or "Care Provider" depending on their status. The login screen appears. <br>4. The user selects the "REGISTER PHONE" button. The enter registration code screen appears. <br>4.1. The user enters their registration code, then clicks on "REGISTER". The user is notified that their phone is registered and is logged in. |
+|Alternative Flow| REGISTERED DEVICE IS USED <br>4. The user enters their username and selects the "LOGIN" button. The user is logged in.|
+|Exception Flow| INVALID CODE ENTERED <br>4. The user enters an invalid registration code, then selects "REGISTER". <br>4.1 The system displays a message stating that the code is invalid. <br>NO CODE ENTERED <br>4. The user selects "REGISTER" without entering a code. <br>4.1 The system displays a message stating that they have not entered a code. <br>ATTEMPTED LOGIN ON UNREGISTERED DEVICE <br>4. The user selects "LOGIN" on a device that is not registered with the user. <br>4.1 The system displays a message stating that user is not registered to the device.|
 |Related Artifacts| N/A |
 
 | TYPE | DESCRIPTION|
@@ -661,13 +661,13 @@ Body-locations
 | Name | Choose From Available Body Locations |
 | Participating Actors|Patient|
 |Goal | Allow a patient to view available body locations and choose one to add to a record. |
-|Trigger | Patient selects the stick figure button on the add record screen. |
+|Trigger | Patient selects the body location button on the add record screen. |
 | Extends | [Use case 11: US 02.04.01](#02.04.01) |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| The patient is able to choose one of the available locations. |
-|Basic Flow| 1. Patient selects the stick figure button and the body location dialogue appears. <br>1.1. The available body locations on a body location photo can be selected. <br>2. The patient selects a body location. <br>3. The patient selects on "OK". A message is given stating that the user's changes have been saved. The patient remains on the add record or view record menu. |
-|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the user's changes have not been saved. The patient remains on the add record or view record menu. |
-|Exception Flow| USER DOES NOT SELECT A BODY LOCATION <br>3. Patient selects on "OK". <br>3.1 The patient is notified that no body location has been set, and returns to step 3. |
+|Basic Flow| 1. Patient selects the body location button and the body location screen appears. <br>2. The patient can scroll through the available body photos using a "previous" button and a "next" button. <br>2.1 The patient selects a location on the photo. <br>3. The patient selects on "SAVE". A message is given stating that the body location has been added. The patient returns to the add record screen. |
+|Alternative Flow| USER CANCELS THEIR CHANGES <br>3. The patient selects on the back button. The patient's changes are not been saved. The patient remains on the add record screen. |
+|Exception Flow| USER DOES NOT SELECT A BODY LOCATION <br>3. Patient selects on "SAVE". <br>3.1 The patient is notified that no body location has been selected, and remains on the body location screen. |
 |Related Artifacts| [Use case 9: US 02.02.01](#02.02.01) |
 
 | TYPE | DESCRIPTION|
@@ -679,8 +679,8 @@ Body-locations
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| Patient's body photos are updated upon closing the add body photo prompt. |
-|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo dialogue appears. <br>1.1. The patient selects the left or right arrows to scroll through their body photos and find the one they want to remove. <br>2. The patient selects on the - sign button. A prompt appears, asking the user if they want to remove the photo. <br>3. The patient selects on "OK". A message is given stating that the photo has been removed. The patient is taken to the main menu, or remains on the profile menu. |
-|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient selects 'Yes' in the prompt and the body photo dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the photo has not been deleted. The patient is taken to the main menu, or remains on the profile menu. |
+|Basic Flow| 1. Patient selects the body photos button when viewing their profile. The body photos screen appears. <br>1.1. The patient selects the photo he/she wants to delete. A drop-down menu appears. <br>2. The patient selects the delete photo option. The photo is removed, and the patient remains on the body photos screen. |
+|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1. After logging in, the patient is taken to the body photos screen. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 34: US 11.01.01](#11.01.01) |
 
@@ -693,8 +693,8 @@ Body-locations
 |Trigger | Patient chooses to manage their body photos, either when viewing their profile or on the post-login prompt. |
 | Precondition |Patient must be logged into their account.|
 | Postcondition| Patient's body photos are updated upon closing the body photo prompt. |
-|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo dialogue appears. <br>1.1. The patient selects the left or right arrows to scroll through their body photos and find the one they want to label. <br>2. The patient selects on the label button. A prompt appears, asking the user to enter a label. <br>3. The patient selects on "OK". A message is given stating that the label has been added to the photo. The patient is taken to the main menu, or remains on the profile menu. |
-|Alternative Flow| USER HAS NOT LOGGED IN BEFORE <br>1.1 After logging in, the patient is given a welcome prompt that asks whether they want to add custom body pictures. <br>1.2 The patient selects 'Yes' in the prompt and the body photo dialogue appears. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". A message is given stating that the photo has not been labeled. The patient is taken to the main menu, or remains on the profile menu. |
+|Basic Flow| 1. Patient selects the body pictures button when viewing their profile. The body photos screen appears. <br>1.1. The patient selects the photo he/she wants to label. A drop-down menu appears. <br>2. The patient selects the label option. A prompt appears, asking the user to enter a label. <br>3. The patient enters their label in the text field, then selects on "OK". A message is given stating that the label has been added to the photo. The patient remains on the body photos screen. |
+|Alternative Flow| <br>USER HAS NOT LOGGED IN BEFORE <br>1. After logging in, the patient is taken to the body photos screen. <br>USER CANCELS THEIR CHANGES <br>3. The patient selects on "CANCEL". The photo's label does not change. The patient remains on the body photos screen. |
 |Exception Flow| N/A |
 |Related Artifacts| [Use case 34: US 11.01.01](#11.01.01) |
 
@@ -707,7 +707,7 @@ Body-locations
 |Trigger | Patient views their body-location photos. |
 | Precondition |Patient must have an account with body-location photos.|
 | Postcondition| When body-location photos are used, they can be retrieved locally. |
-|Basic Flow| 1. Patient logs in, or selects the stick figure button when viewing their profile. The body photo dialogue appears. 2. The user's body-location photos are downloaded onto their device and stored locally.|
+|Basic Flow| 1. Patient logs in for the first time, or selects the body pictures button when viewing their profile. The body photos screen appears. 2. The user's body-location photos are downloaded onto their device and stored locally.|
 |Alternative Flow| N/A |
-|Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>2. The patient re-connected to the network, but connectivity was lost while syncing. <br>2.1. The sync is cancelled. The patient's body-location photos will be synchronized after connecting again and viewing body-location photos again. |
+|Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>2. The patient was connected to the network, but connectivity was lost while syncing. <br>2.1. The sync is cancelled. The patient's body-location photos will be synchronized after connecting again and viewing the body photos screen. |
 |Related Artifacts| [Use case 26: US 08.01.01](#08.01.01) |
