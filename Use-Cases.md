@@ -43,7 +43,7 @@
 * [Use case G: Related User Story: US 11.07.01](#11.07.01) Remove Body Photos
 * [Use case H: Related User Story: US 11.08.01](#11.08.01) Label Body Photos
 * [Use case I: Related User Story: US 11.09.01](#11.09.01) Store Body-Location Photos Locally
-* [Use case J: Related User Story: US 12.xx.xx](#12.??.??) Placeholder
+* [Use case J: Related User Story: US 12.01.01](#12.01.01) Open Source Data-Hosting Software
 
 Task Basics
 ==============
@@ -711,3 +711,20 @@ Body-locations
 |Alternative Flow| N/A |
 |Exception Flow| NETWORK CONNECTIVITY LOST WHILE SYNCING <br>2. The patient was connected to the network, but connectivity was lost while syncing. <br>2.1. The sync is cancelled. The patient's body-location photos will be synchronized after connecting again and viewing the body photos screen. |
 |Related Artifacts| [Use case 26: US 08.01.01](#08.01.01) |
+
+Sys-admin
+================
+
+| TYPE | DESCRIPTION|
+| ------------------ |-------------------------------------------------------|
+| ID | <a name="12.01.01">**12.01.01**</a> |
+| Name | Open Source Data-Hosting Software|
+| Participating Actors|Patient|
+|Goal | The data-hosting software should be open source. |
+|Trigger| Application saves data.|
+|Precondition| Application has data that it attempts to save.|
+|Postcondition| The Application's data is hosted using open source software.|
+|Basic Flow| 1. User enters data into the application. <br>1.1. Application saves this data to a server. <br>1.2. The data is hosted on a server using Elasticsearch. |
+|Alternative Flow|N/A|
+|Exception Flow|N/A|
+|Related Artifacts|N/A|
