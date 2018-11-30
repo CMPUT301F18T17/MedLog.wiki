@@ -23,7 +23,7 @@
 * [UML diagrams](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
 * [Unit tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/test/java/cs/ualberta/ca/medlog)
 * [Entity classes](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/main/java/cs/ualberta/ca/medlog/entity)
-* [TA feedback]()
+* [TA Feedback](https://github.com/CMPUT301F18T17/MedLog/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 #### Project part 4
 * [Prototype code base](https://github.com/CMPUT301F18T17/MedLog)
@@ -32,18 +32,20 @@
 * Updated documents
    * [UML diagram](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
    * [Glossary](https://github.com/CMPUT301F18T17/MedLog/wiki/Glossary)
-   * Information sources
+   * [Information sources](https://github.com/CMPUT301F18T17/MedLog/wiki/Information-Sources)
+* [TA Feedback](https://github.com/CMPUT301F18T17/MedLog/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 #### Project part 5
 * [Release code base](https://github.com/CMPUT301F18T17/MedLog)
 * [Unit tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/test/java/cs/ualberta/ca/medlog)
 * [Intent tests](https://github.com/CMPUT301F18T17/MedLog/tree/master/app/src/androidTest/java/cs/ualberta/ca/medlog)
 * [Glossary](https://github.com/CMPUT301F18T17/MedLog/wiki/Glossary)
-* License
-* Information sources
+* [License](https://github.com/CMPUT301F18T17/MedLog/wiki/License)
+* [Information sources](https://github.com/CMPUT301F18T17/MedLog/wiki/Information-Sources)
 * [Reuse statement](https://github.com/CMPUT301F18T17/MedLog/wiki/Reused-Software)
 * [UML diagram](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
 * Promotional video
+* [TA Feedback](https://github.com/CMPUT301F18T17/MedLog/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 ***
 *Format from https://github.com/CMPUT301W18T17/TheProfessionals/wiki*
