@@ -19,3 +19,16 @@ Accessed Nov. 23, 2018
 
 OnTouch - Get X,Y coords of a Touch - https://stackoverflow.com/questions/1967039/onclicklistener-x-y-location-of-event
 Accessed Nov. 23, 2018
+
+How to read/write a string from a file - https://stackoverflow.com/a/14377185 
+Accessed Nov. 9, 2018
+
+Convert from JSON to typed Array - https://stackoverflow.com/a/12384156
+Accessed Nov. 27, 2018
+
+Converting image to byte array - https://stackoverflow.com/questions/10513976/how-to-convert-image-into-byte-array-and-byte-array-to-base64-string-in-android
+Accessed Nov. 28, 2018
+
+Java Encryption with AES, Base64 - https://stackoverflow.com/questions/7360403/base-64-encode-and-decode-example-code, 
+https://stackoverflow.com/questions/3451670/java-aes-and-using-my-own-key, https://stackoverflow.com/questions/24910620/encode-and-decode-bitmap-to-byte-array-without-compress
+Accessed Nov. 20, 2018
