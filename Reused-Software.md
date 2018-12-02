@@ -32,3 +32,6 @@ Accessed Nov. 28, 2018
 Java Encryption with AES, Base64 - https://stackoverflow.com/questions/7360403/base-64-encode-and-decode-example-code, 
 https://stackoverflow.com/questions/3451670/java-aes-and-using-my-own-key, https://stackoverflow.com/questions/24910620/encode-and-decode-bitmap-to-byte-array-without-compress
 Accessed Nov. 20, 2018
+
+Android Testing clickXY - https://stackoverflow.com/questions/33382344/espresso-test-click-x-y-coordinates
+Accessed Dec. 1, 2018
