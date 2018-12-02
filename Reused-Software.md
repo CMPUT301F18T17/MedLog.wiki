@@ -35,3 +35,6 @@ Accessed Nov. 20, 2018
 
 Android Testing clickXY - https://stackoverflow.com/questions/33382344/espresso-test-click-x-y-coordinates
 Accessed Dec. 1, 2018
+
+Getting android phones screen dimensions - https://stackoverflow.com/questions/4743116/get-screen-width-and-height
+Accessed Dec. 2, 2018
