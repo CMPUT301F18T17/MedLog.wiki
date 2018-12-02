@@ -27,3 +27,9 @@ Accessed Nov. 20, 2018
 * Take Photos - Taking Photos with the Camera - https://developer.android.com/training/camera/photobasics#java Accessed Nov. 23, 2018
 
 * OnTouch - Get X,Y coords of a Touch - https://stackoverflow.com/questions/1967039/onclicklistener-x-y-location-of-event Accessed Nov. 23, 2018
+
+* Class objects as type literals - http://tutorials.jenkov.com/java-generics/class-objects-as-type-literals.html
+Accessed Nov. 28, 2018
+
+* GSON User Guide - https://github.com/google/gson/blob/master/UserGuide.md#TOC-Gson-With-Gradle
+Accessed Nov. 9, 2018
