@@ -55,13 +55,13 @@ Deferred to Part 5 (December 3rd)
 7. <br>
 8. <br>
 9. - [x] [US 09.01.01](Use-Cases\#09.01.01) Add Photograph to Record
-   - [ ] [US 09.01.02](Use-Cases\#09.01.02) Max Photos per Record
+   - [x] [US 09.01.02](Use-Cases\#09.01.02) Max Photos per Record
    - [x] [US 09.02.01](Use-Cases\#09.02.01) View Record Photos
-   - [ ] [US 09.03.01](Use-Cases\#09.03.01) Max Photo Size
+   - [x] [US 09.03.01](Use-Cases\#09.03.01) Max Photo Size
 10. <br>
 11. - [x] [US 11.01.01](Use-Cases\#11.01.01) Add Body Photos
     - [x] [US 11.02.01](Use-Cases\#11.02.01) Body Location References
-    - [ ] [US 11.03.01](Use-Cases\#11.03.01) Max Body Photos
+    - [x] [US 11.03.01](Use-Cases\#11.03.01) Max Body Photos
     - [x] [US 11.04.01](Use-Cases\#11.04.01) Point Location Indicator
     - [x] [US 11.05.01](Use-Cases\#11.05.01) Choose From Available Body Locations
     - [x] [US 11.07.01](Use-Cases\#11.07.01) Remove Body Photos
