@@ -41,7 +41,7 @@ Deferred to Part 5 (December 3rd)
 1. <br>
 2. - [x] [US 02.04.01](Use-Cases\#02.04.01) Record Body Location
    - [x] [US 02.06.01](Use-Cases\#02.06.01) Add Photo to Record
-   - [ ] [US 02.09.01](Use-Cases\#02.09.01) Consistent Photo Helper
+   - [x] [US 02.09.01](Use-Cases\#02.09.01) Consistent Photo Helper
    - [x] [US 02.10.01](Use-Cases\#02.10.01) Slideshow Mode
 3. - [x] [US 03.04.01](Use-Cases\#03.04.01) No Password On Login
    - [x] [US 03.05.01](Use-Cases\#03.05.01) Use Profile on Multiple Devices
