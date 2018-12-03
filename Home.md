@@ -44,6 +44,7 @@
 * [Information sources](https://github.com/CMPUT301F18T17/MedLog/wiki/Information-Sources)
 * [Reuse statement](https://github.com/CMPUT301F18T17/MedLog/wiki/Reused-Software)
 * [UML diagram](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
+* [Demo Video](https://youtu.be/PQFQsBmrB64)
 * Promotional video
 * [TA Feedback](https://github.com/CMPUT301F18T17/MedLog/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
