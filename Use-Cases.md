@@ -21,7 +21,7 @@
 * [Use case A: Related User Story: US 03.04.01](#03.04.01) No Password On Login
 * [Use case B: Related User Story: US 03.05.01](#03.05.01) Use Profile on Multiple Devices
 * [Use case C: Related User Story: US 03.06.01](#03.06.01) Care Provider Adds Patient Using a Code
-* [Use case D: Related User Story: US 03.07.01](#03.07.01) User Logs in on Another Device Using a Code
+* [Use case D: Related User Story: US 03.07.01](#03.07.01) Patient Logs in on Another Device Using a Code
 * [Use case 21: Related User Story: US 04.01.01/04.02.01/4.03.01](#04.01.01) Search For Problems
 * [Use case 22: Related User Story: US 06.01.01](#06.01.01) List Current Patients
 * [Use case 23: Related User Story: US 07.01.01](#07.01.01) Add Patient
@@ -380,16 +380,16 @@ User Profile
 | TYPE | DESCRIPTION|
 | ------------------ |-------------------------------------------------------|
 | ID | <a name="03.07.01">**03.07.01**</a> |
-| Name | User Logs in on Another Device Using a Code|
-| Participating Actors|Patient or Care Provider|
-|Goal | The user can use a code to log into their account on multiple different devices. |
+| Name | Patient Logs in on Another Device Using a Code|
+| Participating Actors|Patient|
+|Goal | The patient can use a code to log into their account on multiple different devices. |
 |Extends| [Use case B: US 03.05.01](#03.05.01) |
-|Trigger | User uses a code to log in on another device. |
-| Precondition | The user has an account and has logged in on one device.|
-| Postcondition| The user is able to log in on another device using a code. |
-|Basic Flow| 1. The patient records the code. <br>2. On another device, the user navigates to the login screen. <br>3. The user enters the code and is able to log in with his/her profile. |
+|Trigger | Patient uses a code to log in on another device. |
+| Precondition | The patient has an account and has logged in on one device.|
+| Postcondition| The patient is able to log in on another device using a code. |
+|Basic Flow| 1. The patient records the code. <br>2. On another device, the patient navigates to the patient login screen. <br>3. The patient enters the code and is able to log in with his/her profile. |
 |Alternative Flow| N/A |
-|Exception Flow| INVALID CODE ENTERED <br>1. The user enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
+|Exception Flow| INVALID CODE ENTERED <br>1. The patient enters an invalid code. <br>2. The system displays a message stating that the code is invalid. |
 |Related Artifacts| [Use case C: US 03.06.01](#03.06.01) |
 
 Searching
