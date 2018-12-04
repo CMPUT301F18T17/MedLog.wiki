@@ -45,7 +45,7 @@
 * [Reuse statement](https://github.com/CMPUT301F18T17/MedLog/wiki/Reused-Software)
 * [UML diagram](https://github.com/CMPUT301F18T17/MedLog/wiki/UML)
 * [Demo Video](https://youtu.be/PQFQsBmrB64)
-* [Promotional video](https://www.youtube.com/watch?v=5TqCMJMuoc0&feature=youtu.be)
+* [Promotional video](https://youtu.be/qowvspd6rEw)
 * [TA Feedback](https://github.com/CMPUT301F18T17/MedLog/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 ***
